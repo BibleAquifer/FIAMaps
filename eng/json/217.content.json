@@ -21,18 +21,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Decapolis",
-"type": "place",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Decapolis"
-},
-{
 "id": "place:Sidon",
 "type": "place",
 "confidence": 0.2429,
 "match_method": "canonical",
 "preferred_label": "Sidon"
+},
+{
+"id": "place:Decapolis",
+"type": "place",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "Decapolis"
 },
 {
 "id": "keyterm:AskFor",
@@ -42,18 +42,11 @@
 "preferred_label": "Ask for"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
+"id": "keyterm:Heaven",
+"type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Sea of Galilee"
-},
-{
-"id": "place:Tyre",
-"type": "place",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Tyre"
+"preferred_label": "Sky"
 },
 {
 "id": "keyterm:Proclaim",
@@ -63,11 +56,18 @@
 "preferred_label": "Proclaim"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "place:Tyre",
+"type": "place",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Sky"
+"preferred_label": "Tyre"
+},
+{
+"id": "place:GalileeSea",
+"type": "place",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Sea of Galilee"
 }
 ]
 }

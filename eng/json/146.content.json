@@ -49,13 +49,6 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "person:GenericFemale",
-"type": "person",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "A Woman"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.2818,
@@ -63,11 +56,11 @@
 "preferred_label": "Truth"
 },
 {
-"id": "keyterm:True",
-"type": "keyterm",
+"id": "person:GenericFemale",
+"type": "person",
 "confidence": 0.2818,
 "match_method": "canonical",
-"preferred_label": "True"
+"preferred_label": "A Woman"
 },
 {
 "id": "keyterm:Spirit.2",
@@ -77,11 +70,25 @@
 "preferred_label": "Spirit"
 },
 {
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "True"
+},
+{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Believe"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Salvation"
 },
 {
 "id": "keyterm:Worshiper",
@@ -96,13 +103,6 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Jews"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Salvation"
 }
 ]
 }

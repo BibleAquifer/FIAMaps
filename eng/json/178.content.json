@@ -28,18 +28,18 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.325,
-"match_method": "canonical",
-"preferred_label": "Salvation"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.325,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.325,
+"match_method": "canonical",
+"preferred_label": "Salvation"
 },
 {
 "id": "group:Jews",
@@ -56,18 +56,18 @@
 "preferred_label": "Cross"
 },
 {
-"id": "person:Simon.5",
-"type": "person",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "Simon"
-},
-{
 "id": "person:Dysmas",
 "type": "person",
 "confidence": 0.1861,
 "match_method": "canonical",
 "preferred_label": "Criminal on the Cross"
+},
+{
+"id": "person:Simon.5",
+"type": "person",
+"confidence": 0.1861,
+"match_method": "canonical",
+"preferred_label": "Simon"
 },
 {
 "id": "place:Cyrene",
@@ -77,18 +77,11 @@
 "preferred_label": "Cyrene"
 },
 {
-"id": "keyterm:Judgment",
-"type": "keyterm",
+"id": "place:Golgotha",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Judgment"
-},
-{
-"id": "keyterm:Happy",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Happy"
+"preferred_label": "Golgotha"
 },
 {
 "id": "keyterm:Blaspheme",
@@ -105,11 +98,11 @@
 "preferred_label": "Forgive"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Happy",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Fear"
+"preferred_label": "Happy"
 },
 {
 "id": "keyterm:Chosen",
@@ -119,11 +112,11 @@
 "preferred_label": "Chosen"
 },
 {
-"id": "keyterm:Command",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "To Command"
+"preferred_label": "Fear"
 },
 {
 "id": "place:Jerusalem",
@@ -133,18 +126,18 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "place:Golgotha",
-"type": "place",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Golgotha"
-},
-{
 "id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "Surely!"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Judgment"
 },
 {
 "id": "keyterm:Paradise",
@@ -154,6 +147,13 @@
 "preferred_label": "Paradise"
 },
 {
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "To Command"
+},
+{
 "id": "realia:SourWine",
 "type": "realia",
 "confidence": 0.1261,
@@ -161,18 +161,18 @@
 "preferred_label": "Sour Wine"
 },
 {
-"id": "realia:Clothing",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Clothing"
-},
-{
 "id": "realia:Lot",
 "type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "Lot"
+},
+{
+"id": "realia:Clothing",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Clothing"
 }
 ]
 }

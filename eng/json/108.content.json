@@ -49,13 +49,6 @@
 "preferred_label": "Jordan River"
 },
 {
-"id": "person:Zebulun",
-"type": "person",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Zebulun"
-},
-{
 "id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.2643,
@@ -68,6 +61,13 @@
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "Naphtali"
+},
+{
+"id": "person:Zebulun",
+"type": "person",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Zebulun"
 },
 {
 "id": "keyterm:Kingdom",
@@ -105,48 +105,6 @@
 "preferred_label": "Ship"
 },
 {
-"id": "person:Zebedee",
-"type": "person",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "Zebedee"
-},
-{
-"id": "place:Nazareth",
-"type": "place",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "Nazareth"
-},
-{
-"id": "keyterm:Repent",
-"type": "keyterm",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "Repent"
-},
-{
-"id": "person:James",
-"type": "person",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "James"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "Good News"
-},
-{
-"id": "person:John.2",
-"type": "person",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "John"
-},
-{
 "id": "place:Decapolis",
 "type": "place",
 "confidence": 0.1964,
@@ -161,25 +119,46 @@
 "preferred_label": "Sea of Galilee"
 },
 {
-"id": "person:Isaiah",
+"id": "place:Nazareth",
+"type": "place",
+"confidence": 0.1964,
+"match_method": "canonical",
+"preferred_label": "Nazareth"
+},
+{
+"id": "person:James",
 "type": "person",
-"confidence": 0.1821,
+"confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "Isaiah"
+"preferred_label": "James"
 },
 {
-"id": "keyterm:Heaven",
+"id": "keyterm:Repent",
 "type": "keyterm",
-"confidence": 0.1821,
+"confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "Sky"
+"preferred_label": "Repent"
 },
 {
-"id": "keyterm:DemonPossessed",
+"id": "keyterm:GoodNews",
 "type": "keyterm",
-"confidence": 0.1821,
+"confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "Be Demon Possessed"
+"preferred_label": "Good News"
+},
+{
+"id": "person:Zebedee",
+"type": "person",
+"confidence": 0.1964,
+"match_method": "canonical",
+"preferred_label": "Zebedee"
+},
+{
+"id": "person:John.2",
+"type": "person",
+"confidence": 0.1964,
+"match_method": "canonical",
+"preferred_label": "John"
 },
 {
 "id": "person:John",
@@ -189,11 +168,25 @@
 "preferred_label": "John"
 },
 {
-"id": "place:Jerusalem",
+"id": "keyterm:DemonPossessed",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Be Demon Possessed"
+},
+{
+"id": "place:Judea",
 "type": "place",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "Judea"
+},
+{
+"id": "place:Capernaum",
+"type": "place",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Capernaum"
 },
 {
 "id": "keyterm:Happen",
@@ -203,18 +196,11 @@
 "preferred_label": "To Cause to Happen"
 },
 {
-"id": "group:Gentile",
-"type": "group",
+"id": "keyterm:Heaven",
+"type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Gentiles"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Capernaum"
+"preferred_label": "Sky"
 },
 {
 "id": "person:Peter",
@@ -231,11 +217,25 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "place:Judea",
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Gentiles"
+},
+{
+"id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Judea"
+"preferred_label": "Jerusalem"
+},
+{
+"id": "person:Isaiah",
+"type": "person",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Isaiah"
 },
 {
 "id": "realia:Synagogue",

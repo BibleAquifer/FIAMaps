@@ -27,18 +27,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.4906,
-"match_method": "canonical",
-"preferred_label": "Paul"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.4906,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.4906,
+"match_method": "canonical",
+"preferred_label": "Paul"
 },
 {
 "id": "person:Mark",
@@ -55,18 +55,18 @@
 "preferred_label": "Barnabas"
 },
 {
-"id": "place:Pamphylia",
-"type": "place",
-"confidence": 0.2688,
-"match_method": "canonical",
-"preferred_label": "Pamphylia"
-},
-{
 "id": "place:Perga",
 "type": "place",
 "confidence": 0.2688,
 "match_method": "canonical",
 "preferred_label": "Perga"
+},
+{
+"id": "place:Pamphylia",
+"type": "place",
+"confidence": 0.2688,
+"match_method": "canonical",
+"preferred_label": "Pamphylia"
 },
 {
 "id": "person:Israel",
@@ -83,25 +83,11 @@
 "preferred_label": "Synagogue"
 },
 {
-"id": "person:Saul.2",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Saul"
-},
-{
-"id": "place:Pisidia",
+"id": "place:Cilicia",
 "type": "place",
 "confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "Pisidia"
-},
-{
-"id": "person:Jesse",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Jesse"
+"preferred_label": "Cilicia"
 },
 {
 "id": "person:Kish",
@@ -118,20 +104,6 @@
 "preferred_label": "Antioch"
 },
 {
-"id": "place:Paphos",
-"type": "place",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Paphos"
-},
-{
-"id": "place:Cilicia",
-"type": "place",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Cilicia"
-},
-{
 "id": "place:Canaan",
 "type": "place",
 "confidence": 0.1906,
@@ -139,32 +111,32 @@
 "preferred_label": "Canaan"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "David"
-},
-{
-"id": "keyterm:Church",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Church"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Law"
-},
-{
-"id": "place:Egypt",
+"id": "place:Pisidia",
 "type": "place",
-"confidence": 0.1781,
+"confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "Egypt"
+"preferred_label": "Pisidia"
+},
+{
+"id": "place:Paphos",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Paphos"
+},
+{
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Saul"
+},
+{
+"id": "person:Jesse",
+"type": "person",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Jesse"
 },
 {
 "id": "keyterm:Heart",
@@ -174,46 +146,18 @@
 "preferred_label": "Heart"
 },
 {
-"id": "person:Silas",
+"id": "person:Benjamin",
 "type": "person",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Silas"
+"preferred_label": "Benjamin"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Bear Witness"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Chosen"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Samuel"
+"preferred_label": "Law"
 },
 {
 "id": "group:Israel",
@@ -223,32 +167,11 @@
 "preferred_label": "Israelites"
 },
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Favor"
-},
-{
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Tribe of Benjamin"
-},
-{
 "id": "place:Cyprus",
 "type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "Cyprus"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Ask for"
 },
 {
 "id": "keyterm:Sabbath",
@@ -258,11 +181,88 @@
 "preferred_label": "Sabbath"
 },
 {
-"id": "person:Benjamin",
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Ask for"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Tribe of Benjamin"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Chosen"
+},
+{
+"id": "person:Silas",
 "type": "person",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Benjamin"
+"preferred_label": "Silas"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Samuel"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Favor"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "David"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Fear"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Egypt"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Bear Witness"
+},
+{
+"id": "keyterm:Church",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Church"
 }
 ]
 }

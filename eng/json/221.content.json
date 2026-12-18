@@ -56,18 +56,11 @@
 "preferred_label": "Valley of Shaveh"
 },
 {
-"id": "person:Aner",
+"id": "person:Eshcol",
 "type": "person",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Aner"
-},
-{
-"id": "person:Melchizedek",
-"type": "person",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Melchizedek"
+"preferred_label": "Eshcol"
 },
 {
 "id": "place:Jerusalem",
@@ -84,18 +77,18 @@
 "preferred_label": "King’s Valley"
 },
 {
-"id": "person:Eshcol",
+"id": "person:Aner",
 "type": "person",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Eshcol"
+"preferred_label": "Aner"
 },
 {
-"id": "person:Chedorlaomer",
+"id": "person:Melchizedek",
 "type": "person",
-"confidence": 0.2063,
+"confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Chedorlaomer"
+"preferred_label": "Melchizedek"
 },
 {
 "id": "place:Mamre",
@@ -103,6 +96,13 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "Mamre"
+},
+{
+"id": "person:Chedorlaomer",
+"type": "person",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Chedorlaomer"
 },
 {
 "id": "realia:Thread",

@@ -89,13 +89,6 @@
 "preferred_label": "Pray"
 },
 {
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.2273,
-"match_method": "canonical",
-"preferred_label": "Peter"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2273,
@@ -103,18 +96,18 @@
 "preferred_label": "Ask for"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.2273,
+"match_method": "canonical",
+"preferred_label": "Peter"
+},
+{
 "id": "realia:Stade",
 "type": "realia",
 "confidence": 0.1733,
 "match_method": "canonical",
 "preferred_label": "Stade"
-},
-{
-"id": "place:Bethsaida",
-"type": "place",
-"confidence": 0.1697,
-"match_method": "canonical",
-"preferred_label": "Bethsaida"
 },
 {
 "id": "place:Capernaum",
@@ -131,11 +124,11 @@
 "preferred_label": "Having Little Faith"
 },
 {
-"id": "realia:Tassel",
-"type": "realia",
-"confidence": 0.1673,
+"id": "place:Bethsaida",
+"type": "place",
+"confidence": 0.1697,
 "match_method": "canonical",
-"preferred_label": "Tassel"
+"preferred_label": "Bethsaida"
 },
 {
 "id": "realia:Cloak",
@@ -145,11 +138,11 @@
 "preferred_label": "Cloak"
 },
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1636,
+"id": "realia:Tassel",
+"type": "realia",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "True"
+"preferred_label": "Tassel"
 },
 {
 "id": "keyterm:Heart",
@@ -164,6 +157,13 @@
 "confidence": 0.1636,
 "match_method": "canonical",
 "preferred_label": "Bow Down"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1636,
+"match_method": "canonical",
+"preferred_label": "True"
 },
 {
 "id": "realia:Bed",

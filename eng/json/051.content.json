@@ -35,32 +35,11 @@
 "preferred_label": "Peter"
 },
 {
-"id": "keyterm:PollTax",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Poll Tax"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Galilee"
-},
-{
 "id": "keyterm:Tax",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "Tax"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Capernaum"
 },
 {
 "id": "keyterm:Resurrection",
@@ -70,11 +49,32 @@
 "preferred_label": "Resurrection"
 },
 {
-"id": "realia:Two-drachmaPiece",
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Galilee"
+},
+{
+"id": "place:Capernaum",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Capernaum"
+},
+{
+"id": "keyterm:PollTax",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Poll Tax"
+},
+{
+"id": "realia:Fishhook",
 "type": "realia",
 "confidence": 0.1983,
 "match_method": "canonical",
-"preferred_label": "Two-Drachma Piece"
+"preferred_label": "Fishhook"
 },
 {
 "id": "realia:Stater",
@@ -84,11 +84,11 @@
 "preferred_label": "Stater"
 },
 {
-"id": "realia:Fishhook",
+"id": "realia:Two-drachmaPiece",
 "type": "realia",
 "confidence": 0.1983,
 "match_method": "canonical",
-"preferred_label": "Fishhook"
+"preferred_label": "Two-Drachma Piece"
 },
 {
 "id": "realia:House",

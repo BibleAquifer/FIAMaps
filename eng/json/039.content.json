@@ -40,18 +40,18 @@
 "preferred_label": "LORD"
 },
 {
-"id": "person:Pharaoh.6",
-"type": "person",
-"confidence": 0.5043,
-"match_method": "canonical",
-"preferred_label": "Pharaoh"
-},
-{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.5043,
 "match_method": "canonical",
 "preferred_label": "Moses"
+},
+{
+"id": "person:Pharaoh.6",
+"type": "person",
+"confidence": 0.5043,
+"match_method": "canonical",
+"preferred_label": "Pharaoh"
 },
 {
 "id": "place:Egypt",
@@ -89,6 +89,13 @@
 "preferred_label": "Pharaoh"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2257,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
 "id": "place:Goshen",
 "type": "place",
 "confidence": 0.2257,
@@ -96,11 +103,11 @@
 "preferred_label": "Goshen"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "keyterm:Sin",
+"type": "keyterm",
 "confidence": 0.2257,
 "match_method": "canonical",
-"preferred_label": "Israel"
+"preferred_label": "To Sin"
 },
 {
 "id": "group:Egypt",
@@ -117,20 +124,6 @@
 "preferred_label": "Aaron"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.2257,
-"match_method": "canonical",
-"preferred_label": "To Sin"
-},
-{
-"id": "person:Shiphrah",
-"type": "person",
-"confidence": 0.1686,
-"match_method": "canonical",
-"preferred_label": "Shiphrah"
-},
-{
 "id": "person:Puah.3",
 "type": "person",
 "confidence": 0.1686,
@@ -138,11 +131,11 @@
 "preferred_label": "Puah"
 },
 {
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1657,
+"id": "person:Shiphrah",
+"type": "person",
+"confidence": 0.1686,
 "match_method": "canonical",
-"preferred_label": "Grass"
+"preferred_label": "Shiphrah"
 },
 {
 "id": "realia:House",
@@ -159,18 +152,11 @@
 "preferred_label": "Cattle"
 },
 {
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.1629,
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1657,
 "match_method": "canonical",
-"preferred_label": "Nile River"
-},
-{
-"id": "keyterm:MiraculousSign",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Miraculous Sign"
+"preferred_label": "Grass"
 },
 {
 "id": "keyterm:EnticedToServe",
@@ -180,25 +166,18 @@
 "preferred_label": "Force to Serve"
 },
 {
-"id": "realia:Birthstool",
-"type": "realia",
-"confidence": 0.1086,
+"id": "keyterm:MiraculousSign",
+"type": "keyterm",
+"confidence": 0.1629,
 "match_method": "canonical",
-"preferred_label": "Birthstool"
+"preferred_label": "Miraculous Sign"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1086,
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.1629,
 "match_method": "canonical",
-"preferred_label": "Barley"
-},
-{
-"id": "flora:Flax",
-"type": "flora",
-"confidence": 0.1086,
-"match_method": "canonical",
-"preferred_label": "Flax"
+"preferred_label": "Nile River"
 },
 {
 "id": "flora:Wheat",
@@ -208,11 +187,25 @@
 "preferred_label": "Wheat"
 },
 {
-"id": "realia:Rod",
-"type": "realia",
-"confidence": 0.1029,
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1086,
 "match_method": "canonical",
-"preferred_label": "Rod"
+"preferred_label": "Barley"
+},
+{
+"id": "realia:Birthstool",
+"type": "realia",
+"confidence": 0.1086,
+"match_method": "canonical",
+"preferred_label": "Birthstool"
+},
+{
+"id": "flora:Flax",
+"type": "flora",
+"confidence": 0.1086,
+"match_method": "canonical",
+"preferred_label": "Flax"
 },
 {
 "id": "realia:Image",
@@ -220,6 +213,13 @@
 "confidence": 0.1029,
 "match_method": "canonical",
 "preferred_label": "Image"
+},
+{
+"id": "realia:Rod",
+"type": "realia",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "Rod"
 }
 ]
 }

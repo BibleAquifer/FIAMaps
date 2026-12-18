@@ -63,11 +63,11 @@
 "preferred_label": "LORD"
 },
 {
-"id": "keyterm:Rescue",
-"type": "keyterm",
+"id": "person:Hamor",
+"type": "person",
 "confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "Rescue"
+"preferred_label": "Hamor"
 },
 {
 "id": "place:Shechem",
@@ -77,18 +77,11 @@
 "preferred_label": "Shechem"
 },
 {
-"id": "person:Hamor",
-"type": "person",
+"id": "keyterm:Rescue",
+"type": "keyterm",
 "confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "Hamor"
-},
-{
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Favor"
+"preferred_label": "Rescue"
 },
 {
 "id": "keyterm:Promise",
@@ -105,11 +98,11 @@
 "preferred_label": "Canaan"
 },
 {
-"id": "realia:Grave",
-"type": "realia",
-"confidence": 0.1309,
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Grave"
+"preferred_label": "Favor"
 },
 {
 "id": "flora:Wheat",
@@ -117,6 +110,13 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "Wheat"
+},
+{
+"id": "realia:Grave",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Grave"
 }
 ]
 }

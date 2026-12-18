@@ -48,18 +48,18 @@
 "preferred_label": "Lazarus"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.3063,
-"match_method": "canonical",
-"preferred_label": "Believe"
-},
-{
 "id": "group:Pharisee",
 "type": "group",
 "confidence": 0.3063,
 "match_method": "canonical",
 "preferred_label": "Pharisees"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.3063,
+"match_method": "canonical",
+"preferred_label": "Believe"
 },
 {
 "id": "keyterm:Passover",
@@ -76,11 +76,11 @@
 "preferred_label": "Mary"
 },
 {
-"id": "keyterm:Disciple",
+"id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.2375,
 "match_method": "canonical",
-"preferred_label": "Be a Disciple"
+"preferred_label": "Resurrection"
 },
 {
 "id": "keyterm:Pure",
@@ -90,18 +90,11 @@
 "preferred_label": "Pure"
 },
 {
-"id": "keyterm:Resurrection",
+"id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2375,
 "match_method": "canonical",
-"preferred_label": "Resurrection"
-},
-{
-"id": "realia:Myrrh",
-"type": "realia",
-"confidence": 0.1775,
-"match_method": "canonical",
-"preferred_label": "Myrrh"
+"preferred_label": "Be a Disciple"
 },
 {
 "id": "flora:Myrrh",
@@ -111,11 +104,11 @@
 "preferred_label": "Myrrh"
 },
 {
-"id": "person:Caiaphas",
-"type": "person",
-"confidence": 0.1771,
+"id": "realia:Myrrh",
+"type": "realia",
+"confidence": 0.1775,
 "match_method": "canonical",
-"preferred_label": "Caiaphas"
+"preferred_label": "Myrrh"
 },
 {
 "id": "person:Martha",
@@ -125,18 +118,25 @@
 "preferred_label": "Martha"
 },
 {
-"id": "keyterm:Example",
+"id": "person:Caiaphas",
+"type": "person",
+"confidence": 0.1771,
+"match_method": "canonical",
+"preferred_label": "Caiaphas"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1688,
+"match_method": "canonical",
+"preferred_label": "LORD"
+},
+{
+"id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.1688,
 "match_method": "canonical",
-"preferred_label": "Symbol"
-},
-{
-"id": "place:Ephraim",
-"type": "place",
-"confidence": 0.1688,
-"match_method": "canonical",
-"preferred_label": "Ephraim"
+"preferred_label": "Serve"
 },
 {
 "id": "place:Bethany",
@@ -153,11 +153,39 @@
 "preferred_label": "Anointed"
 },
 {
+"id": "keyterm:Speak",
+"type": "keyterm",
+"confidence": 0.1688,
+"match_method": "canonical",
+"preferred_label": "Speak as a Prophet"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.1688,
+"match_method": "canonical",
+"preferred_label": "Judas"
+},
+{
+"id": "place:Ephraim",
+"type": "place",
+"confidence": 0.1688,
+"match_method": "canonical",
+"preferred_label": "Ephraim"
+},
+{
 "id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.1688,
 "match_method": "canonical",
 "preferred_label": "Commandment"
+},
+{
+"id": "keyterm:Example",
+"type": "keyterm",
+"confidence": 0.1688,
+"match_method": "canonical",
+"preferred_label": "Symbol"
 },
 {
 "id": "place:Jerusalem",
@@ -172,34 +200,6 @@
 "confidence": 0.1688,
 "match_method": "canonical",
 "preferred_label": "Rome"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1688,
-"match_method": "canonical",
-"preferred_label": "Serve"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.1688,
-"match_method": "canonical",
-"preferred_label": "Judas"
-},
-{
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.1688,
-"match_method": "canonical",
-"preferred_label": "Speak as a Prophet"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1688,
-"match_method": "canonical",
-"preferred_label": "LORD"
 },
 {
 "id": "realia:OilOfNard",

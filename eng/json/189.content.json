@@ -42,11 +42,11 @@
 "preferred_label": "Bow Down"
 },
 {
-"id": "place:Jerusalem",
+"id": "place:Judea",
 "type": "place",
 "confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "Judea"
 },
 {
 "id": "person:Jesus.2",
@@ -56,11 +56,11 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "place:Judea",
+"id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "Judea"
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -70,13 +70,6 @@
 "preferred_label": "Cause of Joy"
 },
 {
-"id": "person:Mary",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Mary"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1875,
@@ -84,18 +77,18 @@
 "preferred_label": "Jews"
 },
 {
+"id": "person:Mary",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Mary"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "Israel"
-},
-{
-"id": "person:GenericPriest",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "A Priest"
 },
 {
 "id": "group:GenericPriests",
@@ -112,11 +105,11 @@
 "preferred_label": "Judah"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
+"id": "person:GenericPriest",
+"type": "person",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Offering"
+"preferred_label": "A Priest"
 },
 {
 "id": "group:ReligiousOfficials",
@@ -126,11 +119,11 @@
 "preferred_label": "Religious Officials"
 },
 {
-"id": "realia:Myrrh",
-"type": "realia",
-"confidence": 0.1442,
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Myrrh"
+"preferred_label": "Offering"
 },
 {
 "id": "realia:MoneyBox",
@@ -140,13 +133,6 @@
 "preferred_label": "Money Box"
 },
 {
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "Myrrh"
-},
-{
 "id": "flora:Frankincense",
 "type": "flora",
 "confidence": 0.1442,
@@ -154,11 +140,18 @@
 "preferred_label": "Frankincense"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1275,
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "Goat"
+"preferred_label": "Myrrh"
+},
+{
+"id": "realia:Myrrh",
+"type": "realia",
+"confidence": 0.1442,
+"match_method": "canonical",
+"preferred_label": "Myrrh"
 },
 {
 "id": "realia:Incense",
@@ -180,6 +173,13 @@
 "confidence": 0.1275,
 "match_method": "canonical",
 "preferred_label": "Flock"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "Goat"
 }
 ]
 }

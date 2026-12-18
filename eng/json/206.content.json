@@ -28,18 +28,18 @@
 "preferred_label": "Ability"
 },
 {
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.38,
+"match_method": "canonical",
+"preferred_label": "Court Case"
+},
+{
 "id": "place:Sidon",
 "type": "place",
 "confidence": 0.38,
 "match_method": "canonical",
 "preferred_label": "Sidon"
-},
-{
-"id": "keyterm:Repent",
-"type": "keyterm",
-"confidence": 0.38,
-"match_method": "canonical",
-"preferred_label": "Repent"
 },
 {
 "id": "keyterm:Judgment",
@@ -56,25 +56,18 @@
 "preferred_label": "Tyre"
 },
 {
+"id": "keyterm:Repent",
+"type": "keyterm",
+"confidence": 0.38,
+"match_method": "canonical",
+"preferred_label": "Repent"
+},
+{
 "id": "place:Sodom",
 "type": "place",
 "confidence": 0.38,
 "match_method": "canonical",
 "preferred_label": "Sodom"
-},
-{
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.38,
-"match_method": "canonical",
-"preferred_label": "Court Case"
-},
-{
-"id": "keyterm:Disaster",
-"type": "keyterm",
-"confidence": 0.28,
-"match_method": "canonical",
-"preferred_label": "Disaster"
 },
 {
 "id": "keyterm:WorldOfTheDead",
@@ -91,6 +84,13 @@
 "preferred_label": "Chorazin"
 },
 {
+"id": "keyterm:Disaster",
+"type": "keyterm",
+"confidence": 0.28,
+"match_method": "canonical",
+"preferred_label": "Disaster"
+},
+{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.24,
@@ -98,18 +98,18 @@
 "preferred_label": "Sky"
 },
 {
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Capernaum"
-},
-{
 "id": "place:Hell",
 "type": "place",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Hell"
+},
+{
+"id": "place:Capernaum",
+"type": "place",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Capernaum"
 },
 {
 "id": "place:Bethsaida",

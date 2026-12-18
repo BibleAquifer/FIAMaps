@@ -35,18 +35,18 @@
 "preferred_label": "Baptism"
 },
 {
-"id": "keyterm:Straightness",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Straightness"
-},
-{
 "id": "keyterm:Repent",
 "type": "keyterm",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "Repent"
+},
+{
+"id": "keyterm:Straightness",
+"type": "keyterm",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Straightness"
 },
 {
 "id": "place:Jordan",
@@ -56,39 +56,11 @@
 "preferred_label": "Jordan River"
 },
 {
-"id": "person:Philip.3",
-"type": "person",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "Philip"
-},
-{
 "id": "place:Trachonitis",
 "type": "place",
 "confidence": 0.1964,
 "match_method": "canonical",
 "preferred_label": "Trachonitis"
-},
-{
-"id": "person:Tiberius",
-"type": "person",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "Tiberius"
-},
-{
-"id": "person:Herod.2",
-"type": "person",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "Herod Antipas"
-},
-{
-"id": "person:Lysanias",
-"type": "person",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "Lysanias"
 },
 {
 "id": "person:John",
@@ -98,18 +70,25 @@
 "preferred_label": "John"
 },
 {
-"id": "place:Abilene",
-"type": "place",
+"id": "person:Annas",
+"type": "person",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "Abilene"
+"preferred_label": "Annas"
 },
 {
-"id": "place:Ituraea",
-"type": "place",
+"id": "person:Tiberius",
+"type": "person",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "Ituraea"
+"preferred_label": "Tiberius"
+},
+{
+"id": "person:Lysanias",
+"type": "person",
+"confidence": 0.1964,
+"match_method": "canonical",
+"preferred_label": "Lysanias"
 },
 {
 "id": "person:Augustus",
@@ -119,11 +98,67 @@
 "preferred_label": "Augustus"
 },
 {
-"id": "person:Annas",
+"id": "place:Abilene",
+"type": "place",
+"confidence": 0.1964,
+"match_method": "canonical",
+"preferred_label": "Abilene"
+},
+{
+"id": "person:Herod.2",
 "type": "person",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "Annas"
+"preferred_label": "Herod Antipas"
+},
+{
+"id": "person:Philip.3",
+"type": "person",
+"confidence": 0.1964,
+"match_method": "canonical",
+"preferred_label": "Philip"
+},
+{
+"id": "place:Ituraea",
+"type": "place",
+"confidence": 0.1964,
+"match_method": "canonical",
+"preferred_label": "Ituraea"
+},
+{
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Abraham"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Forgive"
+},
+{
+"id": "person:Zechariah",
+"type": "person",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Zechariah"
+},
+{
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Judea"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Proclaim"
 },
 {
 "id": "keyterm:Body.3",
@@ -140,11 +175,11 @@
 "preferred_label": "Pilate"
 },
 {
-"id": "keyterm:Proclaim",
+"id": "keyterm:Word",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Proclaim"
+"preferred_label": "Word"
 },
 {
 "id": "keyterm:TaxCollector",
@@ -154,25 +189,25 @@
 "preferred_label": "Tax Collector"
 },
 {
-"id": "person:Abraham",
-"type": "person",
+"id": "place:Galilee",
+"type": "place",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Abraham"
+"preferred_label": "Galilee"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Word"
+"preferred_label": "To Sin"
 },
 {
-"id": "keyterm:Forgive",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Forgive"
+"preferred_label": "Salvation"
 },
 {
 "id": "person:Isaiah",
@@ -189,53 +224,11 @@
 "preferred_label": "Caiaphas"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Salvation"
-},
-{
-"id": "person:Zechariah",
-"type": "person",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Zechariah"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Galilee"
-},
-{
-"id": "place:Judea",
-"type": "place",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Judea"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "To Sin"
-},
-{
-"id": "fauna:Snake",
-"type": "fauna",
-"confidence": 0.1221,
-"match_method": "canonical",
-"preferred_label": "Snake"
-},
-{
-"id": "realia:Tunic.2",
+"id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.1221,
 "match_method": "canonical",
-"preferred_label": "Tunic"
+"preferred_label": "Scroll"
 },
 {
 "id": "realia:Axe",
@@ -245,11 +238,18 @@
 "preferred_label": "Axe"
 },
 {
-"id": "realia:Scroll",
+"id": "realia:Tunic.2",
 "type": "realia",
 "confidence": 0.1221,
 "match_method": "canonical",
-"preferred_label": "Scroll"
+"preferred_label": "Tunic"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.1221,
+"match_method": "canonical",
+"preferred_label": "Snake"
 }
 ]
 }

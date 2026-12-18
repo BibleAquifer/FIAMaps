@@ -42,6 +42,13 @@
 "preferred_label": "Reuben"
 },
 {
+"id": "person:Bilhah",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Bilhah"
+},
+{
 "id": "person:Leah",
 "type": "person",
 "confidence": 0.3,
@@ -54,13 +61,6 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "Rachel"
-},
-{
-"id": "person:Bilhah",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Bilhah"
 },
 {
 "id": "place:Mamre",
@@ -84,67 +84,11 @@
 "preferred_label": "Judah"
 },
 {
-"id": "person:Simeon.5",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Simeon"
-},
-{
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Joseph"
-},
-{
-"id": "person:Levi.3",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Levi"
-},
-{
 "id": "person:Abraham",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Abraham"
-},
-{
-"id": "person:Esau",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Esau"
-},
-{
-"id": "person:Zebulun",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Zebulun"
-},
-{
-"id": "person:Issachar",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Issachar"
-},
-{
-"id": "place:Paddan-aram",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Paddan-aram"
-},
-{
-"id": "person:Gad",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Gad"
 },
 {
 "id": "person:Benjamin",
@@ -154,18 +98,11 @@
 "preferred_label": "Benjamin"
 },
 {
-"id": "person:Dan",
+"id": "person:Joseph.10",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Dan"
-},
-{
-"id": "place:Hebron",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Hebron"
+"preferred_label": "Joseph"
 },
 {
 "id": "person:Naphtali",
@@ -175,6 +112,34 @@
 "preferred_label": "Naphtali"
 },
 {
+"id": "person:Gad",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Gad"
+},
+{
+"id": "person:Issachar",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Issachar"
+},
+{
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Levi"
+},
+{
+"id": "person:Dan",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Dan"
+},
+{
 "id": "person:Zilpah",
 "type": "person",
 "confidence": 0.2,
@@ -182,11 +147,46 @@
 "preferred_label": "Zilpah"
 },
 {
+"id": "person:Zebulun",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Zebulun"
+},
+{
+"id": "place:Hebron",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Hebron"
+},
+{
+"id": "place:Paddan-aram",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Paddan-aram"
+},
+{
 "id": "person:Asher",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Asher"
+},
+{
+"id": "person:Esau",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Esau"
+},
+{
+"id": "person:Simeon.5",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Simeon"
 },
 {
 "id": "realia:Tent",

@@ -41,18 +41,18 @@
 "preferred_label": "Herod"
 },
 {
-"id": "keyterm:Church",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "Church"
-},
-{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "Peter"
+},
+{
+"id": "keyterm:Church",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "Church"
 },
 {
 "id": "person:James",
@@ -69,18 +69,18 @@
 "preferred_label": "Prison"
 },
 {
-"id": "group:Tyre",
-"type": "group",
-"confidence": 0.215,
-"match_method": "canonical",
-"preferred_label": "Tyrians"
-},
-{
 "id": "person:Blastus",
 "type": "person",
 "confidence": 0.215,
 "match_method": "canonical",
 "preferred_label": "Blastus"
+},
+{
+"id": "group:Tyre",
+"type": "group",
+"confidence": 0.215,
+"match_method": "canonical",
+"preferred_label": "Tyrians"
 },
 {
 "id": "person:John.2",
@@ -90,11 +90,11 @@
 "preferred_label": "John"
 },
 {
-"id": "keyterm:Passover",
-"type": "keyterm",
+"id": "group:Sidon",
+"type": "group",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Passover"
+"preferred_label": "Sidonians"
 },
 {
 "id": "group:Jews",
@@ -104,11 +104,11 @@
 "preferred_label": "Jews"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Glory"
+"preferred_label": "Passover"
 },
 {
 "id": "deity:Angel",
@@ -118,11 +118,11 @@
 "preferred_label": "An Angel"
 },
 {
-"id": "keyterm:Peace",
+"id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Make Peace"
+"preferred_label": "Pray"
 },
 {
 "id": "group:GenericGroup",
@@ -132,11 +132,11 @@
 "preferred_label": "A Group of People"
 },
 {
-"id": "keyterm:Pray",
+"id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Pray"
+"preferred_label": "Glory"
 },
 {
 "id": "keyterm:Persuade",
@@ -153,18 +153,18 @@
 "preferred_label": "Sidon"
 },
 {
-"id": "group:Sidon",
-"type": "group",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Sidonians"
-},
-{
 "id": "place:Tyre",
 "type": "place",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "Tyre"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Make Peace"
 },
 {
 "id": "realia:Bedroom",
@@ -174,11 +174,11 @@
 "preferred_label": "Bedroom"
 },
 {
-"id": "realia:Clothing",
+"id": "realia:JudgmentSeat",
 "type": "realia",
 "confidence": 0.135,
 "match_method": "canonical",
-"preferred_label": "Clothing"
+"preferred_label": "Judgment Seat"
 },
 {
 "id": "fauna:Maggot",
@@ -188,11 +188,11 @@
 "preferred_label": "Worm"
 },
 {
-"id": "realia:JudgmentSeat",
+"id": "realia:Clothing",
 "type": "realia",
 "confidence": 0.135,
 "match_method": "canonical",
-"preferred_label": "Judgment Seat"
+"preferred_label": "Clothing"
 }
 ]
 }

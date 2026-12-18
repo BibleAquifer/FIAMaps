@@ -62,6 +62,13 @@
 "preferred_label": "Bethany"
 },
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.2982,
+"match_method": "canonical",
+"preferred_label": "LORD"
+},
+{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.2982,
@@ -74,13 +81,6 @@
 "confidence": 0.2982,
 "match_method": "canonical",
 "preferred_label": "A Group of People"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2982,
-"match_method": "canonical",
-"preferred_label": "LORD"
 },
 {
 "id": "place:Bethphage",
@@ -111,18 +111,18 @@
 "preferred_label": "Olive Tree"
 },
 {
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.2321,
-"match_method": "canonical",
-"preferred_label": "Make Peace"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2321,
 "match_method": "canonical",
 "preferred_label": "Name"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.2321,
+"match_method": "canonical",
+"preferred_label": "Make Peace"
 },
 {
 "id": "place:OlivesMount",
@@ -132,18 +132,18 @@
 "preferred_label": "Mount of Olives"
 },
 {
-"id": "realia:Clothing",
-"type": "realia",
-"confidence": 0.1721,
-"match_method": "canonical",
-"preferred_label": "Clothing"
-},
-{
 "id": "realia:Cloak",
 "type": "realia",
 "confidence": 0.1721,
 "match_method": "canonical",
 "preferred_label": "Cloak"
+},
+{
+"id": "realia:Clothing",
+"type": "realia",
+"confidence": 0.1721,
+"match_method": "canonical",
+"preferred_label": "Clothing"
 },
 {
 "id": "group:GenericDisciples",
@@ -153,46 +153,11 @@
 "preferred_label": "A Group of Disciples"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "David"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Glory"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Sky"
-},
-{
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "To Command"
-},
-{
 "id": "group:Pharisee",
 "type": "group",
 "confidence": 0.1661,
 "match_method": "canonical",
 "preferred_label": "Pharisees"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Ability"
 },
 {
 "id": "keyterm:AskFor",
@@ -202,11 +167,46 @@
 "preferred_label": "Ask for"
 },
 {
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Sky"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Glory"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Ability"
+},
+{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
 "preferred_label": "Kingdom"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "David"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "To Command"
 },
 {
 "id": "flora:Rush",

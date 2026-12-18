@@ -49,13 +49,6 @@
 "preferred_label": "Defilement"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.245,
-"match_method": "canonical",
-"preferred_label": "Be a Disciple"
-},
-{
 "id": "group:Pharisee",
 "type": "group",
 "confidence": 0.245,
@@ -63,11 +56,11 @@
 "preferred_label": "Pharisees"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1725,
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.245,
 "match_method": "canonical",
-"preferred_label": "A Group of Disciples"
+"preferred_label": "Be a Disciple"
 },
 {
 "id": "keyterm:Blaspheme",
@@ -77,46 +70,11 @@
 "preferred_label": "Blaspheme"
 },
 {
-"id": "keyterm:Fornication",
-"type": "keyterm",
+"id": "group:GenericDisciples",
+"type": "group",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "Fornication"
-},
-{
-"id": "person:Isaiah",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Isaiah"
-},
-{
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Commandment"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "keyterm:Heavenly",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Heavenly"
-},
-{
-"id": "keyterm:Parable",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Parable"
+"preferred_label": "A Group of Disciples"
 },
 {
 "id": "keyterm:Speak",
@@ -133,11 +91,46 @@
 "preferred_label": "Worship"
 },
 {
+"id": "keyterm:Heavenly",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Heavenly"
+},
+{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "Peter"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Jesus"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Fornication"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Commandment"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Offering",
@@ -147,11 +140,18 @@
 "preferred_label": "Offering"
 },
 {
-"id": "person:Jesus.2",
+"id": "keyterm:Parable",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Parable"
+},
+{
+"id": "person:Isaiah",
 "type": "person",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "Jesus"
+"preferred_label": "Isaiah"
 }
 ]
 }

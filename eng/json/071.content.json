@@ -49,13 +49,6 @@
 "preferred_label": "Believe"
 },
 {
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "Symbol"
-},
-{
 "id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2692,
@@ -63,11 +56,11 @@
 "preferred_label": "Passover"
 },
 {
-"id": "keyterm:Disciple",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "Be a Disciple"
+"preferred_label": "Symbol"
 },
 {
 "id": "place:Jerusalem",
@@ -77,11 +70,25 @@
 "preferred_label": "Jerusalem"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "Be a Disciple"
+},
+{
 "id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.2092,
 "match_method": "canonical",
 "preferred_label": "Sheep"
+},
+{
+"id": "fauna:Dove",
+"type": "fauna",
+"confidence": 0.2092,
+"match_method": "canonical",
+"preferred_label": "Dove"
 },
 {
 "id": "realia:House",
@@ -98,46 +105,11 @@
 "preferred_label": "Cattle"
 },
 {
-"id": "fauna:Dove",
-"type": "fauna",
-"confidence": 0.2092,
-"match_method": "canonical",
-"preferred_label": "Dove"
-},
-{
 "id": "keyterm:Extremely",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Extremely"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Body"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Bear Witness"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Name"
-},
-{
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Written"
 },
 {
 "id": "deity:Lord",
@@ -154,11 +126,32 @@
 "preferred_label": "Resurrection"
 },
 {
-"id": "realia:Rope",
-"type": "realia",
-"confidence": 0.14,
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Rope"
+"preferred_label": "Body"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Name"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Bear Witness"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Written"
 },
 {
 "id": "realia:Whip",
@@ -166,6 +159,13 @@
 "confidence": 0.14,
 "match_method": "canonical",
 "preferred_label": "Whip"
+},
+{
+"id": "realia:Rope",
+"type": "realia",
+"confidence": 0.14,
+"match_method": "canonical",
+"preferred_label": "Rope"
 }
 ]
 }

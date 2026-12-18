@@ -42,18 +42,18 @@
 "preferred_label": "Bless"
 },
 {
-"id": "place:Haran",
-"type": "place",
-"confidence": 0.3222,
-"match_method": "canonical",
-"preferred_label": "Haran"
-},
-{
 "id": "place:Canaan",
 "type": "place",
 "confidence": 0.3222,
 "match_method": "canonical",
 "preferred_label": "Canaan"
+},
+{
+"id": "place:Haran",
+"type": "place",
+"confidence": 0.3222,
+"match_method": "canonical",
+"preferred_label": "Haran"
 },
 {
 "id": "person:Lot",
@@ -63,18 +63,18 @@
 "preferred_label": "Lot"
 },
 {
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Altar"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Temple Altar"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Tabernacle Altar"
 },
 {
 "id": "realia:StoneAltar",
@@ -84,25 +84,18 @@
 "preferred_label": "Stone Altar"
 },
 {
-"id": "realia:Altar",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "Altar"
+"preferred_label": "Tabernacle Altar"
 },
 {
-"id": "place:Shechem",
+"id": "place:Ai",
 "type": "place",
 "confidence": 0.2222,
 "match_method": "canonical",
-"preferred_label": "Shechem"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.2222,
-"match_method": "canonical",
-"preferred_label": "Bethel"
+"preferred_label": "Ai"
 },
 {
 "id": "group:Canaan",
@@ -119,18 +112,25 @@
 "preferred_label": "Oak of Moreh"
 },
 {
-"id": "place:Ai",
+"id": "place:Shechem",
 "type": "place",
 "confidence": 0.2222,
 "match_method": "canonical",
-"preferred_label": "Ai"
+"preferred_label": "Shechem"
 },
 {
-"id": "person:Sarah",
-"type": "person",
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.2222,
+"match_method": "canonical",
+"preferred_label": "Bethel"
+},
+{
+"id": "place:Negeb",
+"type": "place",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Sarah"
+"preferred_label": "Negev"
 },
 {
 "id": "keyterm:Curse",
@@ -140,11 +140,11 @@
 "preferred_label": "To Curse"
 },
 {
-"id": "place:Negeb",
-"type": "place",
+"id": "person:Sarah",
+"type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Negev"
+"preferred_label": "Sarah"
 },
 {
 "id": "flora:Oak",

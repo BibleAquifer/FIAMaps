@@ -49,25 +49,18 @@
 "preferred_label": "Intention"
 },
 {
-"id": "place:Tigris",
-"type": "place",
-"confidence": 0.1795,
-"match_method": "canonical",
-"preferred_label": "Tigris River"
-},
-{
-"id": "place:Gihon",
-"type": "place",
-"confidence": 0.1795,
-"match_method": "canonical",
-"preferred_label": "Gihon"
-},
-{
 "id": "place:Euphrates",
 "type": "place",
 "confidence": 0.1795,
 "match_method": "canonical",
 "preferred_label": "Euphrates River"
+},
+{
+"id": "place:Tigris",
+"type": "place",
+"confidence": 0.1795,
+"match_method": "canonical",
+"preferred_label": "Tigris River"
 },
 {
 "id": "place:Havilah",
@@ -84,11 +77,11 @@
 "preferred_label": "Cush"
 },
 {
-"id": "place:Cush.2",
+"id": "place:Gihon",
 "type": "place",
-"confidence": 0.1705,
+"confidence": 0.1795,
 "match_method": "canonical",
-"preferred_label": "Cush"
+"preferred_label": "Gihon"
 },
 {
 "id": "place:Assyria",
@@ -98,11 +91,11 @@
 "preferred_label": "Assyria"
 },
 {
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1105,
+"id": "place:Cush.2",
+"type": "place",
+"confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Cattle"
+"preferred_label": "Cush"
 },
 {
 "id": "flora:Grass",
@@ -110,6 +103,13 @@
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "Grass"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "Cattle"
 }
 ]
 }

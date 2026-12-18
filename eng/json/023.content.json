@@ -21,6 +21,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "Authority"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3125,
@@ -33,13 +40,6 @@
 "confidence": 0.3125,
 "match_method": "canonical",
 "preferred_label": "Ability"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "Authority"
 },
 {
 "id": "realia:Synagogue",
@@ -56,11 +56,11 @@
 "preferred_label": "Capernaum"
 },
 {
-"id": "place:Nazareth",
-"type": "place",
+"id": "keyterm:Holy",
+"type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Nazareth"
+"preferred_label": "Holy"
 },
 {
 "id": "place:Galilee",
@@ -84,11 +84,11 @@
 "preferred_label": "LORD"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
+"id": "place:Nazareth",
+"type": "place",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Holy"
+"preferred_label": "Nazareth"
 },
 {
 "id": "keyterm:Command",

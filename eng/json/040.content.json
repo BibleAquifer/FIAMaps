@@ -82,6 +82,13 @@
 "preferred_label": "Fly"
 },
 {
+"id": "keyterm:BelieveIn",
+"type": "keyterm",
+"confidence": 0.3429,
+"match_method": "canonical",
+"preferred_label": "Believe In"
+},
+{
 "id": "group:Egypt",
 "type": "group",
 "confidence": 0.3429,
@@ -94,13 +101,6 @@
 "confidence": 0.3429,
 "match_method": "canonical",
 "preferred_label": "Aaron"
-},
-{
-"id": "keyterm:BelieveIn",
-"type": "keyterm",
-"confidence": 0.3429,
-"match_method": "canonical",
-"preferred_label": "Believe In"
 },
 {
 "id": "realia:House",
@@ -117,6 +117,13 @@
 "preferred_label": "Force to Serve"
 },
 {
+"id": "fauna:Fish",
+"type": "fauna",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "Fish"
+},
+{
 "id": "fauna:Snake",
 "type": "fauna",
 "confidence": 0.1614,
@@ -124,11 +131,46 @@
 "preferred_label": "Snake"
 },
 {
-"id": "fauna:Fish",
-"type": "fauna",
-"confidence": 0.1614,
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Fish"
+"preferred_label": "Abraham"
+},
+{
+"id": "keyterm:InfectiousSkinDisease",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Infectious Skin Disease"
+},
+{
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Levi"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Isaac"
+},
+{
+"id": "keyterm:MiraculousSign",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Miraculous Sign"
 },
 {
 "id": "group:Hebrews",
@@ -145,53 +187,11 @@
 "preferred_label": "Goshen"
 },
 {
-"id": "person:Levi.3",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Levi"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Abraham"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "keyterm:MiraculousSign",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Miraculous Sign"
-},
-{
-"id": "keyterm:InfectiousSkinDisease",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Infectious Skin Disease"
-},
-{
 "id": "group:Levi",
 "type": "group",
 "confidence": 0.1607,
 "match_method": "canonical",
 "preferred_label": "Tribe of Levi"
-},
-{
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Isaac"
 },
 {
 "id": "realia:Image",

@@ -28,25 +28,11 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "Elijah"
-},
-{
 "id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "Holy"
-},
-{
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "A Group of People"
 },
 {
 "id": "keyterm:Resurrection",
@@ -56,39 +42,25 @@
 "preferred_label": "Resurrection"
 },
 {
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "A Group of People"
+},
+{
+"id": "person:Elijah",
+"type": "person",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Elijah"
+},
+{
 "id": "realia:Grave",
 "type": "realia",
 "confidence": 0.215,
 "match_method": "canonical",
 "preferred_label": "Grave"
-},
-{
-"id": "person:Zebedee",
-"type": "person",
-"confidence": 0.2042,
-"match_method": "canonical",
-"preferred_label": "Zebedee"
-},
-{
-"id": "person:Mary.2",
-"type": "person",
-"confidence": 0.2042,
-"match_method": "canonical",
-"preferred_label": "Mary"
-},
-{
-"id": "person:Marymagdalene",
-"type": "person",
-"confidence": 0.2042,
-"match_method": "canonical",
-"preferred_label": "Mary Magdalene"
-},
-{
-"id": "person:Joseph.5",
-"type": "person",
-"confidence": 0.2042,
-"match_method": "canonical",
-"preferred_label": "Joseph"
 },
 {
 "id": "person:James.4",
@@ -98,46 +70,39 @@
 "preferred_label": "James"
 },
 {
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1875,
+"id": "person:Marymagdalene",
+"type": "person",
+"confidence": 0.2042,
 "match_method": "canonical",
-"preferred_label": "Body"
+"preferred_label": "Mary Magdalene"
 },
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1875,
+"id": "person:Mary.2",
+"type": "person",
+"confidence": 0.2042,
 "match_method": "canonical",
-"preferred_label": "True"
+"preferred_label": "Mary"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1875,
+"id": "person:Zebedee",
+"type": "person",
+"confidence": 0.2042,
 "match_method": "canonical",
-"preferred_label": "Fear"
+"preferred_label": "Zebedee"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1875,
+"id": "person:Joseph.5",
+"type": "person",
+"confidence": 0.2042,
 "match_method": "canonical",
-"preferred_label": "Spirit"
+"preferred_label": "Joseph"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Salvation"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Galilee"
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Serve",
@@ -147,11 +112,46 @@
 "preferred_label": "Serve"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Body.3",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "Body"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Spirit"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Galilee"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Fear"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Salvation"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "True"
 },
 {
 "id": "realia:Curtain",

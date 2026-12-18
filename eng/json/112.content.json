@@ -21,13 +21,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.385,
-"match_method": "canonical",
-"preferred_label": "Baptism"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.385,
@@ -40,6 +33,13 @@
 "confidence": 0.385,
 "match_method": "canonical",
 "preferred_label": "John"
+},
+{
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.385,
+"match_method": "canonical",
+"preferred_label": "Baptism"
 },
 {
 "id": "person:Jesus.2",
@@ -63,11 +63,11 @@
 "preferred_label": "Bethany"
 },
 {
-"id": "group:Pharisee",
+"id": "group:Levi",
 "type": "group",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Pharisees"
+"preferred_label": "Tribe of Levi"
 },
 {
 "id": "place:Jordan",
@@ -77,18 +77,18 @@
 "preferred_label": "Jordan River"
 },
 {
-"id": "group:Levi",
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "group:Pharisee",
 "type": "group",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Tribe of Levi"
-},
-{
-"id": "person:Isaiah",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Isaiah"
+"preferred_label": "Pharisees"
 },
 {
 "id": "person:Levi.3",
@@ -105,11 +105,18 @@
 "preferred_label": "Bear Witness"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "LORD"
+},
+{
+"id": "person:Isaiah",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Isaiah"
 },
 {
 "id": "group:Jews",
@@ -117,13 +124,6 @@
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "Jews"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "LORD"
 },
 {
 "id": "realia:Strap",

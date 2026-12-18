@@ -35,18 +35,18 @@
 "preferred_label": "Egypt"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.3727,
-"match_method": "canonical",
-"preferred_label": "To Cause to Happen"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3727,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.3727,
+"match_method": "canonical",
+"preferred_label": "To Cause to Happen"
 },
 {
 "id": "person:Joseph.4",
@@ -56,18 +56,18 @@
 "preferred_label": "Joseph"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
 "id": "deity:Angel",
 "type": "deity",
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "An Angel"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "Israel"
 },
 {
 "id": "person:Jeremiah.6",
@@ -91,6 +91,13 @@
 "preferred_label": "Archelaus"
 },
 {
+"id": "person:Rachel",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Rachel"
+},
+{
 "id": "place:Ramah.2",
 "type": "place",
 "confidence": 0.1909,
@@ -98,32 +105,11 @@
 "preferred_label": "Ramah"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Life"
-},
-{
-"id": "place:Galilee",
+"id": "place:Judea",
 "type": "place",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Galilee"
-},
-{
-"id": "person:Rachel",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Rachel"
+"preferred_label": "Judea"
 },
 {
 "id": "keyterm:AskFor",
@@ -147,11 +133,25 @@
 "preferred_label": "Bethlehem"
 },
 {
-"id": "place:Judea",
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Life"
+},
+{
+"id": "place:Galilee",
 "type": "place",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Judea"
+"preferred_label": "Galilee"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Fear"
 }
 ]
 }

@@ -70,11 +70,11 @@
 "preferred_label": "Simon"
 },
 {
-"id": "place:Caesarea",
-"type": "place",
+"id": "keyterm:Defilement",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Caesarea"
+"preferred_label": "Defilement"
 },
 {
 "id": "keyterm:BowDown",
@@ -98,11 +98,11 @@
 "preferred_label": "Jews"
 },
 {
-"id": "keyterm:Defilement",
-"type": "keyterm",
+"id": "place:Caesarea",
+"type": "place",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Defilement"
+"preferred_label": "Caesarea"
 },
 {
 "id": "realia:Leather",

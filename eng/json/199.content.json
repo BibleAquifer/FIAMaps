@@ -49,13 +49,6 @@
 "preferred_label": "Dan"
 },
 {
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.2321,
-"match_method": "canonical",
-"preferred_label": "Joseph"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.2321,
@@ -63,25 +56,11 @@
 "preferred_label": "LORD"
 },
 {
-"id": "person:Simeon.5",
+"id": "person:Joseph.10",
 "type": "person",
-"confidence": 0.1732,
+"confidence": 0.2321,
 "match_method": "canonical",
-"preferred_label": "Simeon"
-},
-{
-"id": "person:Zebulun",
-"type": "person",
-"confidence": 0.1732,
-"match_method": "canonical",
-"preferred_label": "Zebulun"
-},
-{
-"id": "person:Issachar",
-"type": "person",
-"confidence": 0.1732,
-"match_method": "canonical",
-"preferred_label": "Issachar"
+"preferred_label": "Joseph"
 },
 {
 "id": "person:Shiloh",
@@ -98,6 +77,20 @@
 "preferred_label": "Gad"
 },
 {
+"id": "person:Issachar",
+"type": "person",
+"confidence": 0.1732,
+"match_method": "canonical",
+"preferred_label": "Issachar"
+},
+{
+"id": "person:Zebulun",
+"type": "person",
+"confidence": 0.1732,
+"match_method": "canonical",
+"preferred_label": "Zebulun"
+},
+{
 "id": "place:Sidon",
 "type": "place",
 "confidence": 0.1732,
@@ -110,6 +103,20 @@
 "confidence": 0.1732,
 "match_method": "canonical",
 "preferred_label": "Asher"
+},
+{
+"id": "person:Simeon.5",
+"type": "person",
+"confidence": 0.1732,
+"match_method": "canonical",
+"preferred_label": "Simeon"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.1721,
+"match_method": "canonical",
+"preferred_label": "Wine"
 },
 {
 "id": "fauna:Donkey",
@@ -126,11 +133,11 @@
 "preferred_label": "Vine"
 },
 {
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.1721,
+"id": "person:Reuben",
+"type": "person",
+"confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "Wine"
+"preferred_label": "Reuben"
 },
 {
 "id": "keyterm:Arrow",
@@ -140,46 +147,11 @@
 "preferred_label": "Arrow"
 },
 {
-"id": "person:Levi.3",
+"id": "person:Benjamin",
 "type": "person",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "Levi"
-},
-{
-"id": "person:Reuben",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Reuben"
-},
-{
-"id": "keyterm:Delight",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Delight"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Salvation"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Force to Serve"
-},
-{
-"id": "keyterm:Dishonor",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "To Dishonor"
+"preferred_label": "Benjamin"
 },
 {
 "id": "person:Naphtali",
@@ -189,11 +161,32 @@
 "preferred_label": "Naphtali"
 },
 {
-"id": "keyterm:Curse",
+"id": "keyterm:Dishonor",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "To Curse"
+"preferred_label": "To Dishonor"
+},
+{
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Levi"
+},
+{
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Force to Serve"
+},
+{
+"id": "keyterm:Delight",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Delight"
 },
 {
 "id": "keyterm:Strength",
@@ -203,11 +196,18 @@
 "preferred_label": "Strength"
 },
 {
-"id": "person:Benjamin",
-"type": "person",
+"id": "keyterm:Curse",
+"type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "Benjamin"
+"preferred_label": "To Curse"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Salvation"
 },
 {
 "id": "fauna:Viper",
@@ -224,11 +224,11 @@
 "preferred_label": "Lion"
 },
 {
-"id": "fauna:Deer",
+"id": "fauna:Horse",
 "type": "fauna",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "Deer"
+"preferred_label": "Horse"
 },
 {
 "id": "fauna:Snake",
@@ -238,46 +238,11 @@
 "preferred_label": "Snake"
 },
 {
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Ship"
-},
-{
 "id": "realia:Bed",
 "type": "realia",
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "Bed"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Goat"
-},
-{
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Horse"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Sheep"
-},
-{
-"id": "realia:Sword",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Sword"
 },
 {
 "id": "realia:Bow",
@@ -287,11 +252,32 @@
 "preferred_label": "Bow"
 },
 {
-"id": "realia:Staff",
-"type": "realia",
+"id": "fauna:Wolf",
+"type": "fauna",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "Staff"
+"preferred_label": "Wolf"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Sheep"
+},
+{
+"id": "fauna:Deer",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Deer"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Cattle"
 },
 {
 "id": "realia:Rod",
@@ -299,6 +285,13 @@
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "Rod"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Flock"
 },
 {
 "id": "realia:Sheepfold",
@@ -315,25 +308,32 @@
 "preferred_label": "Arrow"
 },
 {
-"id": "fauna:Wolf",
-"type": "fauna",
+"id": "realia:Sword",
+"type": "realia",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "Wolf"
+"preferred_label": "Sword"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "realia:Ship",
+"type": "realia",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "Flock"
+"preferred_label": "Ship"
 },
 {
-"id": "fauna:Bull",
+"id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "Cattle"
+"preferred_label": "Goat"
+},
+{
+"id": "realia:Staff",
+"type": "realia",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Staff"
 }
 ]
 }

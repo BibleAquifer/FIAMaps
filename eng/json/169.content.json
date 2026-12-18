@@ -34,6 +34,13 @@
 "preferred_label": "Macedonia"
 },
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "LORD"
+},
+{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.34,
@@ -55,13 +62,6 @@
 "preferred_label": "Moses"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "place:Troas",
 "type": "place",
 "confidence": 0.2733,
@@ -76,25 +76,11 @@
 "preferred_label": "Mysia"
 },
 {
-"id": "group:Hebrews",
-"type": "group",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Hebrews"
-},
-{
 "id": "person:Paul",
 "type": "person",
 "confidence": 0.26,
 "match_method": "canonical",
 "preferred_label": "Paul"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Holy Spirit"
 },
 {
 "id": "keyterm:AskFor",
@@ -104,18 +90,25 @@
 "preferred_label": "Ask for"
 },
 {
+"id": "group:Hebrews",
+"type": "group",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Hebrews"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Holy Spirit"
+},
+{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Temple"
-},
-{
-"id": "place:Phrygia",
-"type": "place",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Phrygia"
 },
 {
 "id": "place:Asia",
@@ -125,39 +118,11 @@
 "preferred_label": "Asia"
 },
 {
-"id": "place:Bithynia",
-"type": "place",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Bithynia"
-},
-{
-"id": "person:Lydia",
+"id": "person:Pharaoh.5",
 "type": "person",
 "confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "Lydia"
-},
-{
-"id": "place:Samothrace",
-"type": "place",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Samothrace"
-},
-{
-"id": "place:Philippi",
-"type": "place",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Philippi"
-},
-{
-"id": "place:Neapolis",
-"type": "place",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Neapolis"
+"preferred_label": "Pharaoh"
 },
 {
 "id": "place:Galatia",
@@ -167,6 +132,20 @@
 "preferred_label": "Galatia"
 },
 {
+"id": "place:Philippi",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Philippi"
+},
+{
+"id": "place:Phrygia",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Phrygia"
+},
+{
 "id": "place:Thyatira",
 "type": "place",
 "confidence": 0.1933,
@@ -174,18 +153,32 @@
 "preferred_label": "Thyatira"
 },
 {
-"id": "person:Pharaoh.5",
+"id": "place:Bithynia",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Bithynia"
+},
+{
+"id": "place:Neapolis",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Neapolis"
+},
+{
+"id": "place:Samothrace",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Samothrace"
+},
+{
+"id": "person:Lydia",
 "type": "person",
 "confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "Pharaoh"
-},
-{
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Baptism"
+"preferred_label": "Lydia"
 },
 {
 "id": "keyterm:Heart",
@@ -195,67 +188,11 @@
 "preferred_label": "Heart"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
-"id": "place:Midian",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Midian"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Rome"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Good News"
-},
-{
 "id": "keyterm:Faithfulness",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "Faithfulness"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Name"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Pray"
-},
-{
-"id": "keyterm:Worship",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Worship"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Decided"
 },
 {
 "id": "keyterm:Sabbath",
@@ -265,11 +202,74 @@
 "preferred_label": "Sabbath"
 },
 {
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Pray"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Name"
+},
+{
+"id": "keyterm:Worship",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Worship"
+},
+{
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Baptism"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "Jesus"
+},
+{
+"id": "place:Midian",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Midian"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Good News"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Fear"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Decided"
+},
+{
+"id": "place:Rome",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Rome"
 },
 {
 "id": "realia:House",

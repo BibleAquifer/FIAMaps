@@ -70,11 +70,25 @@
 "preferred_label": "Bethsaida"
 },
 {
-"id": "keyterm:True",
-"type": "keyterm",
+"id": "person:Joseph.4",
+"type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "True"
+"preferred_label": "Joseph"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "LORD"
+},
+{
+"id": "person:Andrew",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Andrew"
 },
 {
 "id": "keyterm:Law",
@@ -84,11 +98,11 @@
 "preferred_label": "Law"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
+"id": "group:Israel",
+"type": "group",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Believe"
+"preferred_label": "Israelites"
 },
 {
 "id": "deity:Angel",
@@ -105,11 +119,11 @@
 "preferred_label": "Sky"
 },
 {
-"id": "group:Israel",
-"type": "group",
+"id": "person:Peter",
+"type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Israelites"
+"preferred_label": "Peter"
 },
 {
 "id": "place:Galilee",
@@ -119,18 +133,18 @@
 "preferred_label": "Galilee"
 },
 {
-"id": "person:Andrew",
-"type": "person",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Andrew"
+"preferred_label": "Believe"
 },
 {
-"id": "person:Peter",
-"type": "person",
+"id": "keyterm:Surely",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Peter"
+"preferred_label": "Surely!"
 },
 {
 "id": "keyterm:Good",
@@ -147,25 +161,11 @@
 "preferred_label": "Moses"
 },
 {
-"id": "person:Joseph.4",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Joseph"
-},
-{
-"id": "keyterm:Surely",
+"id": "keyterm:True",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Surely!"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "True"
 }
 ]
 }

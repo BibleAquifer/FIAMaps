@@ -21,13 +21,6 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Samaria",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Samaria"
-},
-{
 "id": "keyterm:Cleanse.2",
 "type": "keyterm",
 "confidence": 0.3,
@@ -42,6 +35,13 @@
 "preferred_label": "Glory"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Jesus"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3,
@@ -49,11 +49,11 @@
 "preferred_label": "LORD"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "place:Samaria",
+"type": "place",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "Jesus"
+"preferred_label": "Samaria"
 },
 {
 "id": "keyterm:Believe",
@@ -70,6 +70,13 @@
 "preferred_label": "Galilee"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
 "id": "keyterm:Mercy",
 "type": "keyterm",
 "confidence": 0.2,
@@ -82,13 +89,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Samaritans"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Salvation",

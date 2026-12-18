@@ -21,18 +21,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.385,
-"match_method": "canonical",
-"preferred_label": "Paul"
-},
-{
 "id": "person:Festus",
 "type": "person",
 "confidence": 0.385,
 "match_method": "canonical",
 "preferred_label": "Festus"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.385,
+"match_method": "canonical",
+"preferred_label": "Paul"
 },
 {
 "id": "person:Agrippa",
@@ -63,13 +63,6 @@
 "preferred_label": "Augustus"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Jews"
-},
-{
 "id": "keyterm:Forgive",
 "type": "keyterm",
 "confidence": 0.195,
@@ -77,46 +70,11 @@
 "preferred_label": "Forgive"
 },
 {
-"id": "keyterm:CallUpon",
-"type": "keyterm",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Call Upon"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Rome"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Life"
-},
-{
-"id": "person:Felix",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Felix"
-},
-{
-"id": "person:Claudius",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Claudius"
-},
-{
-"id": "keyterm:Condemn",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Condemn"
+"preferred_label": "Jews"
 },
 {
 "id": "place:Caesarea",
@@ -126,13 +84,6 @@
 "preferred_label": "Caesarea"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Decided"
-},
-{
 "id": "keyterm:Decision",
 "type": "keyterm",
 "confidence": 0.195,
@@ -140,11 +91,60 @@
 "preferred_label": "Decision"
 },
 {
+"id": "keyterm:CallUpon",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Call Upon"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "Jesus"
+},
+{
+"id": "keyterm:Condemn",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Condemn"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Life"
+},
+{
+"id": "person:Claudius",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Claudius"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Decided"
+},
+{
+"id": "place:Rome",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Rome"
+},
+{
+"id": "person:Felix",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Felix"
 },
 {
 "id": "realia:JudgmentSeat",

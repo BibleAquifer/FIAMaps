@@ -97,25 +97,11 @@
 "preferred_label": "Ur"
 },
 {
-"id": "place:Mamre",
-"type": "place",
+"id": "person:Lot",
+"type": "person",
 "confidence": 0.2423,
 "match_method": "canonical",
-"preferred_label": "Mamre"
-},
-{
-"id": "place:Chaldea",
-"type": "place",
-"confidence": 0.2423,
-"match_method": "canonical",
-"preferred_label": "Chaldea"
-},
-{
-"id": "group:Chaldea",
-"type": "group",
-"confidence": 0.2423,
-"match_method": "canonical",
-"preferred_label": "Chaldeans"
+"preferred_label": "Lot"
 },
 {
 "id": "place:Haran",
@@ -125,6 +111,20 @@
 "preferred_label": "Haran"
 },
 {
+"id": "group:Chaldea",
+"type": "group",
+"confidence": 0.2423,
+"match_method": "canonical",
+"preferred_label": "Chaldeans"
+},
+{
+"id": "place:Mamre",
+"type": "place",
+"confidence": 0.2423,
+"match_method": "canonical",
+"preferred_label": "Mamre"
+},
+{
 "id": "place:Hebron",
 "type": "place",
 "confidence": 0.2423,
@@ -132,11 +132,11 @@
 "preferred_label": "Hebron"
 },
 {
-"id": "person:Lot",
-"type": "person",
+"id": "place:Chaldea",
+"type": "place",
 "confidence": 0.2423,
 "match_method": "canonical",
-"preferred_label": "Lot"
+"preferred_label": "Chaldea"
 },
 {
 "id": "person:Nahor.2",
@@ -153,18 +153,18 @@
 "preferred_label": "Shekel"
 },
 {
-"id": "person:Milcah",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Milcah"
-},
-{
 "id": "person:Iscah",
 "type": "person",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "Iscah"
+},
+{
+"id": "person:Milcah",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Milcah"
 },
 {
 "id": "person:Zohar",
@@ -174,18 +174,18 @@
 "preferred_label": "Zohar"
 },
 {
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Hittites"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1673,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Hittites"
 }
 ]
 }

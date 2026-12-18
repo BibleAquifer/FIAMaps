@@ -34,18 +34,11 @@
 "preferred_label": "Bethsaida"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2409,
 "match_method": "canonical",
-"preferred_label": "Be a Disciple"
-},
-{
-"id": "person:Herod.2",
-"type": "person",
-"confidence": 0.2409,
-"match_method": "canonical",
-"preferred_label": "Herod Antipas"
+"preferred_label": "LORD"
 },
 {
 "id": "person:John",
@@ -62,11 +55,11 @@
 "preferred_label": "Serve"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "person:Herod.2",
+"type": "person",
 "confidence": 0.2409,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "Herod Antipas"
 },
 {
 "id": "keyterm:Kingdom",
@@ -74,6 +67,13 @@
 "confidence": 0.2409,
 "match_method": "canonical",
 "preferred_label": "Kingdom"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2409,
+"match_method": "canonical",
+"preferred_label": "Be a Disciple"
 },
 {
 "id": "realia:House",
@@ -90,11 +90,25 @@
 "preferred_label": "Fish"
 },
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Bless"
+},
+{
 "id": "group:GenericDisciples",
 "type": "group",
 "confidence": 0.1705,
 "match_method": "canonical",
 "preferred_label": "A Group of Disciples"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Resurrection"
 },
 {
 "id": "keyterm:Proclaim",
@@ -104,25 +118,18 @@
 "preferred_label": "Proclaim"
 },
 {
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Elijah"
-},
-{
-"id": "keyterm:Bless",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Bless"
+"preferred_label": "Ask for"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Authority.2",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Bear Witness"
+"preferred_label": "Authority"
 },
 {
 "id": "keyterm:Heaven",
@@ -130,6 +137,20 @@
 "confidence": 0.1705,
 "match_method": "canonical",
 "preferred_label": "Sky"
+},
+{
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Demons"
+},
+{
+"id": "person:Elijah",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Elijah"
 },
 {
 "id": "keyterm:GoodNews",
@@ -146,46 +167,11 @@
 "preferred_label": "Ability"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Demons"
-},
-{
-"id": "keyterm:Authority.2",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Authority"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Ask for"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Resurrection"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "Bag"
-},
-{
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "Tunic"
+"preferred_label": "Bear Witness"
 },
 {
 "id": "realia:Basket",
@@ -200,6 +186,20 @@
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "Temple"
+},
+{
+"id": "realia:Bag",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "Bag"
+},
+{
+"id": "realia:Tunic.2",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "Tunic"
 },
 {
 "id": "realia:Staff",

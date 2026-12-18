@@ -90,13 +90,6 @@
 "preferred_label": "Rod"
 },
 {
-"id": "place:Sin",
-"type": "place",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Wilderness of Sin"
-},
-{
 "id": "place:Massah",
 "type": "place",
 "confidence": 0.1906,
@@ -104,18 +97,18 @@
 "preferred_label": "Massah"
 },
 {
-"id": "place:Nile",
+"id": "place:Sin",
 "type": "place",
-"confidence": 0.1781,
+"confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "Nile River"
+"preferred_label": "Wilderness of Sin"
 },
 {
-"id": "place:Egypt",
-"type": "place",
+"id": "keyterm:Destroy",
+"type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Egypt"
+"preferred_label": "Destroy"
 },
 {
 "id": "place:Meribah",
@@ -132,11 +125,18 @@
 "preferred_label": "Mount Sinai"
 },
 {
-"id": "keyterm:Destroy",
-"type": "keyterm",
+"id": "place:Egypt",
+"type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Destroy"
+"preferred_label": "Egypt"
+},
+{
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Nile River"
 },
 {
 "id": "realia:Throne",
@@ -146,18 +146,25 @@
 "preferred_label": "Throne"
 },
 {
+"id": "realia:Scroll",
+"type": "realia",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "Scroll"
+},
+{
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "Altar"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
 "preferred_label": "Temple Altar"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "Tabernacle Altar"
 },
 {
 "id": "realia:StoneAltar",
@@ -174,18 +181,11 @@
 "preferred_label": "Sword"
 },
 {
-"id": "realia:Altar",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
-"preferred_label": "Altar"
-},
-{
-"id": "realia:Scroll",
-"type": "realia",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "Scroll"
+"preferred_label": "Tabernacle Altar"
 }
 ]
 }

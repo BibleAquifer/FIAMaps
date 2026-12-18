@@ -190,11 +190,11 @@
 "preferred_label": "Tabernacle Altar"
 },
 {
-"id": "realia:StoneAltar",
+"id": "realia:Altar",
 "type": "realia",
 "confidence": 0.2625,
 "match_method": "canonical",
-"preferred_label": "Stone Altar"
+"preferred_label": "Altar"
 },
 {
 "id": "realia:TempleAltar",
@@ -204,11 +204,11 @@
 "preferred_label": "Temple Altar"
 },
 {
-"id": "realia:Altar",
+"id": "realia:StoneAltar",
 "type": "realia",
 "confidence": 0.2625,
 "match_method": "canonical",
-"preferred_label": "Altar"
+"preferred_label": "Stone Altar"
 },
 {
 "id": "place:Elim",
@@ -218,6 +218,13 @@
 "preferred_label": "Elim"
 },
 {
+"id": "person:Miriam",
+"type": "person",
+"confidence": 0.2137,
+"match_method": "canonical",
+"preferred_label": "Miriam"
+},
+{
 "id": "keyterm:Decree",
 "type": "keyterm",
 "confidence": 0.2137,
@@ -225,11 +232,11 @@
 "preferred_label": "Decree"
 },
 {
-"id": "person:Miriam",
+"id": "person:Merari",
 "type": "person",
-"confidence": 0.2137,
+"confidence": 0.2112,
 "match_method": "canonical",
-"preferred_label": "Miriam"
+"preferred_label": "Merari"
 },
 {
 "id": "person:Levi.3",
@@ -239,20 +246,6 @@
 "preferred_label": "Levi"
 },
 {
-"id": "person:Ithamar",
-"type": "person",
-"confidence": 0.2112,
-"match_method": "canonical",
-"preferred_label": "Ithamar"
-},
-{
-"id": "place:Canaan",
-"type": "place",
-"confidence": 0.2112,
-"match_method": "canonical",
-"preferred_label": "Canaan"
-},
-{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.2112,
@@ -260,11 +253,18 @@
 "preferred_label": "Glory"
 },
 {
-"id": "place:SinaiMount",
-"type": "place",
+"id": "group:Levi",
+"type": "group",
 "confidence": 0.2112,
 "match_method": "canonical",
-"preferred_label": "Mount Sinai"
+"preferred_label": "Tribe of Levi"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.2112,
+"match_method": "canonical",
+"preferred_label": "Offering"
 }
 ]
 }

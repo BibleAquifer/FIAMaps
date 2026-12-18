@@ -28,18 +28,18 @@
 "preferred_label": "Jews"
 },
 {
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.4059,
-"match_method": "canonical",
-"preferred_label": "Paul"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.4059,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.4059,
+"match_method": "canonical",
+"preferred_label": "Paul"
 },
 {
 "id": "person:Gallio",
@@ -70,18 +70,18 @@
 "preferred_label": "Judgment Seat"
 },
 {
-"id": "place:Corinth",
-"type": "place",
-"confidence": 0.2647,
-"match_method": "canonical",
-"preferred_label": "Corinth"
-},
-{
 "id": "keyterm:Worship",
 "type": "keyterm",
 "confidence": 0.2647,
 "match_method": "canonical",
 "preferred_label": "Worship"
+},
+{
+"id": "place:Corinth",
+"type": "place",
+"confidence": 0.2647,
+"match_method": "canonical",
+"preferred_label": "Corinth"
 },
 {
 "id": "keyterm:Law",
@@ -98,18 +98,11 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "person:Justus.2",
-"type": "person",
+"id": "place:Achaia",
+"type": "place",
 "confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Justus"
-},
-{
-"id": "group:Corinth",
-"type": "group",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Corinthians"
+"preferred_label": "Achaia"
 },
 {
 "id": "group:Pontus",
@@ -119,25 +112,11 @@
 "preferred_label": "Pontus"
 },
 {
-"id": "place:Achaia",
-"type": "place",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Achaia"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Rome"
-},
-{
-"id": "person:Aquila",
+"id": "person:Justus.2",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Aquila"
+"preferred_label": "Justus"
 },
 {
 "id": "person:Crispus",
@@ -147,18 +126,18 @@
 "preferred_label": "Crispus"
 },
 {
-"id": "person:Claudius",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Claudius"
-},
-{
 "id": "person:Priscilla",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
 "preferred_label": "Priscilla"
+},
+{
+"id": "person:Aquila",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Aquila"
 },
 {
 "id": "person:Sosthenes",
@@ -175,18 +154,39 @@
 "preferred_label": "Pontus"
 },
 {
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.1765,
+"id": "person:Claudius",
+"type": "person",
+"confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Baptism"
+"preferred_label": "Claudius"
 },
 {
-"id": "keyterm:UnrighteousAct",
-"type": "keyterm",
+"id": "place:Rome",
+"type": "place",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Rome"
+},
+{
+"id": "group:Corinth",
+"type": "group",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Corinthians"
+},
+{
+"id": "place:Italy",
+"type": "place",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "Unrighteous Act"
+"preferred_label": "Italy"
+},
+{
+"id": "group:Greek",
+"type": "group",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Greeks"
 },
 {
 "id": "keyterm:Blaspheme",
@@ -196,18 +196,39 @@
 "preferred_label": "Blaspheme"
 },
 {
-"id": "keyterm:Believe",
+"id": "keyterm:Clean",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "Believe"
+"preferred_label": "Clean"
 },
 {
-"id": "place:Athens",
-"type": "place",
+"id": "person:Javan",
+"type": "person",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "Athens"
+"preferred_label": "Javan"
+},
+{
+"id": "keyterm:UnrighteousAct",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Unrighteous Act"
+},
+{
+"id": "person:Timothy",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Timothy"
+},
+{
+"id": "keyterm:Sabbath",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Sabbath"
 },
 {
 "id": "keyterm:Declare",
@@ -217,11 +238,53 @@
 "preferred_label": "Declare"
 },
 {
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Baptism"
+},
+{
 "id": "person:Silas",
 "type": "person",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "Silas"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Gentiles"
+},
+{
+"id": "place:Macedonia",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Macedonia"
+},
+{
+"id": "keyterm:Persuade",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Persuade"
+},
+{
+"id": "place:Athens",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Athens"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Believe"
 },
 {
 "id": "keyterm:Fear",
@@ -238,67 +301,11 @@
 "preferred_label": "Blood"
 },
 {
-"id": "keyterm:Clean",
-"type": "keyterm",
-"confidence": 0.1765,
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "Clean"
-},
-{
-"id": "place:Italy",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Italy"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Gentiles"
-},
-{
-"id": "group:Greek",
-"type": "group",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Greeks"
-},
-{
-"id": "keyterm:Persuade",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Persuade"
-},
-{
-"id": "place:Macedonia",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Macedonia"
-},
-{
-"id": "person:Timothy",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Timothy"
-},
-{
-"id": "person:Javan",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Javan"
-},
-{
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Sabbath"
+"preferred_label": "House"
 },
 {
 "id": "realia:Tent",
@@ -313,13 +320,6 @@
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "Clothing"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "House"
 }
 ]
 }

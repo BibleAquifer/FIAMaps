@@ -42,11 +42,11 @@
 "preferred_label": "Affection"
 },
 {
-"id": "keyterm:Bless",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Bless"
+"preferred_label": "Sky"
 },
 {
 "id": "group:GenericDisciples",
@@ -56,13 +56,6 @@
 "preferred_label": "A Group of Disciples"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Sky"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.18,
@@ -70,11 +63,46 @@
 "preferred_label": "Jesus"
 },
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Bless"
+},
+{
 "id": "realia:Basket",
 "type": "realia",
 "confidence": 0.1333,
 "match_method": "canonical",
 "preferred_label": "Basket"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Grass"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Ship"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Goat"
+},
+{
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Denarius"
 },
 {
 "id": "fauna:Lamb",
@@ -89,34 +117,6 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "Flock"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Goat"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Ship"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Grass"
-},
-{
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Denarius"
 }
 ]
 }

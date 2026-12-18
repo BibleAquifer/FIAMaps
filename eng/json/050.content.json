@@ -65,18 +65,18 @@
 "preferred_label": "Ask for"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.3891,
-"match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
 "id": "deity:Demons",
 "type": "deity",
 "confidence": 0.3891,
 "match_method": "canonical",
 "preferred_label": "Demons"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.3891,
+"match_method": "canonical",
+"preferred_label": "Fear"
 },
 {
 "id": "keyterm:Salvation",
@@ -128,18 +128,18 @@
 "preferred_label": "Gerasa"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2696,
-"match_method": "canonical",
-"preferred_label": "Believe"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2696,
 "match_method": "canonical",
 "preferred_label": "Name"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2696,
+"match_method": "canonical",
+"preferred_label": "Believe"
 },
 {
 "id": "realia:Grave",
@@ -212,18 +212,18 @@
 "preferred_label": "Temple"
 },
 {
+"id": "place:Decapolis",
+"type": "place",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Decapolis"
+},
+{
 "id": "person:Jairus",
 "type": "person",
 "confidence": 0.1594,
 "match_method": "canonical",
 "preferred_label": "Jairus"
-},
-{
-"id": "keyterm:Abyss",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Abyss"
 },
 {
 "id": "keyterm:HavingLittleFaith",
@@ -233,11 +233,11 @@
 "preferred_label": "Having Little Faith"
 },
 {
-"id": "place:Decapolis",
-"type": "place",
+"id": "keyterm:Abyss",
+"type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "Decapolis"
+"preferred_label": "Abyss"
 },
 {
 "id": "realia:Fetter",
@@ -247,18 +247,18 @@
 "preferred_label": "Fetter"
 },
 {
-"id": "keyterm:Body.3",
+"id": "person:GenericMale",
+"type": "person",
+"confidence": 0.1565,
+"match_method": "canonical",
+"preferred_label": "A Man"
+},
+{
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.1565,
 "match_method": "canonical",
-"preferred_label": "Body"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1565,
-"match_method": "canonical",
-"preferred_label": "A Group of Disciples"
+"preferred_label": "Truth"
 }
 ]
 }

@@ -90,18 +90,18 @@
 "preferred_label": "Machpelah"
 },
 {
-"id": "place:Mamre",
-"type": "place",
-"confidence": 0.2908,
-"match_method": "canonical",
-"preferred_label": "Mamre"
-},
-{
 "id": "place:Sodom",
 "type": "place",
 "confidence": 0.2908,
 "match_method": "canonical",
 "preferred_label": "Sodom"
+},
+{
+"id": "place:Mamre",
+"type": "place",
+"confidence": 0.2908,
+"match_method": "canonical",
+"preferred_label": "Mamre"
 },
 {
 "id": "person:Sarah",
@@ -111,18 +111,18 @@
 "preferred_label": "Sarah"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.2255,
-"match_method": "canonical",
-"preferred_label": "Goat"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.2255,
 "match_method": "canonical",
 "preferred_label": "Flock"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.2255,
+"match_method": "canonical",
+"preferred_label": "Goat"
 },
 {
 "id": "place:Jordan",
@@ -132,18 +132,18 @@
 "preferred_label": "Jordan River"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.2237,
-"match_method": "canonical",
-"preferred_label": "Egypt"
-},
-{
 "id": "place:Negeb",
 "type": "place",
 "confidence": 0.2237,
 "match_method": "canonical",
 "preferred_label": "Negev"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.2237,
+"match_method": "canonical",
+"preferred_label": "Egypt"
 },
 {
 "id": "realia:Shekel",
@@ -160,6 +160,20 @@
 "preferred_label": "Zohar"
 },
 {
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.1637,
+"match_method": "canonical",
+"preferred_label": "Altar"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1637,
+"match_method": "canonical",
+"preferred_label": "Sheep"
+},
+{
 "id": "realia:Tent",
 "type": "realia",
 "confidence": 0.1637,
@@ -174,20 +188,6 @@
 "preferred_label": "Temple Altar"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.1637,
-"match_method": "canonical",
-"preferred_label": "Tabernacle Altar"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1637,
-"match_method": "canonical",
-"preferred_label": "Sheep"
-},
-{
 "id": "realia:StoneAltar",
 "type": "realia",
 "confidence": 0.1637,
@@ -195,53 +195,11 @@
 "preferred_label": "Stone Altar"
 },
 {
-"id": "realia:Altar",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.1637,
 "match_method": "canonical",
-"preferred_label": "Altar"
-},
-{
-"id": "group:Perizzites",
-"type": "group",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Perizzites"
-},
-{
-"id": "place:Gomorrah",
-"type": "place",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Gomorrah"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Bethel"
-},
-{
-"id": "group:Canaan",
-"type": "group",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Canaanites"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "To Sin"
-},
-{
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Hittites"
+"preferred_label": "Tabernacle Altar"
 },
 {
 "id": "place:Ai",
@@ -251,6 +209,27 @@
 "preferred_label": "Ai"
 },
 {
+"id": "group:Canaan",
+"type": "group",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Canaanites"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Hittites"
+},
+{
+"id": "group:Perizzites",
+"type": "group",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Perizzites"
+},
+{
 "id": "place:Zoar",
 "type": "place",
 "confidence": 0.1618,
@@ -258,11 +237,25 @@
 "preferred_label": "Zoar"
 },
 {
-"id": "flora:Oak",
-"type": "flora",
-"confidence": 0.1018,
+"id": "place:Gomorrah",
+"type": "place",
+"confidence": 0.1618,
 "match_method": "canonical",
-"preferred_label": "Oak"
+"preferred_label": "Gomorrah"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "To Sin"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Bethel"
 },
 {
 "id": "fauna:Bull",
@@ -270,6 +263,13 @@
 "confidence": 0.1018,
 "match_method": "canonical",
 "preferred_label": "Cattle"
+},
+{
+"id": "flora:Oak",
+"type": "flora",
+"confidence": 0.1018,
+"match_method": "canonical",
+"preferred_label": "Oak"
 }
 ]
 }

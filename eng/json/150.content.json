@@ -89,13 +89,6 @@
 "preferred_label": "Favor"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "David"
-},
-{
 "id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.2346,
@@ -103,39 +96,11 @@
 "preferred_label": "Serve"
 },
 {
-"id": "deity:Gabriel",
-"type": "deity",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Gabriel"
-},
-{
-"id": "person:Jude",
+"id": "person:David",
 "type": "person",
-"confidence": 0.175,
+"confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "Jude"
-},
-{
-"id": "place:Nazareth",
-"type": "place",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Nazareth"
-},
-{
-"id": "person:Simon.3",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Simon"
-},
-{
-"id": "person:Joseph.3",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Joseph"
+"preferred_label": "David"
 },
 {
 "id": "keyterm:Disbelieve",
@@ -145,74 +110,39 @@
 "preferred_label": "Disbelieve"
 },
 {
-"id": "person:James.3",
+"id": "person:Joseph.3",
 "type": "person",
-"confidence": 0.1673,
+"confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "James"
+"preferred_label": "Joseph"
 },
 {
-"id": "person:Elizabeth",
+"id": "deity:Gabriel",
+"type": "deity",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Gabriel"
+},
+{
+"id": "place:Nazareth",
+"type": "place",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Nazareth"
+},
+{
+"id": "person:Jude",
 "type": "person",
-"confidence": 0.1673,
+"confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Elizabeth"
+"preferred_label": "Jude"
 },
 {
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Proclaim"
-},
-{
-"id": "person:Israel",
+"id": "person:Simon.3",
 "type": "person",
-"confidence": 0.1673,
+"confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "keyterm:Engaged",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Be Engaged"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Be a Disciple"
-},
-{
-"id": "keyterm:Repent",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Repent"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Anointed"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Bear Witness"
+"preferred_label": "Simon"
 },
 {
 "id": "keyterm:Holy",
@@ -222,46 +152,25 @@
 "preferred_label": "Holy"
 },
 {
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Galilee"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Always"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Authority"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Holy Spirit"
-},
-{
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Demons"
-},
-{
 "id": "person:Joseph.4",
 "type": "person",
 "confidence": 0.1673,
 "match_method": "canonical",
 "preferred_label": "Joseph"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Anointed"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Proclaim"
 },
 {
 "id": "keyterm:Sabbath",
@@ -271,6 +180,55 @@
 "preferred_label": "Sabbath"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Authority"
+},
+{
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Always"
+},
+{
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Demons"
+},
+{
+"id": "keyterm:Repent",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Repent"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Holy Spirit"
+},
+{
+"id": "person:Elizabeth",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Elizabeth"
+},
+{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.1673,
@@ -278,25 +236,46 @@
 "preferred_label": "Kingdom"
 },
 {
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1073,
+"id": "person:James.3",
+"type": "person",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Bag"
+"preferred_label": "James"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1073,
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Olive Oil"
+"preferred_label": "Galilee"
 },
 {
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1073,
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Tunic"
+"preferred_label": "Fear"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Bear Witness"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Be a Disciple"
+},
+{
+"id": "keyterm:Engaged",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Be Engaged"
 },
 {
 "id": "realia:Synagogue",
@@ -313,13 +292,6 @@
 "preferred_label": "House"
 },
 {
-"id": "realia:Staff",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "Staff"
-},
-{
 "id": "realia:Belt",
 "type": "realia",
 "confidence": 0.1073,
@@ -327,11 +299,39 @@
 "preferred_label": "Belt"
 },
 {
+"id": "realia:Bag",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Bag"
+},
+{
+"id": "realia:Tunic.2",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Tunic"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Olive Oil"
+},
+{
 "id": "realia:Sandal",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "Sandal"
+},
+{
+"id": "realia:Staff",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Staff"
 }
 ]
 }

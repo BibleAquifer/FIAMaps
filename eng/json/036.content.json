@@ -35,11 +35,25 @@
 "preferred_label": "Baal-hanan"
 },
 {
-"id": "person:Samlah",
+"id": "person:Achbor",
 "type": "person",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "Samlah"
+"preferred_label": "Achbor"
+},
+{
+"id": "person:Bela.2",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Bela"
+},
+{
+"id": "person:Jobab.2",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Jobab"
 },
 {
 "id": "person:Husham",
@@ -56,32 +70,11 @@
 "preferred_label": "Hadad"
 },
 {
-"id": "person:Jobab.2",
+"id": "person:Samlah",
 "type": "person",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "Jobab"
-},
-{
-"id": "person:Achbor",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Achbor"
-},
-{
-"id": "person:Bela.2",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Bela"
-},
-{
-"id": "group:Edom",
-"type": "group",
-"confidence": 0.2846,
-"match_method": "canonical",
-"preferred_label": "Edomites"
+"preferred_label": "Samlah"
 },
 {
 "id": "person:Shaul",
@@ -91,39 +84,18 @@
 "preferred_label": "Shaul"
 },
 {
-"id": "person:Alvah",
+"id": "group:Edom",
+"type": "group",
+"confidence": 0.2846,
+"match_method": "canonical",
+"preferred_label": "Edomites"
+},
+{
+"id": "person:Pinon",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Alvah"
-},
-{
-"id": "place:Dinhabah",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Dinhabah"
-},
-{
-"id": "person:Hadad.2",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Hadad"
-},
-{
-"id": "person:Bedad",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Bedad"
-},
-{
-"id": "person:Mehetabel",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Mehetabel"
+"preferred_label": "Pinon"
 },
 {
 "id": "person:Elah",
@@ -133,18 +105,18 @@
 "preferred_label": "Elah"
 },
 {
-"id": "person:Mibzar",
+"id": "person:Timna.3",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Mibzar"
+"preferred_label": "Timna"
 },
 {
-"id": "place:Pau",
-"type": "place",
+"id": "person:Magdiel",
+"type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Pau"
+"preferred_label": "Magdiel"
 },
 {
 "id": "person:Oholibamah.3",
@@ -154,25 +126,18 @@
 "preferred_label": "Oholibamah"
 },
 {
-"id": "person:Mezahab",
+"id": "person:Bedad",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Mezahab"
+"preferred_label": "Bedad"
 },
 {
-"id": "person:Jetheth",
+"id": "person:Hadad.2",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Jetheth"
-},
-{
-"id": "person:Beor",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Beor"
+"preferred_label": "Hadad"
 },
 {
 "id": "place:Rehoboth.2",
@@ -180,6 +145,27 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Rehoboth"
+},
+{
+"id": "place:Avith",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Avith"
+},
+{
+"id": "person:Alvah",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Alvah"
+},
+{
+"id": "person:Kenaz.2",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Kenaz"
 },
 {
 "id": "person:Iram",
@@ -196,11 +182,11 @@
 "preferred_label": "Masrekah"
 },
 {
-"id": "person:Kenaz.2",
-"type": "person",
+"id": "place:Pau",
+"type": "place",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Kenaz"
+"preferred_label": "Pau"
 },
 {
 "id": "person:Matred",
@@ -210,32 +196,11 @@
 "preferred_label": "Matred"
 },
 {
-"id": "person:Timna.3",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Timna"
-},
-{
-"id": "person:Pinon",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Pinon"
-},
-{
-"id": "person:Magdiel",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Magdiel"
-},
-{
-"id": "place:Avith",
+"id": "place:Dinhabah",
 "type": "place",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Avith"
+"preferred_label": "Dinhabah"
 },
 {
 "id": "person:Zerah.2",
@@ -245,46 +210,39 @@
 "preferred_label": "Zerah"
 },
 {
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Moab"
-},
-{
-"id": "person:Israel",
+"id": "person:Beor",
 "type": "person",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Israel"
+"preferred_label": "Beor"
 },
 {
-"id": "place:Midian",
-"type": "place",
-"confidence": 0.1846,
+"id": "person:Mehetabel",
+"type": "person",
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Midian"
+"preferred_label": "Mehetabel"
 },
 {
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.1846,
+"id": "person:Mibzar",
+"type": "person",
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Israelites"
+"preferred_label": "Mibzar"
 },
 {
-"id": "place:Bozrah.2",
-"type": "place",
-"confidence": 0.1846,
+"id": "person:Mezahab",
+"type": "person",
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Bozrah"
+"preferred_label": "Mezahab"
 },
 {
-"id": "group:Teman",
-"type": "group",
-"confidence": 0.1846,
+"id": "person:Jetheth",
+"type": "person",
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Temanites"
+"preferred_label": "Jetheth"
 },
 {
 "id": "person:Teman",
@@ -294,11 +252,53 @@
 "preferred_label": "Teman"
 },
 {
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Israelites"
+},
+{
+"id": "group:Teman",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Temanites"
+},
+{
+"id": "place:Bozrah.2",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Bozrah"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "place:Moab",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Moab"
+},
+{
 "id": "place:Teman",
 "type": "place",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Teman"
+},
+{
+"id": "place:Midian",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Midian"
 },
 {
 "id": "place:Euphrates",

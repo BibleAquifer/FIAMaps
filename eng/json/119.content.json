@@ -28,13 +28,6 @@
 "preferred_label": "LORD"
 },
 {
-"id": "person:Miriam",
-"type": "person",
-"confidence": 0.3222,
-"match_method": "canonical",
-"preferred_label": "Miriam"
-},
-{
 "id": "keyterm:Decree",
 "type": "keyterm",
 "confidence": 0.3222,
@@ -42,11 +35,11 @@
 "preferred_label": "Decree"
 },
 {
-"id": "person:Moses",
+"id": "person:Miriam",
 "type": "person",
-"confidence": 0.3,
+"confidence": 0.3222,
 "match_method": "canonical",
-"preferred_label": "Moses"
+"preferred_label": "Miriam"
 },
 {
 "id": "person:Israel",
@@ -56,25 +49,18 @@
 "preferred_label": "Israel"
 },
 {
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Moses"
+},
+{
 "id": "fauna:Horse",
 "type": "fauna",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Horse"
-},
-{
-"id": "place:Marah",
-"type": "place",
-"confidence": 0.2222,
-"match_method": "canonical",
-"preferred_label": "Marah"
-},
-{
-"id": "place:Shur",
-"type": "place",
-"confidence": 0.2222,
-"match_method": "canonical",
-"preferred_label": "Shur"
 },
 {
 "id": "place:Elim",
@@ -84,18 +70,18 @@
 "preferred_label": "Elim"
 },
 {
-"id": "place:RedSea",
+"id": "place:Shur",
 "type": "place",
-"confidence": 0.2,
+"confidence": 0.2222,
 "match_method": "canonical",
-"preferred_label": "Red Sea"
+"preferred_label": "Shur"
 },
 {
-"id": "person:Pharaoh.6",
-"type": "person",
-"confidence": 0.2,
+"id": "place:Marah",
+"type": "place",
+"confidence": 0.2222,
 "match_method": "canonical",
-"preferred_label": "Pharaoh"
+"preferred_label": "Marah"
 },
 {
 "id": "person:Aaron",
@@ -105,18 +91,25 @@
 "preferred_label": "Aaron"
 },
 {
+"id": "person:Pharaoh.6",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Pharaoh"
+},
+{
+"id": "place:RedSea",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Red Sea"
+},
+{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Egypt"
-},
-{
-"id": "realia:Drum",
-"type": "realia",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Drum"
 },
 {
 "id": "flora:DatePalm",
@@ -126,11 +119,11 @@
 "preferred_label": "Date Palm"
 },
 {
-"id": "realia:Chariot",
+"id": "realia:Drum",
 "type": "realia",
-"confidence": 0.14,
+"confidence": 0.1622,
 "match_method": "canonical",
-"preferred_label": "Chariot"
+"preferred_label": "Drum"
 },
 {
 "id": "flora:Cattails",
@@ -138,6 +131,13 @@
 "confidence": 0.14,
 "match_method": "canonical",
 "preferred_label": "Cattails"
+},
+{
+"id": "realia:Chariot",
+"type": "realia",
+"confidence": 0.14,
+"match_method": "canonical",
+"preferred_label": "Chariot"
 }
 ]
 }

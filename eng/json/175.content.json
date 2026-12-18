@@ -28,18 +28,18 @@
 "preferred_label": "LORD"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.4,
-"match_method": "canonical",
-"preferred_label": "Sky"
-},
-{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.4,
 "match_method": "canonical",
 "preferred_label": "Peter"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.4,
+"match_method": "canonical",
+"preferred_label": "Sky"
 },
 {
 "id": "deity:HolySpirit",
@@ -56,39 +56,11 @@
 "preferred_label": "House"
 },
 {
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "Word"
-},
-{
-"id": "keyterm:Discern",
-"type": "keyterm",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "Discern"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "Gentiles"
-},
-{
 "id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.25,
 "match_method": "canonical",
 "preferred_label": "Defilement"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "Jesus"
 },
 {
 "id": "place:Joppa",
@@ -98,53 +70,39 @@
 "preferred_label": "Joppa"
 },
 {
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "Word"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "Jesus"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "Gentiles"
+},
+{
+"id": "keyterm:Discern",
+"type": "keyterm",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "Discern"
+},
+{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.19,
 "match_method": "canonical",
 "preferred_label": "Temple"
-},
-{
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Baptism"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Glory"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Believe"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "An Angel"
-},
-{
-"id": "keyterm:Repent",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Repent"
-},
-{
-"id": "keyterm:Cleanse.2",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "To Cleanse"
 },
 {
 "id": "person:John",
@@ -154,25 +112,11 @@
 "preferred_label": "John"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "keyterm:Life",
+"id": "keyterm:Circumcision",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Life"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Salvation"
+"preferred_label": "Circumcision"
 },
 {
 "id": "place:Caesarea",
@@ -182,6 +126,20 @@
 "preferred_label": "Caesarea"
 },
 {
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Judea"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "An Angel"
+},
+{
 "id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.175,
@@ -189,18 +147,60 @@
 "preferred_label": "Pray"
 },
 {
-"id": "keyterm:Circumcision",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Circumcision"
+"preferred_label": "Baptism"
 },
 {
-"id": "place:Judea",
+"id": "keyterm:Cleanse.2",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "To Cleanse"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Glory"
+},
+{
+"id": "keyterm:Repent",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Repent"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Life"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Believe"
+},
+{
+"id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Judea"
+"preferred_label": "Jerusalem"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Salvation"
 },
 {
 "id": "realia:LinenCloth",
@@ -210,18 +210,11 @@
 "preferred_label": "Linen Cloth"
 },
 {
-"id": "fauna:Snake",
+"id": "fauna:Lizard",
 "type": "fauna",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "Snake"
-},
-{
-"id": "fauna:CreepingAnimal",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Creeping Animal"
+"preferred_label": "Lizard"
 },
 {
 "id": "fauna:Chameleon",
@@ -231,6 +224,13 @@
 "preferred_label": "Chameleon"
 },
 {
+"id": "fauna:CreepingAnimal",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Creeping Animal"
+},
+{
 "id": "fauna:Iguana",
 "type": "fauna",
 "confidence": 0.115,
@@ -238,11 +238,11 @@
 "preferred_label": "Monitor"
 },
 {
-"id": "fauna:Lizard",
+"id": "fauna:Snake",
 "type": "fauna",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "Lizard"
+"preferred_label": "Snake"
 }
 ]
 }

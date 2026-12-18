@@ -69,27 +69,6 @@
 "preferred_label": "Church"
 },
 {
-"id": "person:Simeon.4",
-"type": "person",
-"confidence": 0.215,
-"match_method": "canonical",
-"preferred_label": "Simeon"
-},
-{
-"id": "person:Herod.2",
-"type": "person",
-"confidence": 0.215,
-"match_method": "canonical",
-"preferred_label": "Herod Antipas"
-},
-{
-"id": "person:Manaen",
-"type": "person",
-"confidence": 0.215,
-"match_method": "canonical",
-"preferred_label": "Manaen"
-},
-{
 "id": "place:Cilicia",
 "type": "place",
 "confidence": 0.215,
@@ -104,46 +83,25 @@
 "preferred_label": "Antioch"
 },
 {
-"id": "place:Pamphylia",
-"type": "place",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Pamphylia"
-},
-{
-"id": "person:Silas",
+"id": "person:Manaen",
 "type": "person",
-"confidence": 0.195,
+"confidence": 0.215,
 "match_method": "canonical",
-"preferred_label": "Silas"
+"preferred_label": "Manaen"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.195,
+"id": "person:Herod.2",
+"type": "person",
+"confidence": 0.215,
 "match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "Herod Antipas"
 },
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.195,
+"id": "person:Simeon.4",
+"type": "person",
+"confidence": 0.215,
 "match_method": "canonical",
-"preferred_label": "Favor"
-},
-{
-"id": "keyterm:Priesthood",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Priesthood"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Holy Spirit"
+"preferred_label": "Simeon"
 },
 {
 "id": "keyterm:Serve",
@@ -153,13 +111,6 @@
 "preferred_label": "Serve"
 },
 {
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Pray"
-},
-{
 "id": "place:Cyprus",
 "type": "place",
 "confidence": 0.195,
@@ -167,11 +118,60 @@
 "preferred_label": "Cyprus"
 },
 {
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Pray"
+},
+{
+"id": "person:Silas",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Silas"
+},
+{
 "id": "place:Cyrene",
 "type": "place",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "Cyrene"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Holy Spirit"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Favor"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "place:Pamphylia",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Pamphylia"
+},
+{
+"id": "keyterm:Priesthood",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Priesthood"
 }
 ]
 }

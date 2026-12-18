@@ -21,18 +21,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "Moses"
-},
-{
 "id": "keyterm:Fornication",
 "type": "keyterm",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "Fornication"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Moses"
 },
 {
 "id": "place:Judea",
@@ -42,6 +42,13 @@
 "preferred_label": "Judea"
 },
 {
+"id": "keyterm:Lawful",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Be Lawful"
+},
+{
 "id": "place:Jordan",
 "type": "place",
 "confidence": 0.1875,
@@ -49,18 +56,18 @@
 "preferred_label": "Jordan River"
 },
 {
-"id": "keyterm:Hardheartedness",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Hardheartedness"
+"preferred_label": "Jesus"
 },
 {
-"id": "keyterm:Body.3",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Body"
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Disciple",
@@ -70,11 +77,11 @@
 "preferred_label": "Be a Disciple"
 },
 {
-"id": "keyterm:Lawful",
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Be Lawful"
+"preferred_label": "Body"
 },
 {
 "id": "keyterm:Commandment",
@@ -91,18 +98,11 @@
 "preferred_label": "To Command"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Hardheartedness",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Jesus"
+"preferred_label": "Hardheartedness"
 },
 {
 "id": "realia:House",

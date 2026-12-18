@@ -35,25 +35,11 @@
 "preferred_label": "Idumea"
 },
 {
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Jordan River"
-},
-{
 "id": "place:Sidon",
 "type": "place",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "Sidon"
-},
-{
-"id": "place:Tyre",
-"type": "place",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Tyre"
 },
 {
 "id": "place:Galilee",
@@ -63,18 +49,11 @@
 "preferred_label": "Galilee"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "place:Judea",
+"type": "place",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "To Command"
+"preferred_label": "Judea"
 },
 {
 "id": "place:Jerusalem",
@@ -84,6 +63,27 @@
 "preferred_label": "Jerusalem"
 },
 {
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Jordan River"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Jesus"
+},
+{
+"id": "place:Tyre",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Tyre"
+},
+{
 "id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.225,
@@ -91,11 +91,11 @@
 "preferred_label": "Serve"
 },
 {
-"id": "place:Judea",
-"type": "place",
+"id": "keyterm:Command",
+"type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Judea"
+"preferred_label": "To Command"
 },
 {
 "id": "realia:Ship",

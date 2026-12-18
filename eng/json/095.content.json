@@ -35,18 +35,18 @@
 "preferred_label": "Symbol"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Believe"
-},
-{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Peter"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Believe"
 },
 {
 "id": "place:Jerusalem",

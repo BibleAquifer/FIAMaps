@@ -28,18 +28,18 @@
 "preferred_label": "Egypt"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.5107,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.5107,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.5107,
+"match_method": "canonical",
+"preferred_label": "Israel"
 },
 {
 "id": "fauna:Bull",
@@ -49,13 +49,6 @@
 "preferred_label": "Cattle"
 },
 {
-"id": "person:Pharaoh.6",
-"type": "person",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Pharaoh"
-},
-{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.2643,
@@ -63,11 +56,18 @@
 "preferred_label": "Moses"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
+"id": "person:Pharaoh.6",
+"type": "person",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Pharaoh"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
 "confidence": 0.2043,
 "match_method": "canonical",
-"preferred_label": "Goat"
+"preferred_label": "Cloak"
 },
 {
 "id": "realia:House",
@@ -84,11 +84,11 @@
 "preferred_label": "Flock"
 },
 {
-"id": "realia:Cloak",
-"type": "realia",
+"id": "fauna:Goat",
+"type": "fauna",
 "confidence": 0.2043,
 "match_method": "canonical",
-"preferred_label": "Cloak"
+"preferred_label": "Goat"
 },
 {
 "id": "place:Succoth.2",
@@ -103,13 +103,6 @@
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "Bless"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Aaron"
 },
 {
 "id": "keyterm:EnticedToServe",
@@ -133,11 +126,11 @@
 "preferred_label": "Rameses"
 },
 {
-"id": "realia:UnleavenedBread",
-"type": "realia",
-"confidence": 0.1221,
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Unleavened Bread"
+"preferred_label": "Aaron"
 },
 {
 "id": "realia:Prison",
@@ -145,6 +138,13 @@
 "confidence": 0.1221,
 "match_method": "canonical",
 "preferred_label": "Prison"
+},
+{
+"id": "realia:UnleavenedBread",
+"type": "realia",
+"confidence": 0.1221,
+"match_method": "canonical",
+"preferred_label": "Unleavened Bread"
 },
 {
 "id": "realia:Money",
