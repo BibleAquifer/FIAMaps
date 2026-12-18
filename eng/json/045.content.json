@@ -34,13 +34,6 @@
 "preferred_label": "Holy Spirit"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3727,
-"match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3727,
@@ -48,18 +41,18 @@
 "preferred_label": "LORD"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3727,
+"match_method": "canonical",
+"preferred_label": "Jesus"
+},
+{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "Sky"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Ability",
@@ -76,32 +69,18 @@
 "preferred_label": "Kingdom"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
 "id": "keyterm:Witness",
 "type": "keyterm",
 "confidence": 0.2091,
 "match_method": "canonical",
 "preferred_label": "Witness"
-},
-{
-"id": "group:Galilee",
-"type": "group",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Galileans"
-},
-{
-"id": "keyterm:Promise",
-"type": "keyterm",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Promise"
-},
-{
-"id": "person:Theophilus",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Theophilus"
 },
 {
 "id": "place:Judea",
@@ -111,25 +90,25 @@
 "preferred_label": "Judea"
 },
 {
-"id": "place:Samaria",
-"type": "place",
-"confidence": 0.1909,
+"id": "group:Galilee",
+"type": "group",
+"confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "Samaria"
+"preferred_label": "Galileans"
 },
 {
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Baptism"
-},
-{
-"id": "person:Israel",
+"id": "person:Theophilus",
 "type": "person",
-"confidence": 0.1909,
+"confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "Israel"
+"preferred_label": "Theophilus"
+},
+{
+"id": "keyterm:Promise",
+"type": "keyterm",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Promise"
 },
 {
 "id": "person:John",
@@ -139,18 +118,46 @@
 "preferred_label": "John"
 },
 {
+"id": "place:Samaria",
+"type": "place",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Samaria"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Baptism"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Ask for"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Authority"
+},
+{
 "id": "keyterm:Chosen",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Chosen"
-},
-{
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "To Command"
 },
 {
 "id": "keyterm:Life",
@@ -167,18 +174,11 @@
 "preferred_label": "Galilee"
 },
 {
-"id": "keyterm:Authority.2",
+"id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Authority"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Ask for"
+"preferred_label": "To Command"
 },
 {
 "id": "realia:Clothing",

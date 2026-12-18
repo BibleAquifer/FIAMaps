@@ -56,13 +56,6 @@
 "preferred_label": "Clothing"
 },
 {
-"id": "keyterm:Hosanna",
-"type": "keyterm",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Hosanna"
-},
-{
 "id": "place:Bethphage",
 "type": "place",
 "confidence": 0.2091,
@@ -70,32 +63,11 @@
 "preferred_label": "Bethphage"
 },
 {
-"id": "keyterm:Bless",
+"id": "keyterm:Hosanna",
 "type": "keyterm",
-"confidence": 0.1909,
+"confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "Bless"
-},
-{
-"id": "keyterm:Height",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Height"
-},
-{
-"id": "place:Nazareth",
-"type": "place",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Nazareth"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "To Cause to Happen"
+"preferred_label": "Hosanna"
 },
 {
 "id": "keyterm:Name",
@@ -105,6 +77,20 @@
 "preferred_label": "Name"
 },
 {
+"id": "person:David",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "David"
+},
+{
+"id": "keyterm:Height",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Height"
+},
+{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.1909,
@@ -112,11 +98,11 @@
 "preferred_label": "A Group of People"
 },
 {
-"id": "person:David",
-"type": "person",
+"id": "keyterm:Happen",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "David"
+"preferred_label": "To Cause to Happen"
 },
 {
 "id": "place:Galilee",
@@ -126,11 +112,11 @@
 "preferred_label": "Galilee"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
+"id": "place:Nazareth",
+"type": "place",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "To Command"
+"preferred_label": "Nazareth"
 },
 {
 "id": "deity:Lord",
@@ -138,6 +124,20 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Bless"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "To Command"
 },
 {
 "id": "flora:OliveTree",

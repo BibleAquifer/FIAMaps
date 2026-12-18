@@ -35,6 +35,13 @@
 "preferred_label": "Isaac"
 },
 {
+"id": "person:Midian",
+"type": "person",
+"confidence": 0.3182,
+"match_method": "canonical",
+"preferred_label": "Midian"
+},
+{
 "id": "person:Jokshan",
 "type": "person",
 "confidence": 0.3182,
@@ -47,13 +54,6 @@
 "confidence": 0.3182,
 "match_method": "canonical",
 "preferred_label": "Keturah"
-},
-{
-"id": "person:Midian",
-"type": "person",
-"confidence": 0.3182,
-"match_method": "canonical",
-"preferred_label": "Midian"
 },
 {
 "id": "person:Heth",
@@ -70,11 +70,39 @@
 "preferred_label": "Medan"
 },
 {
-"id": "person:Shuah",
+"id": "person:Hanoch",
 "type": "person",
 "confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "Shuah"
+"preferred_label": "Hanoch"
+},
+{
+"id": "person:Abida",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Abida"
+},
+{
+"id": "person:Ishbak",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Ishbak"
+},
+{
+"id": "person:Sheba.3",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Sheba"
+},
+{
+"id": "place:Beer-lahai-roi",
+"type": "place",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Beer-lahai-roi"
 },
 {
 "id": "person:Ephron.2",
@@ -84,11 +112,74 @@
 "preferred_label": "Ephron"
 },
 {
+"id": "person:Dedan.2",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Dedan"
+},
+{
+"id": "person:Eldaah",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Eldaah"
+},
+{
+"id": "person:Shuah",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Shuah"
+},
+{
+"id": "person:Ishmael",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Ishmael"
+},
+{
+"id": "person:Ephah",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Ephah"
+},
+{
 "id": "person:Zimran",
 "type": "person",
 "confidence": 0.2091,
 "match_method": "canonical",
 "preferred_label": "Zimran"
+},
+{
+"id": "group:Leummim",
+"type": "group",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Leummites"
+},
+{
+"id": "group:Asshurim",
+"type": "group",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Asshurim"
+},
+{
+"id": "person:Zohar",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Zohar"
+},
+{
+"id": "place:Machpelah",
+"type": "place",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Machpelah"
 },
 {
 "id": "person:Epher",
@@ -105,102 +196,11 @@
 "preferred_label": "Letushim"
 },
 {
-"id": "person:Eldaah",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Eldaah"
-},
-{
-"id": "person:Abida",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Abida"
-},
-{
-"id": "person:Ephah",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Ephah"
-},
-{
-"id": "person:Zohar",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Zohar"
-},
-{
-"id": "person:Dedan.2",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Dedan"
-},
-{
-"id": "place:Machpelah",
-"type": "place",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Machpelah"
-},
-{
-"id": "person:Ishmael",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Ishmael"
-},
-{
-"id": "group:Leummim",
-"type": "group",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Leummites"
-},
-{
-"id": "person:Ishbak",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Ishbak"
-},
-{
-"id": "person:Hanoch",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Hanoch"
-},
-{
-"id": "place:Beer-lahai-roi",
-"type": "place",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Beer-lahai-roi"
-},
-{
-"id": "group:Asshurim",
-"type": "group",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Asshurim"
-},
-{
-"id": "person:Sheba.3",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Sheba"
-},
-{
-"id": "place:Mamre",
-"type": "place",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Mamre"
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Bless",
@@ -217,18 +217,18 @@
 "preferred_label": "Hittites"
 },
 {
+"id": "place:Mamre",
+"type": "place",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Mamre"
+},
+{
 "id": "person:Sarah",
 "type": "person",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Sarah"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "LORD"
 }
 ]
 }

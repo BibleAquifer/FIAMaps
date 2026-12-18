@@ -21,18 +21,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.3412,
-"match_method": "canonical",
-"preferred_label": "David"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3412,
 "match_method": "canonical",
 "preferred_label": "Jesus"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.3412,
+"match_method": "canonical",
+"preferred_label": "David"
 },
 {
 "id": "person:Abraham",
@@ -49,18 +49,18 @@
 "preferred_label": "Babylon"
 },
 {
-"id": "person:Zerubbabel.2",
-"type": "person",
-"confidence": 0.2765,
-"match_method": "canonical",
-"preferred_label": "Zerubbabel"
-},
-{
 "id": "person:Eliud",
 "type": "person",
 "confidence": 0.2765,
 "match_method": "canonical",
 "preferred_label": "Eliud"
+},
+{
+"id": "person:Zerubbabel.2",
+"type": "person",
+"confidence": 0.2765,
+"match_method": "canonical",
+"preferred_label": "Zerubbabel"
 },
 {
 "id": "person:Jacob.2",
@@ -77,6 +77,13 @@
 "preferred_label": "Azor"
 },
 {
+"id": "person:Ram",
+"type": "person",
+"confidence": 0.2647,
+"match_method": "canonical",
+"preferred_label": "Ram"
+},
+{
 "id": "person:Solomon",
 "type": "person",
 "confidence": 0.2647,
@@ -84,18 +91,25 @@
 "preferred_label": "Solomon"
 },
 {
+"id": "person:Uzziah",
+"type": "person",
+"confidence": 0.2647,
+"match_method": "canonical",
+"preferred_label": "Uzziah"
+},
+{
+"id": "person:Jehoiachin",
+"type": "person",
+"confidence": 0.2647,
+"match_method": "canonical",
+"preferred_label": "Jehoiachin"
+},
+{
 "id": "person:Salmon",
 "type": "person",
 "confidence": 0.2647,
 "match_method": "canonical",
 "preferred_label": "Salmon"
-},
-{
-"id": "person:Asa",
-"type": "person",
-"confidence": 0.2647,
-"match_method": "canonical",
-"preferred_label": "Asa"
 },
 {
 "id": "person:Josiah",
@@ -112,25 +126,11 @@
 "preferred_label": "Hezekiah"
 },
 {
-"id": "person:Jehoiachin",
+"id": "person:Asa",
 "type": "person",
 "confidence": 0.2647,
 "match_method": "canonical",
-"preferred_label": "Jehoiachin"
-},
-{
-"id": "person:Ram",
-"type": "person",
-"confidence": 0.2647,
-"match_method": "canonical",
-"preferred_label": "Ram"
-},
-{
-"id": "person:Uzziah",
-"type": "person",
-"confidence": 0.2647,
-"match_method": "canonical",
-"preferred_label": "Uzziah"
+"preferred_label": "Asa"
 },
 {
 "id": "person:Jesse",
@@ -147,13 +147,6 @@
 "preferred_label": "Judah"
 },
 {
-"id": "person:Hezron.2",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Hezron"
-},
-{
 "id": "person:Rehoboam",
 "type": "person",
 "confidence": 0.1882,
@@ -161,60 +154,25 @@
 "preferred_label": "Rehoboam"
 },
 {
-"id": "person:Jehoram",
+"id": "person:Joseph.4",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Jehoram"
+"preferred_label": "Joseph"
 },
 {
-"id": "person:Perez",
+"id": "person:Eleazar",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Perez"
+"preferred_label": "Eleazar"
 },
 {
-"id": "person:Matthan",
+"id": "person:Jotham.2",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Matthan"
-},
-{
-"id": "person:Achim",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Achim"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "person:Nahshon",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Nahshon"
-},
-{
-"id": "person:Jehoshaphat.3",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Jehoshaphat"
-},
-{
-"id": "person:Zerah.3",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Zerah"
+"preferred_label": "Jotham"
 },
 {
 "id": "person:Zadok",
@@ -224,11 +182,102 @@
 "preferred_label": "Zadok"
 },
 {
+"id": "person:Abiud",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Abiud"
+},
+{
+"id": "person:Rahab",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Rahab"
+},
+{
 "id": "person:Amminadab",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
 "preferred_label": "Amminadab"
+},
+{
+"id": "person:Uriah",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Uriah"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Abijah.4",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Abijah"
+},
+{
+"id": "person:Perez",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Perez"
+},
+{
+"id": "person:Tamar",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Tamar"
+},
+{
+"id": "person:Ahaz",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Ahaz"
+},
+{
+"id": "person:Jehoram",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Jehoram"
+},
+{
+"id": "person:Zerah.3",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Zerah"
+},
+{
+"id": "person:Amon.3",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Amon"
+},
+{
+"id": "person:Obed",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Obed"
+},
+{
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Isaac"
 },
 {
 "id": "person:Boaz",
@@ -245,102 +294,39 @@
 "preferred_label": "Eliakim"
 },
 {
-"id": "person:Rahab",
+"id": "person:Jehoshaphat.3",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Rahab"
+"preferred_label": "Jehoshaphat"
 },
 {
-"id": "person:Abiud",
+"id": "person:Nahshon",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Abiud"
+"preferred_label": "Nahshon"
 },
 {
-"id": "person:Abijah.4",
+"id": "person:Hezron.2",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Abijah"
+"preferred_label": "Hezron"
 },
 {
-"id": "person:Obed",
+"id": "person:Achim",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Obed"
+"preferred_label": "Achim"
 },
 {
-"id": "person:Uriah",
+"id": "person:Matthan",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
-"preferred_label": "Uriah"
-},
-{
-"id": "person:Ahaz",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Ahaz"
-},
-{
-"id": "person:Amon.3",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Amon"
-},
-{
-"id": "person:Jotham.2",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Jotham"
-},
-{
-"id": "person:Joseph.4",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Joseph"
-},
-{
-"id": "person:Tamar",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Tamar"
-},
-{
-"id": "person:Eleazar",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Eleazar"
-},
-{
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Isaac"
-},
-{
-"id": "person:Mary",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Mary"
-},
-{
-"id": "person:Shealtiel.2",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Shealtiel"
+"preferred_label": "Matthan"
 },
 {
 "id": "person:Ruth",
@@ -355,6 +341,20 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "Manasseh"
+},
+{
+"id": "person:Mary",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Mary"
+},
+{
+"id": "person:Shealtiel.2",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Shealtiel"
 }
 ]
 }

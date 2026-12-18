@@ -28,13 +28,6 @@
 "preferred_label": "Temple"
 },
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Heart"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.195,
@@ -42,11 +35,32 @@
 "preferred_label": "Ask for"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Kingdom"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Heart"
+},
+{
 "id": "keyterm:OfThisLife",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "Everyday Matters"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Sky"
 },
 {
 "id": "place:OlivesMount",
@@ -63,11 +77,11 @@
 "preferred_label": "Surely!"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Sky"
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Parable",
@@ -77,25 +91,11 @@
 "preferred_label": "Parable"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Kingdom"
-},
-{
-"id": "realia:Net",
-"type": "realia",
+"id": "flora:OliveTree",
+"type": "flora",
 "confidence": 0.135,
 "match_method": "canonical",
-"preferred_label": "Net"
+"preferred_label": "Olive Tree"
 },
 {
 "id": "flora:Fig",
@@ -105,11 +105,11 @@
 "preferred_label": "Fig"
 },
 {
-"id": "flora:OliveTree",
-"type": "flora",
+"id": "realia:Net",
+"type": "realia",
 "confidence": 0.135,
 "match_method": "canonical",
-"preferred_label": "Olive Tree"
+"preferred_label": "Net"
 }
 ]
 }

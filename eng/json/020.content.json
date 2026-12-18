@@ -124,11 +124,11 @@
 "preferred_label": "Perga"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.2191,
 "match_method": "canonical",
-"preferred_label": "Love"
+"preferred_label": "Dispossess"
 },
 {
 "id": "person:Paul",
@@ -138,53 +138,11 @@
 "preferred_label": "Paul"
 },
 {
-"id": "keyterm:Dispossess",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.2191,
 "match_method": "canonical",
-"preferred_label": "Dispossess"
-},
-{
-"id": "person:Saul.2",
-"type": "person",
-"confidence": 0.1638,
-"match_method": "canonical",
-"preferred_label": "Saul"
-},
-{
-"id": "keyterm:UncircumcisedPerson",
-"type": "keyterm",
-"confidence": 0.1638,
-"match_method": "canonical",
-"preferred_label": "Uncircumcised Person"
-},
-{
-"id": "place:Pamphylia",
-"type": "place",
-"confidence": 0.1638,
-"match_method": "canonical",
-"preferred_label": "Pamphylia"
-},
-{
-"id": "place:Pisidia",
-"type": "place",
-"confidence": 0.1638,
-"match_method": "canonical",
-"preferred_label": "Pisidia"
-},
-{
-"id": "person:Jesse",
-"type": "person",
-"confidence": 0.1638,
-"match_method": "canonical",
-"preferred_label": "Jesse"
-},
-{
-"id": "person:Kish",
-"type": "person",
-"confidence": 0.1638,
-"match_method": "canonical",
-"preferred_label": "Kish"
+"preferred_label": "Love"
 },
 {
 "id": "keyterm:Complete",
@@ -194,11 +152,25 @@
 "preferred_label": "Complete"
 },
 {
+"id": "person:Kish",
+"type": "person",
+"confidence": 0.1638,
+"match_method": "canonical",
+"preferred_label": "Kish"
+},
+{
 "id": "place:Antioch.2",
 "type": "place",
 "confidence": 0.1638,
 "match_method": "canonical",
 "preferred_label": "Antioch"
+},
+{
+"id": "place:Pisidia",
+"type": "place",
+"confidence": 0.1638,
+"match_method": "canonical",
+"preferred_label": "Pisidia"
 },
 {
 "id": "place:Paphos",
@@ -208,39 +180,39 @@
 "preferred_label": "Paphos"
 },
 {
+"id": "place:Pamphylia",
+"type": "place",
+"confidence": 0.1638,
+"match_method": "canonical",
+"preferred_label": "Pamphylia"
+},
+{
+"id": "keyterm:UncircumcisedPerson",
+"type": "keyterm",
+"confidence": 0.1638,
+"match_method": "canonical",
+"preferred_label": "Uncircumcised Person"
+},
+{
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.1638,
+"match_method": "canonical",
+"preferred_label": "Saul"
+},
+{
+"id": "person:Jesse",
+"type": "person",
+"confidence": 0.1638,
+"match_method": "canonical",
+"preferred_label": "Jesse"
+},
+{
 "id": "realia:Synagogue",
 "type": "realia",
 "confidence": 0.1634,
 "match_method": "canonical",
 "preferred_label": "Synagogue"
-},
-{
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Jordan River"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "David"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Law"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Egypt"
 },
 {
 "id": "keyterm:Heart",
@@ -250,39 +222,25 @@
 "preferred_label": "Heart"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Bear Witness"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Chosen"
-},
-{
-"id": "place:Jerusalem",
+"id": "place:Jordan",
 "type": "place",
 "confidence": 0.1596,
 "match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "Jordan River"
 },
 {
-"id": "person:Samuel",
+"id": "person:Benjamin",
 "type": "person",
 "confidence": 0.1596,
 "match_method": "canonical",
-"preferred_label": "Samuel"
+"preferred_label": "Benjamin"
+},
+{
+"id": "keyterm:Law",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Law"
 },
 {
 "id": "group:Israel",
@@ -299,11 +257,11 @@
 "preferred_label": "Swear"
 },
 {
-"id": "keyterm:TheWay",
+"id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1596,
 "match_method": "canonical",
-"preferred_label": "The Way"
+"preferred_label": "Sabbath"
 },
 {
 "id": "keyterm:EnticedToServe",
@@ -313,18 +271,18 @@
 "preferred_label": "Force to Serve"
 },
 {
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Tribe of Benjamin"
-},
-{
 "id": "person:Mark",
 "type": "person",
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "Mark"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Tribe of Benjamin"
 },
 {
 "id": "keyterm:AskFor",
@@ -334,18 +292,60 @@
 "preferred_label": "Ask for"
 },
 {
-"id": "keyterm:Sabbath",
+"id": "keyterm:Chosen",
 "type": "keyterm",
 "confidence": 0.1596,
 "match_method": "canonical",
-"preferred_label": "Sabbath"
+"preferred_label": "Chosen"
 },
 {
-"id": "person:Benjamin",
+"id": "person:Samuel",
 "type": "person",
 "confidence": 0.1596,
 "match_method": "canonical",
-"preferred_label": "Benjamin"
+"preferred_label": "Samuel"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "David"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Fear"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Bear Witness"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Egypt"
+},
+{
+"id": "keyterm:TheWay",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "The Way"
 }
 ]
 }

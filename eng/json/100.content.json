@@ -107,25 +107,11 @@
 "preferred_label": "Temple"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2725,
 "match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.2725,
-"match_method": "canonical",
-"preferred_label": "Sky"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.2725,
-"match_method": "canonical",
-"preferred_label": "Authority"
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Pray",
@@ -135,18 +121,32 @@
 "preferred_label": "Pray"
 },
 {
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.2725,
+"match_method": "canonical",
+"preferred_label": "Authority"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.2725,
+"match_method": "canonical",
+"preferred_label": "Sky"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.2725,
+"match_method": "canonical",
+"preferred_label": "Fear"
+},
+{
 "id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.2725,
 "match_method": "canonical",
 "preferred_label": "Surely!"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2725,
-"match_method": "canonical",
-"preferred_label": "LORD"
 },
 {
 "id": "place:Bethany",
@@ -156,18 +156,18 @@
 "preferred_label": "Bethany"
 },
 {
-"id": "person:Mary.3",
-"type": "person",
-"confidence": 0.2183,
-"match_method": "canonical",
-"preferred_label": "Mary"
-},
-{
 "id": "person:Judas.2",
 "type": "person",
 "confidence": 0.2183,
 "match_method": "canonical",
 "preferred_label": "Judas"
+},
+{
+"id": "person:Mary.3",
+"type": "person",
+"confidence": 0.2183,
+"match_method": "canonical",
+"preferred_label": "Mary"
 },
 {
 "id": "person:John",
@@ -219,46 +219,46 @@
 "preferred_label": "Donkey"
 },
 {
-"id": "keyterm:Example",
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1575,
 "match_method": "canonical",
-"preferred_label": "Symbol"
+"preferred_label": "Heart"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.1575,
 "match_method": "canonical",
-"preferred_label": "Body"
+"preferred_label": "Bless"
 },
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:Forgive",
 "type": "keyterm",
 "confidence": 0.1575,
 "match_method": "canonical",
-"preferred_label": "Baptism"
+"preferred_label": "Forgive"
 },
 {
-"id": "keyterm:Proclaim",
+"id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.1575,
 "match_method": "canonical",
-"preferred_label": "Proclaim"
+"preferred_label": "Serve"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1575,
 "match_method": "canonical",
-"preferred_label": "Glory"
+"preferred_label": "Resurrection"
 },
 {
-"id": "keyterm:Discern",
-"type": "keyterm",
+"id": "group:Pharisee",
+"type": "group",
 "confidence": 0.1575,
 "match_method": "canonical",
-"preferred_label": "Discern"
+"preferred_label": "Pharisees"
 }
 ]
 }

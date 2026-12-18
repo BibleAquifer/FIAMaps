@@ -35,18 +35,18 @@
 "preferred_label": "Esau"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.3971,
-"match_method": "canonical",
-"preferred_label": "Goat"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.3971,
 "match_method": "canonical",
 "preferred_label": "Flock"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.3971,
+"match_method": "canonical",
+"preferred_label": "Goat"
 },
 {
 "id": "keyterm:Offering",
@@ -56,18 +56,18 @@
 "preferred_label": "Offering"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.3143,
-"match_method": "canonical",
-"preferred_label": "An Angel"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3143,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.3143,
+"match_method": "canonical",
+"preferred_label": "An Angel"
 },
 {
 "id": "fauna:Bull",
@@ -105,18 +105,18 @@
 "preferred_label": "Edom"
 },
 {
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Jordan River"
-},
-{
 "id": "person:Abraham",
 "type": "person",
 "confidence": 0.1714,
 "match_method": "canonical",
 "preferred_label": "Abraham"
+},
+{
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Jordan River"
 },
 {
 "id": "keyterm:Appease",
@@ -133,6 +133,34 @@
 "preferred_label": "Truth"
 },
 {
+"id": "person:Laban",
+"type": "person",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Laban"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Kindness"
+},
+{
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Isaac"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Favor"
+},
+{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1714,
@@ -147,34 +175,6 @@
 "preferred_label": "Seir"
 },
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Favor"
-},
-{
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Isaac"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Kindness"
-},
-{
-"id": "person:Laban",
-"type": "person",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Laban"
-},
-{
 "id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.1114,
@@ -182,18 +182,18 @@
 "preferred_label": "Sheep"
 },
 {
-"id": "realia:Staff",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "Staff"
-},
-{
 "id": "realia:Rod",
 "type": "realia",
 "confidence": 0.1114,
 "match_method": "canonical",
 "preferred_label": "Rod"
+},
+{
+"id": "realia:Staff",
+"type": "realia",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "Staff"
 }
 ]
 }

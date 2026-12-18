@@ -35,11 +35,11 @@
 "preferred_label": "Put to the Test"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "To Command"
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:BowDown",
@@ -56,11 +56,11 @@
 "preferred_label": "Ability"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Command",
+"type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "To Command"
 },
 {
 "id": "place:Jordan",
@@ -70,11 +70,11 @@
 "preferred_label": "Jordan River"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Glory"
+"preferred_label": "Serve"
 },
 {
 "id": "deity:Angel",
@@ -84,39 +84,18 @@
 "preferred_label": "An Angel"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Life"
-},
-{
-"id": "keyterm:Priesthood",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Priesthood"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Serve"
-},
-{
 "id": "keyterm:Authority.2",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Authority"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Glory"
 },
 {
 "id": "deity:HolySpirit",
@@ -126,11 +105,11 @@
 "preferred_label": "Holy Spirit"
 },
 {
-"id": "keyterm:Protect",
+"id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Protect"
+"preferred_label": "Life"
 },
 {
 "id": "keyterm:Kingdom",
@@ -138,6 +117,27 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Kingdom"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "keyterm:Priesthood",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Priesthood"
+},
+{
+"id": "keyterm:Protect",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Protect"
 },
 {
 "id": "realia:Pinnacle",

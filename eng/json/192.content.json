@@ -49,6 +49,13 @@
 "preferred_label": "Believe"
 },
 {
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Holy Spirit"
+},
+{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.3,
@@ -61,13 +68,6 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "Jews"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Holy Spirit"
 },
 {
 "id": "place:Seleucia",
@@ -98,20 +98,6 @@
 "preferred_label": "Salamis"
 },
 {
-"id": "place:Cyprus",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Cyprus"
-},
-{
-"id": "keyterm:Straightness",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Straightness"
-},
-{
 "id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.2,
@@ -119,11 +105,18 @@
 "preferred_label": "Be (Or Show Oneself) Just"
 },
 {
-"id": "person:Mark",
+"id": "place:Cyprus",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Cyprus"
+},
+{
+"id": "person:Barnabas",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Mark"
+"preferred_label": "Barnabas"
 },
 {
 "id": "keyterm:TheWay",
@@ -133,11 +126,18 @@
 "preferred_label": "The Way"
 },
 {
-"id": "person:Barnabas",
+"id": "keyterm:Straightness",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Straightness"
+},
+{
+"id": "person:Mark",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Barnabas"
+"preferred_label": "Mark"
 },
 {
 "id": "realia:Synagogue",

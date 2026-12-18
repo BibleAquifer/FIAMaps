@@ -90,6 +90,13 @@
 "preferred_label": "Believe"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
 "id": "keyterm:Cleanse.2",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -104,13 +111,6 @@
 "preferred_label": "Glory"
 },
 {
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Gentiles"
-},
-{
 "id": "keyterm:Word",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -118,18 +118,18 @@
 "preferred_label": "Word"
 },
 {
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Gentiles"
+},
+{
 "id": "place:Capernaum",
 "type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "Capernaum"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
 },
 {
 "id": "group:Jews",

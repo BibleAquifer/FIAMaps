@@ -75,13 +75,6 @@
 "preferred_label": "Holy Spirit"
 },
 {
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.2814,
-"match_method": "canonical",
-"preferred_label": "Baptism"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.2814,
@@ -101,6 +94,13 @@
 "confidence": 0.2814,
 "match_method": "canonical",
 "preferred_label": "Name"
+},
+{
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.2814,
+"match_method": "canonical",
+"preferred_label": "Baptism"
 },
 {
 "id": "person:Judas.2",
@@ -124,18 +124,18 @@
 "preferred_label": "Caiaphas"
 },
 {
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.2214,
-"match_method": "canonical",
-"preferred_label": "Ship"
-},
-{
 "id": "realia:Fishnet",
 "type": "realia",
 "confidence": 0.2214,
 "match_method": "canonical",
 "preferred_label": "Fishnet"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.2214,
+"match_method": "canonical",
+"preferred_label": "Ship"
 },
 {
 "id": "keyterm:Witness",
@@ -152,6 +152,13 @@
 "preferred_label": "Proclaim"
 },
 {
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.2209,
+"match_method": "canonical",
+"preferred_label": "Resurrection"
+},
+{
 "id": "keyterm:Word",
 "type": "keyterm",
 "confidence": 0.2209,
@@ -166,25 +173,11 @@
 "preferred_label": "Galilee"
 },
 {
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.2209,
-"match_method": "canonical",
-"preferred_label": "Resurrection"
-},
-{
-"id": "person:Malchus",
+"id": "person:Annas",
 "type": "person",
 "confidence": 0.1651,
 "match_method": "canonical",
-"preferred_label": "Malchus"
-},
-{
-"id": "keyterm:Declare",
-"type": "keyterm",
-"confidence": 0.1651,
-"match_method": "canonical",
-"preferred_label": "Declare"
+"preferred_label": "Annas"
 },
 {
 "id": "keyterm:Anointed",
@@ -194,25 +187,11 @@
 "preferred_label": "Anointed"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Declare",
 "type": "keyterm",
 "confidence": 0.1651,
 "match_method": "canonical",
-"preferred_label": "Bear Witness"
-},
-{
-"id": "group:MilitaryMembers",
-"type": "group",
-"confidence": 0.1651,
-"match_method": "canonical",
-"preferred_label": "Military Members"
-},
-{
-"id": "person:Annas",
-"type": "person",
-"confidence": 0.1651,
-"match_method": "canonical",
-"preferred_label": "Annas"
+"preferred_label": "Declare"
 },
 {
 "id": "person:Nathanael",
@@ -222,109 +201,25 @@
 "preferred_label": "Nathanael"
 },
 {
-"id": "person:Zebedee",
-"type": "person",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Zebedee"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Be (Or Show Oneself) Just"
-},
-{
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Forgive"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Believe"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Truth"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Make Peace"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "John"
-},
-{
-"id": "place:Kidron",
-"type": "place",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Kidron"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Life"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Love"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Good News"
-},
-{
-"id": "group:Pharisee",
+"id": "group:MilitaryMembers",
 "type": "group",
-"confidence": 0.1605,
+"confidence": 0.1651,
 "match_method": "canonical",
-"preferred_label": "Pharisees"
+"preferred_label": "Military Members"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1651,
+"match_method": "canonical",
+"preferred_label": "Bear Witness"
+},
+{
+"id": "person:Malchus",
+"type": "person",
+"confidence": 0.1651,
+"match_method": "canonical",
+"preferred_label": "Malchus"
 },
 {
 "id": "keyterm:Faithfulness",
@@ -334,39 +229,39 @@
 "preferred_label": "Faithfulness"
 },
 {
-"id": "keyterm:Happen",
+"id": "person:John",
+"type": "person",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "John"
+},
+{
+"id": "keyterm:Forgive",
 "type": "keyterm",
 "confidence": 0.1605,
 "match_method": "canonical",
-"preferred_label": "To Cause to Happen"
+"preferred_label": "Forgive"
 },
 {
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Gentiles"
-},
-{
-"id": "keyterm:Ability",
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.1605,
 "match_method": "canonical",
-"preferred_label": "Ability"
+"preferred_label": "Truth"
 },
 {
-"id": "keyterm:Authority.2",
+"id": "keyterm:Circumcision",
 "type": "keyterm",
 "confidence": 0.1605,
 "match_method": "canonical",
-"preferred_label": "Authority"
+"preferred_label": "Circumcision"
 },
 {
-"id": "place:Cana",
+"id": "place:GalileeSea",
 "type": "place",
 "confidence": 0.1605,
 "match_method": "canonical",
-"preferred_label": "Cana"
+"preferred_label": "Sea of Galilee"
 },
 {
 "id": "person:Thomas",
@@ -383,25 +278,25 @@
 "preferred_label": "Public Officials"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "Ask for"
-},
-{
-"id": "place:GalileeSea",
+"id": "place:Kidron",
 "type": "place",
 "confidence": 0.1605,
 "match_method": "canonical",
-"preferred_label": "Sea of Galilee"
+"preferred_label": "Kidron"
 },
 {
-"id": "keyterm:Circumcision",
+"id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.1605,
 "match_method": "canonical",
-"preferred_label": "Circumcision"
+"preferred_label": "Be (Or Show Oneself) Just"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Pharisees"
 },
 {
 "id": "place:Judea",
@@ -411,11 +306,116 @@
 "preferred_label": "Judea"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Ask for"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Authority"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "To Cause to Happen"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Gentiles"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Good News"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Life"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Ability"
+},
+{
+"id": "place:Cana",
+"type": "place",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Cana"
+},
+{
+"id": "person:Zebedee",
+"type": "person",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Zebedee"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Believe"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1605,
 "match_method": "canonical",
 "preferred_label": "To Sin"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Fear"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Make Peace"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "Love"
 },
 {
 "id": "realia:Torch",
@@ -425,13 +425,6 @@
 "preferred_label": "Torch"
 },
 {
-"id": "realia:Sheath",
-"type": "realia",
-"confidence": 0.1051,
-"match_method": "canonical",
-"preferred_label": "Sheath"
-},
-{
 "id": "realia:Lantern",
 "type": "realia",
 "confidence": 0.1051,
@@ -439,11 +432,11 @@
 "preferred_label": "Lantern"
 },
 {
-"id": "realia:Cross",
+"id": "realia:Sheath",
 "type": "realia",
-"confidence": 0.1005,
+"confidence": 0.1051,
 "match_method": "canonical",
-"preferred_label": "Cross"
+"preferred_label": "Sheath"
 },
 {
 "id": "realia:Cubit.2",
@@ -458,6 +451,13 @@
 "confidence": 0.1005,
 "match_method": "canonical",
 "preferred_label": "Cloak"
+},
+{
+"id": "realia:Cross",
+"type": "realia",
+"confidence": 0.1005,
+"match_method": "canonical",
+"preferred_label": "Cross"
 }
 ]
 }

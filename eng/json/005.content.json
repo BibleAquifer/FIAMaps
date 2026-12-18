@@ -35,53 +35,11 @@
 "preferred_label": "Sky"
 },
 {
-"id": "group:Elam",
-"type": "group",
+"id": "person:Medan",
+"type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Elamites"
-},
-{
-"id": "place:Elam",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Elam"
-},
-{
-"id": "place:Phrygia",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Phrygia"
-},
-{
-"id": "place:Cyrene",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Cyrene"
-},
-{
-"id": "group:Parthians",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Parthians"
-},
-{
-"id": "group:Galilee",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Galileans"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "Medan"
 },
 {
 "id": "place:Libya",
@@ -91,25 +49,32 @@
 "preferred_label": "Libya"
 },
 {
+"id": "group:Parthians",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Parthians"
+},
+{
+"id": "place:Phrygia",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Phrygia"
+},
+{
+"id": "group:Elam",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Elamites"
+},
+{
 "id": "place:Cappadocia",
 "type": "place",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Cappadocia"
-},
-{
-"id": "group:Cretan",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Cretans"
-},
-{
-"id": "person:Medan",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Medan"
 },
 {
 "id": "place:Pontus",
@@ -119,88 +84,39 @@
 "preferred_label": "Pontus"
 },
 {
-"id": "place:Crete",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Crete"
-},
-{
-"id": "place:Pamphylia",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Pamphylia"
-},
-{
-"id": "keyterm:MightyAct",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Mighty Act"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Egypt"
-},
-{
-"id": "place:Asia",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Asia"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Rome"
-},
-{
-"id": "place:Mesopotamia",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Mesopotamia"
-},
-{
-"id": "group:Mede",
+"id": "group:Cretan",
 "type": "group",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Medes"
+"preferred_label": "Cretans"
 },
 {
-"id": "place:Galilee",
+"id": "place:Cyrene",
 "type": "place",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Galilee"
+"preferred_label": "Cyrene"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Holy Spirit"
-},
-{
-"id": "group:Arabia",
+"id": "group:Galilee",
 "type": "group",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Arabians"
+"preferred_label": "Galileans"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1846,
+"id": "place:Elam",
+"type": "place",
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "Elam"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "place:Arabia",
@@ -210,11 +126,95 @@
 "preferred_label": "Arabia"
 },
 {
+"id": "place:Asia",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Asia"
+},
+{
+"id": "place:Crete",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Crete"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "LORD"
+},
+{
+"id": "group:Arabia",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Arabians"
+},
+{
+"id": "place:Mesopotamia",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Mesopotamia"
+},
+{
 "id": "place:Judea",
 "type": "place",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Judea"
+},
+{
+"id": "group:Mede",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Medes"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Holy Spirit"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Galilee"
+},
+{
+"id": "place:Pamphylia",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Pamphylia"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Egypt"
+},
+{
+"id": "place:Rome",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Rome"
+},
+{
+"id": "keyterm:MightyAct",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Mighty Act"
 },
 {
 "id": "realia:SweetWine",

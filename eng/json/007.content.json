@@ -28,11 +28,11 @@
 "preferred_label": "Athens"
 },
 {
-"id": "group:Athens",
-"type": "group",
+"id": "place:Areopagus",
+"type": "place",
 "confidence": 0.2583,
 "match_method": "canonical",
-"preferred_label": "Athenians"
+"preferred_label": "Areopagus"
 },
 {
 "id": "group:Stoic",
@@ -42,67 +42,18 @@
 "preferred_label": "Stoics"
 },
 {
+"id": "group:Athens",
+"type": "group",
+"confidence": 0.2583,
+"match_method": "canonical",
+"preferred_label": "Athenians"
+},
+{
 "id": "group:Epicurean",
 "type": "group",
 "confidence": 0.2583,
 "match_method": "canonical",
 "preferred_label": "Epicureans"
-},
-{
-"id": "place:Areopagus",
-"type": "place",
-"confidence": 0.2583,
-"match_method": "canonical",
-"preferred_label": "Areopagus"
-},
-{
-"id": "keyterm:Worship",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Worship"
-},
-{
-"id": "keyterm:BringToTheAttentionOf",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Bring to the Attention Of"
-},
-{
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Demons"
-},
-{
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Paul"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Spirit"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Jews"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Jesus"
 },
 {
 "id": "keyterm:Resurrection",
@@ -112,6 +63,48 @@
 "preferred_label": "Resurrection"
 },
 {
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Paul"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Jesus"
+},
+{
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Demons"
+},
+{
+"id": "keyterm:BringToTheAttentionOf",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Bring to the Attention Of"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Spirit"
+},
+{
+"id": "keyterm:Worship",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Worship"
+},
+{
 "id": "keyterm:GoodNews",
 "type": "keyterm",
 "confidence": 0.225,
@@ -119,11 +112,11 @@
 "preferred_label": "Good News"
 },
 {
-"id": "realia:Image",
-"type": "realia",
-"confidence": 0.165,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Image"
+"preferred_label": "Jews"
 },
 {
 "id": "realia:Synagogue",
@@ -131,6 +124,13 @@
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "Synagogue"
+},
+{
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Image"
 }
 ]
 }

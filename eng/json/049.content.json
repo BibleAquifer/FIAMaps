@@ -64,18 +64,18 @@
 "preferred_label": "Parable"
 },
 {
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.3846,
-"match_method": "canonical",
-"preferred_label": "Forgive"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3846,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.3846,
+"match_method": "canonical",
+"preferred_label": "Forgive"
 },
 {
 "id": "person:Jesus.2",
@@ -99,18 +99,18 @@
 "preferred_label": "To Sin"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2708,
-"match_method": "canonical",
-"preferred_label": "Be a Disciple"
-},
-{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.2708,
 "match_method": "canonical",
 "preferred_label": "Kingdom"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2708,
+"match_method": "canonical",
+"preferred_label": "Be a Disciple"
 },
 {
 "id": "realia:House",
@@ -127,25 +127,18 @@
 "preferred_label": "Grain"
 },
 {
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.2138,
-"match_method": "canonical",
-"preferred_label": "Proclaim"
-},
-{
-"id": "keyterm:TaxCollector",
-"type": "keyterm",
-"confidence": 0.2138,
-"match_method": "canonical",
-"preferred_label": "Tax Collector"
-},
-{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.2138,
 "match_method": "canonical",
 "preferred_label": "Heart"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.2138,
+"match_method": "canonical",
+"preferred_label": "Proclaim"
 },
 {
 "id": "flora:Brier",
@@ -162,11 +155,11 @@
 "preferred_label": "Ability"
 },
 {
-"id": "flora:Thistle",
-"type": "flora",
-"confidence": 0.2108,
+"id": "keyterm:TaxCollector",
+"type": "keyterm",
+"confidence": 0.2138,
 "match_method": "canonical",
-"preferred_label": "Thistle"
+"preferred_label": "Tax Collector"
 },
 {
 "id": "flora:Boxthorn",
@@ -176,32 +169,18 @@
 "preferred_label": "Boxthorn"
 },
 {
+"id": "flora:Thistle",
+"type": "flora",
+"confidence": 0.2108,
+"match_method": "canonical",
+"preferred_label": "Thistle"
+},
+{
 "id": "flora:Acacia",
 "type": "flora",
 "confidence": 0.2108,
 "match_method": "canonical",
 "preferred_label": "Acacia"
-},
-{
-"id": "person:Matthew",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Matthew"
-},
-{
-"id": "person:Alphaeus.2",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Alphaeus"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Galilee"
 },
 {
 "id": "place:Capernaum",
@@ -211,6 +190,34 @@
 "preferred_label": "Capernaum"
 },
 {
+"id": "person:Alphaeus.2",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Alphaeus"
+},
+{
+"id": "person:Matthew",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Matthew"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Galilee"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.1569,
+"match_method": "canonical",
+"preferred_label": "Cause of Joy"
+},
+{
 "id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.1569,
@@ -218,39 +225,18 @@
 "preferred_label": "Be (Or Show Oneself) Just"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
+"id": "group:Pharisee",
+"type": "group",
 "confidence": 0.1569,
 "match_method": "canonical",
-"preferred_label": "Glory"
+"preferred_label": "Pharisees"
 },
 {
-"id": "keyterm:TaxOffice",
+"id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.1569,
 "match_method": "canonical",
-"preferred_label": "Tax Office"
-},
-{
-"id": "keyterm:Healthy",
-"type": "keyterm",
-"confidence": 0.1569,
-"match_method": "canonical",
-"preferred_label": "Be Healthy"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1569,
-"match_method": "canonical",
-"preferred_label": "Believe"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1569,
-"match_method": "canonical",
-"preferred_label": "Sky"
+"preferred_label": "Pray"
 },
 {
 "id": "keyterm:Spirit.2",
@@ -260,11 +246,25 @@
 "preferred_label": "Spirit"
 },
 {
-"id": "group:Pharisee",
-"type": "group",
+"id": "keyterm:AskFor",
+"type": "keyterm",
 "confidence": 0.1569,
 "match_method": "canonical",
-"preferred_label": "Pharisees"
+"preferred_label": "Ask for"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1569,
+"match_method": "canonical",
+"preferred_label": "Authority"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1569,
+"match_method": "canonical",
+"preferred_label": "Sky"
 }
 ]
 }

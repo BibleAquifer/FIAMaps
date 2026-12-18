@@ -35,6 +35,13 @@
 "preferred_label": "Milcah"
 },
 {
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.38,
+"match_method": "canonical",
+"preferred_label": "Abraham"
+},
+{
 "id": "person:Nahor.2",
 "type": "person",
 "confidence": 0.38,
@@ -42,11 +49,18 @@
 "preferred_label": "Nahor"
 },
 {
-"id": "person:Abraham",
+"id": "person:Pildash",
 "type": "person",
-"confidence": 0.38,
+"confidence": 0.28,
 "match_method": "canonical",
-"preferred_label": "Abraham"
+"preferred_label": "Pildash"
+},
+{
+"id": "person:Tahash",
+"type": "person",
+"confidence": 0.28,
+"match_method": "canonical",
+"preferred_label": "Tahash"
 },
 {
 "id": "person:Chesed",
@@ -56,18 +70,25 @@
 "preferred_label": "Chesed"
 },
 {
-"id": "person:Kemuel",
-"type": "person",
-"confidence": 0.28,
-"match_method": "canonical",
-"preferred_label": "Kemuel"
-},
-{
 "id": "person:Aram.2",
 "type": "person",
 "confidence": 0.28,
 "match_method": "canonical",
 "preferred_label": "Aram"
+},
+{
+"id": "person:Uz.2",
+"type": "person",
+"confidence": 0.28,
+"match_method": "canonical",
+"preferred_label": "Uz"
+},
+{
+"id": "person:Tebah",
+"type": "person",
+"confidence": 0.28,
+"match_method": "canonical",
+"preferred_label": "Tebah"
 },
 {
 "id": "person:Maacah",
@@ -84,11 +105,11 @@
 "preferred_label": "Gaham"
 },
 {
-"id": "person:Reumah",
+"id": "person:Jidlaph",
 "type": "person",
 "confidence": 0.28,
 "match_method": "canonical",
-"preferred_label": "Reumah"
+"preferred_label": "Jidlaph"
 },
 {
 "id": "person:Buz",
@@ -98,32 +119,18 @@
 "preferred_label": "Buz"
 },
 {
-"id": "person:Jidlaph",
+"id": "person:Kemuel",
 "type": "person",
 "confidence": 0.28,
 "match_method": "canonical",
-"preferred_label": "Jidlaph"
+"preferred_label": "Kemuel"
 },
 {
-"id": "person:Tebah",
+"id": "person:Reumah",
 "type": "person",
 "confidence": 0.28,
 "match_method": "canonical",
-"preferred_label": "Tebah"
-},
-{
-"id": "person:Uz.2",
-"type": "person",
-"confidence": 0.28,
-"match_method": "canonical",
-"preferred_label": "Uz"
-},
-{
-"id": "person:Tahash",
-"type": "person",
-"confidence": 0.28,
-"match_method": "canonical",
-"preferred_label": "Tahash"
+"preferred_label": "Reumah"
 },
 {
 "id": "person:Hazo",
@@ -131,13 +138,6 @@
 "confidence": 0.28,
 "match_method": "canonical",
 "preferred_label": "Hazo"
-},
-{
-"id": "person:Pildash",
-"type": "person",
-"confidence": 0.28,
-"match_method": "canonical",
-"preferred_label": "Pildash"
 },
 {
 "id": "person:Rebekah",

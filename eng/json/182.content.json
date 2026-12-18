@@ -56,32 +56,11 @@
 "preferred_label": "Abraham"
 },
 {
-"id": "person:Amraphel",
-"type": "person",
-"confidence": 0.2812,
-"match_method": "canonical",
-"preferred_label": "Amraphel"
-},
-{
-"id": "place:Ellasar",
-"type": "place",
-"confidence": 0.2812,
-"match_method": "canonical",
-"preferred_label": "Ellasar"
-},
-{
 "id": "group:Goiim",
 "type": "group",
 "confidence": 0.2812,
 "match_method": "canonical",
 "preferred_label": "Goiim"
-},
-{
-"id": "person:Arioch",
-"type": "person",
-"confidence": 0.2812,
-"match_method": "canonical",
-"preferred_label": "Arioch"
 },
 {
 "id": "person:Tidal",
@@ -91,32 +70,32 @@
 "preferred_label": "Tidal"
 },
 {
+"id": "person:Amraphel",
+"type": "person",
+"confidence": 0.2812,
+"match_method": "canonical",
+"preferred_label": "Amraphel"
+},
+{
+"id": "person:Arioch",
+"type": "person",
+"confidence": 0.2812,
+"match_method": "canonical",
+"preferred_label": "Arioch"
+},
+{
+"id": "place:Ellasar",
+"type": "place",
+"confidence": 0.2812,
+"match_method": "canonical",
+"preferred_label": "Ellasar"
+},
+{
 "id": "place:Elam",
 "type": "place",
 "confidence": 0.2688,
 "match_method": "canonical",
 "preferred_label": "Elam"
-},
-{
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "Amorites"
-},
-{
-"id": "place:Admah",
-"type": "place",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "Admah"
-},
-{
-"id": "place:Zeboiim",
-"type": "place",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "Zeboiim"
 },
 {
 "id": "person:Lot",
@@ -126,11 +105,11 @@
 "preferred_label": "Lot"
 },
 {
-"id": "place:Shinar",
+"id": "place:Admah",
 "type": "place",
 "confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "Shinar"
+"preferred_label": "Admah"
 },
 {
 "id": "place:Zoar",
@@ -140,46 +119,25 @@
 "preferred_label": "Zoar"
 },
 {
-"id": "group:Hebrews",
-"type": "group",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Hebrews"
-},
-{
-"id": "person:Aner",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Aner"
-},
-{
-"id": "person:Mamre",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Mamre"
-},
-{
-"id": "person:Shinab",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Shinab"
-},
-{
-"id": "place:Ashteroth-karnaim",
+"id": "place:Zeboiim",
 "type": "place",
-"confidence": 0.1906,
+"confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "Ashteroth-karnaim"
+"preferred_label": "Zeboiim"
 },
 {
-"id": "group:Emim",
-"type": "group",
-"confidence": 0.1906,
+"id": "place:Shinar",
+"type": "place",
+"confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "Emim"
+"preferred_label": "Shinar"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.2562,
+"match_method": "canonical",
+"preferred_label": "Amorites"
 },
 {
 "id": "person:Shemeber",
@@ -189,11 +147,11 @@
 "preferred_label": "Shemeber"
 },
 {
-"id": "place:Seir",
-"type": "place",
+"id": "group:Emim",
+"type": "group",
 "confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "Seir"
+"preferred_label": "Emim"
 },
 {
 "id": "group:Zuzim",
@@ -201,6 +159,83 @@
 "confidence": 0.1906,
 "match_method": "canonical",
 "preferred_label": "Zuzim"
+},
+{
+"id": "person:Aner",
+"type": "person",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Aner"
+},
+{
+"id": "person:Shinab",
+"type": "person",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Shinab"
+},
+{
+"id": "person:Mamre",
+"type": "person",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Mamre"
+},
+{
+"id": "place:El-paran",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "El-paran"
+},
+{
+"id": "person:Bera",
+"type": "person",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Bera"
+},
+{
+"id": "place:Hobah",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Hobah"
+},
+{
+"id": "person:Eshcol",
+"type": "person",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Eshcol"
+},
+{
+"id": "group:Hebrews",
+"type": "group",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Hebrews"
+},
+{
+"id": "place:Ashteroth-karnaim",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Ashteroth-karnaim"
+},
+{
+"id": "person:Birsha",
+"type": "person",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Birsha"
+},
+{
+"id": "group:Rephaim",
+"type": "group",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Rephaim"
 },
 {
 "id": "place:Damascus",
@@ -217,46 +252,11 @@
 "preferred_label": "Dead Sea"
 },
 {
-"id": "person:Eshcol",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Eshcol"
-},
-{
-"id": "person:Bera",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Bera"
-},
-{
-"id": "group:Rephaim",
-"type": "group",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Rephaim"
-},
-{
-"id": "place:Hobah",
+"id": "place:Seir",
 "type": "place",
 "confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "Hobah"
-},
-{
-"id": "person:Birsha",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Birsha"
-},
-{
-"id": "place:El-paran",
-"type": "place",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "El-paran"
+"preferred_label": "Seir"
 },
 {
 "id": "place:Dan",
@@ -266,46 +266,11 @@
 "preferred_label": "Dan"
 },
 {
-"id": "place:Engedi",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "En-gedi"
-},
-{
-"id": "place:Amalek",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Amalek"
-},
-{
-"id": "place:Mamre",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Mamre"
-},
-{
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Covenant"
-},
-{
-"id": "place:Kiriathaim",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Kiriathaim"
-},
-{
-"id": "group:Hori",
+"id": "group:Amalek",
 "type": "group",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Horites"
+"preferred_label": "Amalekites"
 },
 {
 "id": "person:Hori",
@@ -315,18 +280,18 @@
 "preferred_label": "Hori"
 },
 {
-"id": "keyterm:Rebel",
-"type": "keyterm",
+"id": "place:Engedi",
+"type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Rebel"
+"preferred_label": "En-gedi"
 },
 {
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
+"id": "group:Hori",
+"type": "group",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Force to Serve"
+"preferred_label": "Horites"
 },
 {
 "id": "place:Kadesh-barnea",
@@ -336,11 +301,32 @@
 "preferred_label": "Kadesh-barnea"
 },
 {
-"id": "group:Amalek",
-"type": "group",
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Amalekites"
+"preferred_label": "Force to Serve"
+},
+{
+"id": "place:Mamre",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Mamre"
+},
+{
+"id": "place:Amalek",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Amalek"
+},
+{
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Covenant"
 },
 {
 "id": "place:Ammon",
@@ -348,6 +334,20 @@
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "Ammon"
+},
+{
+"id": "place:Kiriathaim",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Kiriathaim"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Rebel"
 },
 {
 "id": "flora:Oak",

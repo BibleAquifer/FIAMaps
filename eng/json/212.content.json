@@ -35,13 +35,6 @@
 "preferred_label": "Blood"
 },
 {
-"id": "person:Pilate",
-"type": "person",
-"confidence": 0.215,
-"match_method": "canonical",
-"preferred_label": "Pilate"
-},
-{
 "id": "place:Corban",
 "type": "place",
 "confidence": 0.215,
@@ -49,18 +42,11 @@
 "preferred_label": "Temple Treasury"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "To Cause to Happen"
-},
-{
-"id": "person:Jeremiah.6",
+"id": "person:Pilate",
 "type": "person",
-"confidence": 0.195,
+"confidence": 0.215,
 "match_method": "canonical",
-"preferred_label": "Jeremiah"
+"preferred_label": "Pilate"
 },
 {
 "id": "keyterm:Lawful",
@@ -70,18 +56,32 @@
 "preferred_label": "Be Lawful"
 },
 {
-"id": "keyterm:Repent",
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Judas"
+},
+{
+"id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Repent"
+"preferred_label": "To Cause to Happen"
 },
 {
-"id": "group:GenericPriests",
-"type": "group",
+"id": "keyterm:Sin",
+"type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Priests"
+"preferred_label": "To Sin"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Israel"
 },
 {
 "id": "person:Jesus.2",
@@ -105,25 +105,25 @@
 "preferred_label": "Condemn"
 },
 {
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Judas"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "keyterm:Sin",
+"id": "keyterm:Repent",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "To Sin"
+"preferred_label": "Repent"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Jeremiah"
+},
+{
+"id": "group:GenericPriests",
+"type": "group",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Priests"
 },
 {
 "id": "realia:Treasury",

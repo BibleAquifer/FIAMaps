@@ -83,6 +83,13 @@
 "preferred_label": "Acacia"
 },
 {
+"id": "keyterm:BreadOfDisplay",
+"type": "keyterm",
+"confidence": 0.1825,
+"match_method": "canonical",
+"preferred_label": "Bread of Display"
+},
+{
 "id": "person:Eliezer.3",
 "type": "person",
 "confidence": 0.1825,
@@ -97,25 +104,11 @@
 "preferred_label": "Gershom"
 },
 {
-"id": "keyterm:BreadOfDisplay",
-"type": "keyterm",
-"confidence": 0.1825,
-"match_method": "canonical",
-"preferred_label": "Bread of Display"
-},
-{
 "id": "person:Zipporah",
 "type": "person",
 "confidence": 0.1825,
 "match_method": "canonical",
 "preferred_label": "Zipporah"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Bless"
 },
 {
 "id": "keyterm:Slaughtering",
@@ -125,25 +118,18 @@
 "preferred_label": "Slaughtering"
 },
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Bless"
+},
+{
 "id": "place:Midian",
 "type": "place",
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "Midian"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Aaron"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Peace"
 },
 {
 "id": "keyterm:Offering",
@@ -153,18 +139,18 @@
 "preferred_label": "Offering"
 },
 {
-"id": "realia:Handbreadth",
-"type": "realia",
-"confidence": 0.1225,
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "Handbreadth"
+"preferred_label": "Peace"
 },
 {
-"id": "realia:BreadOfDisplay",
-"type": "realia",
-"confidence": 0.1225,
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "Bread of Display"
+"preferred_label": "Aaron"
 },
 {
 "id": "realia:Jug",
@@ -174,6 +160,20 @@
 "preferred_label": "Jug"
 },
 {
+"id": "realia:BreadOfDisplay",
+"type": "realia",
+"confidence": 0.1225,
+"match_method": "canonical",
+"preferred_label": "Bread of Display"
+},
+{
+"id": "realia:Handbreadth",
+"type": "realia",
+"confidence": 0.1225,
+"match_method": "canonical",
+"preferred_label": "Handbreadth"
+},
+{
 "id": "realia:Dish",
 "type": "realia",
 "confidence": 0.1225,
@@ -181,18 +181,18 @@
 "preferred_label": "Dish"
 },
 {
-"id": "realia:Tent",
-"type": "realia",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "Tent"
-},
-{
 "id": "realia:Cubit",
 "type": "realia",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "Cubit"
+},
+{
+"id": "realia:Tent",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "Tent"
 }
 ]
 }

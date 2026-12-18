@@ -55,6 +55,13 @@
 "preferred_label": "Dove"
 },
 {
+"id": "fauna:Lizard",
+"type": "fauna",
+"confidence": 0.2309,
+"match_method": "canonical",
+"preferred_label": "Lizard"
+},
+{
 "id": "fauna:Chameleon",
 "type": "fauna",
 "confidence": 0.2309,
@@ -69,25 +76,11 @@
 "preferred_label": "Monitor"
 },
 {
-"id": "fauna:Lizard",
-"type": "fauna",
-"confidence": 0.2309,
-"match_method": "canonical",
-"preferred_label": "Lizard"
-},
-{
 "id": "realia:Cubit",
 "type": "realia",
 "confidence": 0.1733,
 "match_method": "canonical",
 "preferred_label": "Cubit"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1697,
-"match_method": "canonical",
-"preferred_label": "Complete"
 },
 {
 "id": "place:Ararat",
@@ -97,11 +90,11 @@
 "preferred_label": "Ararat"
 },
 {
-"id": "person:Shem",
-"type": "person",
-"confidence": 0.1636,
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.1697,
 "match_method": "canonical",
-"preferred_label": "Shem"
+"preferred_label": "Complete"
 },
 {
 "id": "keyterm:Kind.2",
@@ -111,11 +104,25 @@
 "preferred_label": "Kind"
 },
 {
+"id": "person:Japheth",
+"type": "person",
+"confidence": 0.1636,
+"match_method": "canonical",
+"preferred_label": "Japheth"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1636,
 "match_method": "canonical",
 "preferred_label": "Covenant"
+},
+{
+"id": "person:Shem",
+"type": "person",
+"confidence": 0.1636,
+"match_method": "canonical",
+"preferred_label": "Shem"
 },
 {
 "id": "person:Ham",
@@ -125,11 +132,11 @@
 "preferred_label": "Ham"
 },
 {
-"id": "person:Japheth",
-"type": "person",
-"confidence": 0.1636,
+"id": "fauna:Crow",
+"type": "fauna",
+"confidence": 0.1097,
 "match_method": "canonical",
-"preferred_label": "Japheth"
+"preferred_label": "Crow"
 },
 {
 "id": "realia:Window",
@@ -146,18 +153,18 @@
 "preferred_label": "Olive Tree"
 },
 {
-"id": "fauna:Crow",
-"type": "fauna",
-"confidence": 0.1097,
-"match_method": "canonical",
-"preferred_label": "Crow"
-},
-{
 "id": "fauna:Bear",
 "type": "fauna",
 "confidence": 0.1036,
 "match_method": "canonical",
 "preferred_label": "Bear"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1036,
+"match_method": "canonical",
+"preferred_label": "Cattle"
 },
 {
 "id": "flora:Cypress",
@@ -179,13 +186,6 @@
 "confidence": 0.1036,
 "match_method": "canonical",
 "preferred_label": "Lion"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1036,
-"match_method": "canonical",
-"preferred_label": "Cattle"
 }
 ]
 }

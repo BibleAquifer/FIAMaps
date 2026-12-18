@@ -56,13 +56,6 @@
 "preferred_label": "James"
 },
 {
-"id": "person:Joseph.5",
-"type": "person",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Joseph"
-},
-{
 "id": "person:Joseph.3",
 "type": "person",
 "confidence": 0.2313,
@@ -84,32 +77,18 @@
 "preferred_label": "Arimathea"
 },
 {
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.2063,
+"id": "person:Joseph.5",
+"type": "person",
+"confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Body"
+"preferred_label": "Joseph"
 },
 {
-"id": "keyterm:DayBeforeTheSabbath",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Day Before the Sabbath"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Galilee"
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Serve",
@@ -119,11 +98,11 @@
 "preferred_label": "Serve"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Body.3",
+"type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "Body"
 },
 {
 "id": "person:Jesus.2",
@@ -138,6 +117,27 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "Kingdom"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Galilee"
+},
+{
+"id": "keyterm:DayBeforeTheSabbath",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Day Before the Sabbath"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "realia:Grave",

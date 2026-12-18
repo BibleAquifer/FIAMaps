@@ -52,6 +52,13 @@
 "preferred_label": "Jesus"
 },
 {
+"id": "keyterm:CauseToStumble",
+"type": "keyterm",
+"confidence": 0.337,
+"match_method": "canonical",
+"preferred_label": "Cause to Stumble"
+},
+{
 "id": "keyterm:GoodNews",
 "type": "keyterm",
 "confidence": 0.337,
@@ -59,11 +66,18 @@
 "preferred_label": "Good News"
 },
 {
-"id": "keyterm:CauseToStumble",
-"type": "keyterm",
-"confidence": 0.337,
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.3333,
 "match_method": "canonical",
-"preferred_label": "Cause to Stumble"
+"preferred_label": "LORD"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.3333,
+"match_method": "canonical",
+"preferred_label": "Name"
 },
 {
 "id": "keyterm:Believe",
@@ -80,20 +94,6 @@
 "preferred_label": "Be a Disciple"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.3333,
-"match_method": "canonical",
-"preferred_label": "Name"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.3333,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Proclaim",
 "type": "keyterm",
 "confidence": 0.2787,
@@ -108,11 +108,11 @@
 "preferred_label": "Galilee"
 },
 {
-"id": "keyterm:Gehenna",
-"type": "keyterm",
+"id": "place:Hell",
+"type": "place",
 "confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "Gehenna"
+"preferred_label": "Hell"
 },
 {
 "id": "person:John",
@@ -120,6 +120,13 @@
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "John"
+},
+{
+"id": "keyterm:Gehenna",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Gehenna"
 },
 {
 "id": "deity:Demons",
@@ -143,11 +150,11 @@
 "preferred_label": "Kingdom"
 },
 {
-"id": "place:Hell",
+"id": "place:Capernaum",
 "type": "place",
-"confidence": 0.275,
+"confidence": 0.2204,
 "match_method": "canonical",
-"preferred_label": "Hell"
+"preferred_label": "Capernaum"
 },
 {
 "id": "person:Zebedee",
@@ -157,18 +164,18 @@
 "preferred_label": "Zebedee"
 },
 {
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.2204,
-"match_method": "canonical",
-"preferred_label": "Capernaum"
-},
-{
 "id": "realia:Synagogue",
 "type": "realia",
 "confidence": 0.2187,
 "match_method": "canonical",
 "preferred_label": "Synagogue"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.2167,
+"match_method": "canonical",
+"preferred_label": "Authority"
 },
 {
 "id": "keyterm:Life",
@@ -185,11 +192,11 @@
 "preferred_label": "John"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.2167,
+"id": "place:GalileeSea",
+"type": "place",
+"confidence": 0.162,
 "match_method": "canonical",
-"preferred_label": "Authority"
+"preferred_label": "Sea of Galilee"
 },
 {
 "id": "keyterm:Affection",
@@ -213,46 +220,39 @@
 "preferred_label": "Hired Worker"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
-"confidence": 0.162,
-"match_method": "canonical",
-"preferred_label": "Sea of Galilee"
-},
-{
-"id": "keyterm:Happy",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1583,
 "match_method": "canonical",
-"preferred_label": "Happy"
+"preferred_label": "Holy"
 },
 {
-"id": "person:David",
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1583,
+"match_method": "canonical",
+"preferred_label": "Serve"
+},
+{
+"id": "person:Andrew",
 "type": "person",
 "confidence": 0.1583,
 "match_method": "canonical",
-"preferred_label": "David"
+"preferred_label": "Andrew"
 },
 {
-"id": "keyterm:Mercy",
+"id": "keyterm:DemonPossessed",
 "type": "keyterm",
 "confidence": 0.1583,
 "match_method": "canonical",
-"preferred_label": "Mercy"
+"preferred_label": "Be Demon Possessed"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1583,
 "match_method": "canonical",
-"preferred_label": "Word"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1583,
-"match_method": "canonical",
-"preferred_label": "Israel"
+"preferred_label": "Resurrection"
 }
 ]
 }

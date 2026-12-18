@@ -84,18 +84,18 @@
 "preferred_label": "Door"
 },
 {
-"id": "person:Mary.5",
-"type": "person",
-"confidence": 0.1964,
-"match_method": "canonical",
-"preferred_label": "Mary"
-},
-{
 "id": "person:Rhoda",
 "type": "person",
 "confidence": 0.1964,
 "match_method": "canonical",
 "preferred_label": "Rhoda"
+},
+{
+"id": "person:Mary.5",
+"type": "person",
+"confidence": 0.1964,
+"match_method": "canonical",
+"preferred_label": "Mary"
 },
 {
 "id": "person:Mark",
@@ -105,11 +105,11 @@
 "preferred_label": "Mark"
 },
 {
-"id": "person:James.3",
-"type": "person",
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "James"
+"preferred_label": "Cause of Joy"
 },
 {
 "id": "group:Jews",
@@ -119,18 +119,25 @@
 "preferred_label": "Jews"
 },
 {
-"id": "keyterm:Discern",
-"type": "keyterm",
+"id": "place:Caesarea",
+"type": "place",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Discern"
+"preferred_label": "Caesarea"
 },
 {
-"id": "keyterm:Rescue",
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Judea"
+},
+{
+"id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Rescue"
+"preferred_label": "Pray"
 },
 {
 "id": "keyterm:Name",
@@ -147,32 +154,32 @@
 "preferred_label": "A Group of People"
 },
 {
-"id": "keyterm:CauseOfJoy",
+"id": "keyterm:Rescue",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Cause of Joy"
+"preferred_label": "Rescue"
 },
 {
-"id": "place:Caesarea",
-"type": "place",
+"id": "person:James.3",
+"type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Caesarea"
+"preferred_label": "James"
 },
 {
-"id": "keyterm:Pray",
+"id": "keyterm:Discern",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Pray"
+"preferred_label": "Discern"
 },
 {
-"id": "place:Judea",
-"type": "place",
-"confidence": 0.1821,
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.1221,
 "match_method": "canonical",
-"preferred_label": "Judea"
+"preferred_label": "Cloak"
 },
 {
 "id": "realia:House",
@@ -187,13 +194,6 @@
 "confidence": 0.1221,
 "match_method": "canonical",
 "preferred_label": "Entrance"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.1221,
-"match_method": "canonical",
-"preferred_label": "Cloak"
 },
 {
 "id": "realia:Sandal",

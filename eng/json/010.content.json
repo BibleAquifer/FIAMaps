@@ -84,18 +84,11 @@
 "preferred_label": "Paran"
 },
 {
-"id": "group:Egypt",
-"type": "group",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "Egyptians"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "An Angel"
+"preferred_label": "Dispossess"
 },
 {
 "id": "keyterm:Fear",
@@ -105,6 +98,13 @@
 "preferred_label": "Fear"
 },
 {
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "An Angel"
+},
+{
 "id": "keyterm:Appoint",
 "type": "keyterm",
 "confidence": 0.1714,
@@ -112,18 +112,11 @@
 "preferred_label": "Appoint"
 },
 {
-"id": "keyterm:Circumcision",
-"type": "keyterm",
+"id": "group:Egypt",
+"type": "group",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "Circumcision"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Dispossess"
+"preferred_label": "Egyptians"
 },
 {
 "id": "place:Beersheba",
@@ -131,6 +124,13 @@
 "confidence": 0.1714,
 "match_method": "canonical",
 "preferred_label": "Beersheba"
+},
+{
+"id": "keyterm:Circumcision",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Circumcision"
 }
 ]
 }

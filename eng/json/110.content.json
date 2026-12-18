@@ -28,18 +28,18 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "A Group of People"
-},
-{
 "id": "person:David",
 "type": "person",
 "confidence": 0.3286,
 "match_method": "canonical",
 "preferred_label": "David"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.3286,
+"match_method": "canonical",
+"preferred_label": "A Group of People"
 },
 {
 "id": "keyterm:Mercy",
@@ -49,13 +49,6 @@
 "preferred_label": "Mercy"
 },
 {
-"id": "person:Timaeus",
-"type": "person",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Timaeus"
-},
-{
 "id": "person:Bartimaeus",
 "type": "person",
 "confidence": 0.2429,
@@ -63,18 +56,11 @@
 "preferred_label": "Bartimaeus"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2143,
+"id": "person:Timaeus",
+"type": "person",
+"confidence": 0.2429,
 "match_method": "canonical",
-"preferred_label": "Believe"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Be a Disciple"
+"preferred_label": "Timaeus"
 },
 {
 "id": "place:Jericho",
@@ -84,6 +70,13 @@
 "preferred_label": "Jericho"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Believe"
+},
+{
 "id": "keyterm:CheerUp",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -91,11 +84,11 @@
 "preferred_label": "Cheer Up"
 },
 {
-"id": "keyterm:Command",
+"id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "To Command"
+"preferred_label": "Be a Disciple"
 },
 {
 "id": "keyterm:Salvation",
@@ -103,6 +96,13 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Salvation"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "To Command"
 },
 {
 "id": "realia:Cloak",

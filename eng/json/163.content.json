@@ -28,6 +28,13 @@
 "preferred_label": "Ephesus"
 },
 {
+"id": "place:Phrygia",
+"type": "place",
+"confidence": 0.2583,
+"match_method": "canonical",
+"preferred_label": "Phrygia"
+},
+{
 "id": "place:Cenchreae",
 "type": "place",
 "confidence": 0.2583,
@@ -42,32 +49,18 @@
 "preferred_label": "Galatia"
 },
 {
-"id": "place:Phrygia",
-"type": "place",
-"confidence": 0.2583,
-"match_method": "canonical",
-"preferred_label": "Phrygia"
-},
-{
-"id": "keyterm:Vow",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Vow"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Be a Disciple"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "Ask for"
+},
+{
+"id": "person:Aquila",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Aquila"
 },
 {
 "id": "place:Antioch",
@@ -84,13 +77,6 @@
 "preferred_label": "Priscilla"
 },
 {
-"id": "person:Aquila",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Aquila"
-},
-{
 "id": "person:Paul",
 "type": "person",
 "confidence": 0.225,
@@ -98,11 +84,11 @@
 "preferred_label": "Paul"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "keyterm:Disciple",
+"type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Jews"
+"preferred_label": "Be a Disciple"
 },
 {
 "id": "deity:Lord",
@@ -112,11 +98,11 @@
 "preferred_label": "LORD"
 },
 {
-"id": "place:Caesarea",
-"type": "place",
+"id": "keyterm:Vow",
+"type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Caesarea"
+"preferred_label": "Vow"
 },
 {
 "id": "keyterm:Church",
@@ -124,6 +110,20 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "Church"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Jews"
+},
+{
+"id": "place:Caesarea",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Caesarea"
 },
 {
 "id": "realia:Synagogue",

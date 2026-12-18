@@ -42,18 +42,18 @@
 "preferred_label": "Dog"
 },
 {
-"id": "group:Phoenicia",
-"type": "group",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Syrophoenicians"
-},
-{
 "id": "group:Greek",
 "type": "group",
 "confidence": 0.2429,
 "match_method": "canonical",
 "preferred_label": "Greeks"
+},
+{
+"id": "group:Phoenicia",
+"type": "group",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "Syrophoenicians"
 },
 {
 "id": "place:Tyre",
@@ -70,18 +70,18 @@
 "preferred_label": "Phoenicia"
 },
 {
-"id": "keyterm:Honest",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Honest"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Ask for"
+},
+{
+"id": "keyterm:Honest",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Honest"
 },
 {
 "id": "person:Javan",
@@ -91,18 +91,18 @@
 "preferred_label": "Javan"
 },
 {
-"id": "realia:Bed",
-"type": "realia",
-"confidence": 0.1543,
-"match_method": "canonical",
-"preferred_label": "Bed"
-},
-{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.1543,
 "match_method": "canonical",
 "preferred_label": "Temple"
+},
+{
+"id": "realia:Bed",
+"type": "realia",
+"confidence": 0.1543,
+"match_method": "canonical",
+"preferred_label": "Bed"
 }
 ]
 }

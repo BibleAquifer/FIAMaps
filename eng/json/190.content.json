@@ -27,6 +27,27 @@
 "resource": [],
 "acai": [
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.3538,
+"match_method": "canonical",
+"preferred_label": "LORD"
+},
+{
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.3538,
+"match_method": "canonical",
+"preferred_label": "Peter"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.3538,
+"match_method": "canonical",
+"preferred_label": "Life"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.3538,
@@ -41,25 +62,11 @@
 "preferred_label": "To Command"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.3538,
-"match_method": "canonical",
-"preferred_label": "Life"
-},
-{
-"id": "person:Peter",
+"id": "person:Jesus.2",
 "type": "person",
-"confidence": 0.3538,
+"confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "Peter"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.3538,
-"match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "Jesus"
 },
 {
 "id": "keyterm:Ability",
@@ -67,13 +74,6 @@
 "confidence": 0.2692,
 "match_method": "canonical",
 "preferred_label": "Ability"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "Jesus"
 },
 {
 "id": "place:CaesareaPhilippi",
@@ -90,32 +90,11 @@
 "preferred_label": "Baptist"
 },
 {
-"id": "keyterm:Think",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Think"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Elijah"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Glory"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "An Angel"
+"preferred_label": "Holy"
 },
 {
 "id": "person:John",
@@ -125,32 +104,32 @@
 "preferred_label": "John"
 },
 {
-"id": "keyterm:Reject",
-"type": "keyterm",
+"id": "deity:Angel",
+"type": "deity",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Reject"
+"preferred_label": "An Angel"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Think",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Holy"
+"preferred_label": "Think"
 },
 {
-"id": "keyterm:Salvation",
+"id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Salvation"
+"preferred_label": "Be Unfaithful"
 },
 {
-"id": "keyterm:GoodNews",
+"id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Good News"
+"preferred_label": "Glory"
 },
 {
 "id": "deity:Satan",
@@ -160,11 +139,18 @@
 "preferred_label": "Satan"
 },
 {
-"id": "keyterm:Surely",
+"id": "person:Elijah",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Elijah"
+},
+{
+"id": "keyterm:GoodNews",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Surely!"
+"preferred_label": "Good News"
 },
 {
 "id": "keyterm:Kingdom",
@@ -174,11 +160,25 @@
 "preferred_label": "Kingdom"
 },
 {
-"id": "keyterm:Unfaithful",
+"id": "keyterm:Reject",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Be Unfaithful"
+"preferred_label": "Reject"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Surely!"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Salvation"
 },
 {
 "id": "realia:Cross",

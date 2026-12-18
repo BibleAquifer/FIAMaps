@@ -48,11 +48,11 @@
 "preferred_label": "Judea"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
+"id": "person:Paul",
+"type": "person",
 "confidence": 0.3114,
 "match_method": "canonical",
-"preferred_label": "Believe"
+"preferred_label": "Paul"
 },
 {
 "id": "keyterm:Life",
@@ -62,11 +62,11 @@
 "preferred_label": "Life"
 },
 {
-"id": "person:Paul",
-"type": "person",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.3114,
 "match_method": "canonical",
-"preferred_label": "Paul"
+"preferred_label": "Believe"
 },
 {
 "id": "person:Stephen",
@@ -83,6 +83,20 @@
 "preferred_label": "Jerusalem"
 },
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.2409,
+"match_method": "canonical",
+"preferred_label": "LORD"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.2409,
+"match_method": "canonical",
+"preferred_label": "Sky"
+},
+{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.2409,
@@ -95,20 +109,6 @@
 "confidence": 0.2409,
 "match_method": "canonical",
 "preferred_label": "Church"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.2409,
-"match_method": "canonical",
-"preferred_label": "Sky"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2409,
-"match_method": "canonical",
-"preferred_label": "LORD"
 },
 {
 "id": "keyterm:CallUpon",
@@ -146,32 +146,11 @@
 "preferred_label": "Samaria"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
+"id": "person:GenericOfficial",
+"type": "person",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Glory"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Bear Witness"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Spirit"
-},
-{
-"id": "keyterm:Portent",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Portent"
+"preferred_label": "Public Official"
 },
 {
 "id": "place:Capernaum",
@@ -181,18 +160,11 @@
 "preferred_label": "Capernaum"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Holy Spirit"
-},
-{
-"id": "person:GenericOfficial",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Public Official"
+"preferred_label": "Spirit"
 },
 {
 "id": "keyterm:AskFor",
@@ -202,11 +174,53 @@
 "preferred_label": "Ask for"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Glory"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Holy Spirit"
+},
+{
+"id": "keyterm:Portent",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Portent"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
 "preferred_label": "To Sin"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Bear Witness"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "Wine"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "Cloak"
 },
 {
 "id": "realia:Prison",
@@ -228,20 +242,6 @@
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "House"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "Wine"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "Cloak"
 }
 ]
 }

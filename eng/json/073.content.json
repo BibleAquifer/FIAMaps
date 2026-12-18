@@ -49,13 +49,6 @@
 "preferred_label": "Witness"
 },
 {
-"id": "group:Galilee",
-"type": "group",
-"confidence": 0.2583,
-"match_method": "canonical",
-"preferred_label": "Galileans"
-},
-{
 "id": "place:Judea",
 "type": "place",
 "confidence": 0.2583,
@@ -63,11 +56,11 @@
 "preferred_label": "Judea"
 },
 {
-"id": "place:Samaria",
-"type": "place",
-"confidence": 0.225,
+"id": "group:Galilee",
+"type": "group",
+"confidence": 0.2583,
 "match_method": "canonical",
-"preferred_label": "Samaria"
+"preferred_label": "Galileans"
 },
 {
 "id": "keyterm:AskFor",
@@ -75,6 +68,20 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "Ask for"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Kingdom"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Authority"
 },
 {
 "id": "place:Galilee",
@@ -91,18 +98,18 @@
 "preferred_label": "Jerusalem"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "LORD"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Authority"
 },
 {
 "id": "deity:HolySpirit",
@@ -112,18 +119,11 @@
 "preferred_label": "Holy Spirit"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
+"id": "place:Samaria",
+"type": "place",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Kingdom"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Israel"
+"preferred_label": "Samaria"
 },
 {
 "id": "realia:Clothing",

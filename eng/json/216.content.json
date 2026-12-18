@@ -28,13 +28,6 @@
 "preferred_label": "Miletus"
 },
 {
-"id": "place:Assos",
-"type": "place",
-"confidence": 0.42,
-"match_method": "canonical",
-"preferred_label": "Assos"
-},
-{
 "id": "place:Ephesus",
 "type": "place",
 "confidence": 0.42,
@@ -42,18 +35,18 @@
 "preferred_label": "Ephesus"
 },
 {
+"id": "place:Assos",
+"type": "place",
+"confidence": 0.42,
+"match_method": "canonical",
+"preferred_label": "Assos"
+},
+{
 "id": "person:Paul",
 "type": "person",
 "confidence": 0.38,
 "match_method": "canonical",
 "preferred_label": "Paul"
-},
-{
-"id": "place:Chios",
-"type": "place",
-"confidence": 0.28,
-"match_method": "canonical",
-"preferred_label": "Chios"
 },
 {
 "id": "place:Mitylene",
@@ -70,6 +63,13 @@
 "preferred_label": "Samos"
 },
 {
+"id": "place:Chios",
+"type": "place",
+"confidence": 0.28,
+"match_method": "canonical",
+"preferred_label": "Chios"
+},
+{
 "id": "place:Asia",
 "type": "place",
 "confidence": 0.24,
@@ -77,18 +77,18 @@
 "preferred_label": "Asia"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Decided"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Jerusalem"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Decided"
 },
 {
 "id": "keyterm:Church",

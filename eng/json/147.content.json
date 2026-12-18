@@ -28,25 +28,11 @@
 "preferred_label": "Peter"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Moses"
-},
-{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "Glory"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Elijah"
 },
 {
 "id": "person:Jesus.2",
@@ -63,11 +49,32 @@
 "preferred_label": "Pray"
 },
 {
+"id": "person:Elijah",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Elijah"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Moses"
+},
+{
 "id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "To Cause to Happen"
+},
+{
+"id": "person:James",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "James"
 },
 {
 "id": "keyterm:Fear",
@@ -77,11 +84,11 @@
 "preferred_label": "Fear"
 },
 {
-"id": "person:James",
-"type": "person",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "James"
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Chosen",
@@ -96,13 +103,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "John"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
 },
 {
 "id": "realia:Tent",

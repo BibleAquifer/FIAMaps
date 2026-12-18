@@ -56,18 +56,18 @@
 "preferred_label": "Fear"
 },
 {
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Bethel"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Israel"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Bethel"
 }
 ]
 }

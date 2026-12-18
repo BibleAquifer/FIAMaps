@@ -35,18 +35,18 @@
 "preferred_label": "Israel"
 },
 {
-"id": "person:Ephraim",
-"type": "person",
-"confidence": 0.4818,
-"match_method": "canonical",
-"preferred_label": "Ephraim"
-},
-{
 "id": "person:Manasseh",
 "type": "person",
 "confidence": 0.4818,
 "match_method": "canonical",
 "preferred_label": "Manasseh"
+},
+{
+"id": "person:Ephraim",
+"type": "person",
+"confidence": 0.4818,
+"match_method": "canonical",
+"preferred_label": "Ephraim"
 },
 {
 "id": "deity:Lord",
@@ -70,18 +70,18 @@
 "preferred_label": "Abraham"
 },
 {
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.2409,
-"match_method": "canonical",
-"preferred_label": "Isaac"
-},
-{
 "id": "place:Canaan",
 "type": "place",
 "confidence": 0.2409,
 "match_method": "canonical",
 "preferred_label": "Canaan"
+},
+{
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.2409,
+"match_method": "canonical",
+"preferred_label": "Isaac"
 },
 {
 "id": "place:Paddan-aram",
@@ -91,11 +91,11 @@
 "preferred_label": "Paddan-aram"
 },
 {
-"id": "person:Simeon.5",
+"id": "person:Rachel",
 "type": "person",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Simeon"
+"preferred_label": "Rachel"
 },
 {
 "id": "person:Reuben",
@@ -105,39 +105,11 @@
 "preferred_label": "Reuben"
 },
 {
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Bethel"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Egypt"
-},
-{
 "id": "deity:Angel",
 "type": "deity",
 "confidence": 0.1705,
 "match_method": "canonical",
 "preferred_label": "An Angel"
-},
-{
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Amorites"
-},
-{
-"id": "person:Rachel",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Rachel"
 },
 {
 "id": "keyterm:Possess",
@@ -154,32 +126,39 @@
 "preferred_label": "Bethlehem"
 },
 {
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Amorites"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Egypt"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Bethel"
+},
+{
+"id": "person:Simeon.5",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Simeon"
+},
+{
 "id": "realia:Bed",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "Bed"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "Goat"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "Sheep"
-},
-{
-"id": "realia:Sword",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "Sword"
 },
 {
 "id": "realia:Bow",
@@ -189,11 +168,32 @@
 "preferred_label": "Bow"
 },
 {
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "Sheep"
+},
+{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "Flock"
+},
+{
+"id": "realia:Sword",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "Sword"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "Goat"
 }
 ]
 }

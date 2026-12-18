@@ -28,18 +28,18 @@
 "preferred_label": "Judah"
 },
 {
-"id": "person:Shelah",
-"type": "person",
-"confidence": 0.3733,
-"match_method": "canonical",
-"preferred_label": "Shelah"
-},
-{
 "id": "person:Tamar",
 "type": "person",
 "confidence": 0.3733,
 "match_method": "canonical",
 "preferred_label": "Tamar"
+},
+{
+"id": "person:Shelah",
+"type": "person",
+"confidence": 0.3733,
+"match_method": "canonical",
+"preferred_label": "Shelah"
 },
 {
 "id": "fauna:Goat",
@@ -91,18 +91,18 @@
 "preferred_label": "Adullam"
 },
 {
-"id": "place:Enaim",
-"type": "place",
-"confidence": 0.2433,
-"match_method": "canonical",
-"preferred_label": "Enaim"
-},
-{
 "id": "person:Shua",
 "type": "person",
 "confidence": 0.2433,
 "match_method": "canonical",
 "preferred_label": "Shua"
+},
+{
+"id": "place:Enaim",
+"type": "place",
+"confidence": 0.2433,
+"match_method": "canonical",
+"preferred_label": "Enaim"
 },
 {
 "id": "person:Hirah",
@@ -147,13 +147,6 @@
 "preferred_label": "Zerah"
 },
 {
-"id": "realia:Rod",
-"type": "realia",
-"confidence": 0.17,
-"match_method": "canonical",
-"preferred_label": "Rod"
-},
-{
 "id": "realia:MeasuringReed",
 "type": "realia",
 "confidence": 0.17,
@@ -161,18 +154,11 @@
 "preferred_label": "Measuring Reed"
 },
 {
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.165,
+"id": "realia:Rod",
+"type": "realia",
+"confidence": 0.17,
 "match_method": "canonical",
-"preferred_label": "Be (Or Show Oneself) Just"
-},
-{
-"id": "group:Canaan",
-"type": "group",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Canaanites"
+"preferred_label": "Rod"
 },
 {
 "id": "keyterm:PlayTheProstitute",
@@ -182,11 +168,18 @@
 "preferred_label": "Play the Prostitute"
 },
 {
-"id": "place:Achzib",
-"type": "place",
+"id": "group:Canaan",
+"type": "group",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "Achzib"
+"preferred_label": "Canaanites"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Be (Or Show Oneself) Just"
 },
 {
 "id": "place:Canaan",
@@ -194,6 +187,13 @@
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "Canaan"
+},
+{
+"id": "place:Achzib",
+"type": "place",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Achzib"
 }
 ]
 }

@@ -48,13 +48,6 @@
 "preferred_label": "Ship"
 },
 {
-"id": "realia:CastingNet",
-"type": "realia",
-"confidence": 0.3459,
-"match_method": "canonical",
-"preferred_label": "Casting Net"
-},
-{
 "id": "realia:Fishnet",
 "type": "realia",
 "confidence": 0.3459,
@@ -62,11 +55,11 @@
 "preferred_label": "Fishnet"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2529,
+"id": "realia:CastingNet",
+"type": "realia",
+"confidence": 0.3459,
 "match_method": "canonical",
-"preferred_label": "Be a Disciple"
+"preferred_label": "Casting Net"
 },
 {
 "id": "deity:Lord",
@@ -74,6 +67,13 @@
 "confidence": 0.2529,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "Be a Disciple"
 },
 {
 "id": "fauna:Fish",
@@ -90,6 +90,48 @@
 "preferred_label": "Tiberias"
 },
 {
+"id": "place:Capernaum",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Capernaum"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Ask for"
+},
+{
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Always"
+},
+{
+"id": "person:James",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "James"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Word"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Life"
+},
+{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1765,
@@ -104,11 +146,11 @@
 "preferred_label": "Zebedee"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "Word"
+"preferred_label": "Fear"
 },
 {
 "id": "place:Gennesaret",
@@ -118,32 +160,11 @@
 "preferred_label": "Gennesaret"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
-"id": "person:James",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "James"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Life"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Capernaum"
+"preferred_label": "Surely!"
 },
 {
 "id": "person:John.2",
@@ -151,27 +172,6 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "John"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Always"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Ask for"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Surely!"
 }
 ]
 }

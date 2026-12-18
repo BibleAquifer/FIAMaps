@@ -49,6 +49,13 @@
 "preferred_label": "Peter"
 },
 {
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "Fear"
+},
+{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.2692,
@@ -56,11 +63,18 @@
 "preferred_label": "Moses"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.2692,
+"id": "person:James",
+"type": "person",
+"confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Fear"
+"preferred_label": "James"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Resurrection"
 },
 {
 "id": "keyterm:Beloved",
@@ -77,18 +91,11 @@
 "preferred_label": "Baptist"
 },
 {
-"id": "person:James",
+"id": "person:John.2",
 "type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "James"
-},
-{
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "To Command"
+"preferred_label": "John"
 },
 {
 "id": "person:John",
@@ -98,18 +105,11 @@
 "preferred_label": "John"
 },
 {
-"id": "person:John.2",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "John"
-},
-{
-"id": "keyterm:Resurrection",
+"id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Resurrection"
+"preferred_label": "To Command"
 },
 {
 "id": "realia:Tent",

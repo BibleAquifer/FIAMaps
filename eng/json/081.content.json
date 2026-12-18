@@ -116,18 +116,18 @@
 "preferred_label": "Paddan-aram"
 },
 {
-"id": "person:Rebekah",
-"type": "person",
-"confidence": 0.3321,
-"match_method": "canonical",
-"preferred_label": "Rebekah"
-},
-{
 "id": "place:Canaan",
 "type": "place",
 "confidence": 0.3321,
 "match_method": "canonical",
 "preferred_label": "Canaan"
+},
+{
+"id": "person:Rebekah",
+"type": "person",
+"confidence": 0.3321,
+"match_method": "canonical",
+"preferred_label": "Rebekah"
 },
 {
 "id": "realia:House",
@@ -179,13 +179,6 @@
 "preferred_label": "An Angel"
 },
 {
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.2161,
-"match_method": "canonical",
-"preferred_label": "Peace"
-},
-{
 "id": "keyterm:Kindness",
 "type": "keyterm",
 "confidence": 0.2161,
@@ -193,25 +186,11 @@
 "preferred_label": "Kindness"
 },
 {
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1616,
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.2161,
 "match_method": "canonical",
-"preferred_label": "Bethel"
-},
-{
-"id": "person:Mahalath",
-"type": "person",
-"confidence": 0.1616,
-"match_method": "canonical",
-"preferred_label": "Mahalath"
-},
-{
-"id": "person:Nebaioth",
-"type": "person",
-"confidence": 0.1616,
-"match_method": "canonical",
-"preferred_label": "Nebaioth"
+"preferred_label": "Peace"
 },
 {
 "id": "keyterm:Oath",
@@ -221,11 +200,25 @@
 "preferred_label": "Oath"
 },
 {
-"id": "place:Beersheba",
-"type": "place",
-"confidence": 0.158,
+"id": "person:Nebaioth",
+"type": "person",
+"confidence": 0.1616,
 "match_method": "canonical",
-"preferred_label": "Beersheba"
+"preferred_label": "Nebaioth"
+},
+{
+"id": "person:Mahalath",
+"type": "person",
+"confidence": 0.1616,
+"match_method": "canonical",
+"preferred_label": "Mahalath"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1616,
+"match_method": "canonical",
+"preferred_label": "Bethel"
 },
 {
 "id": "keyterm:Vow",
@@ -235,18 +228,25 @@
 "preferred_label": "Vow"
 },
 {
-"id": "group:Aramean",
-"type": "group",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "Arameans"
-},
-{
 "id": "group:Canaan",
 "type": "group",
 "confidence": 0.158,
 "match_method": "canonical",
 "preferred_label": "Canaanites"
+},
+{
+"id": "place:Beersheba",
+"type": "place",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "Beersheba"
+},
+{
+"id": "place:Mesopotamia",
+"type": "place",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "Mesopotamia"
 }
 ]
 }

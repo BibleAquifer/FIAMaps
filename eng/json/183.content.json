@@ -62,18 +62,18 @@
 "preferred_label": "Chariot"
 },
 {
-"id": "group:Egypt",
-"type": "group",
-"confidence": 0.3692,
-"match_method": "canonical",
-"preferred_label": "Egyptians"
-},
-{
 "id": "person:Pharaoh.6",
 "type": "person",
 "confidence": 0.3692,
 "match_method": "canonical",
 "preferred_label": "Pharaoh"
+},
+{
+"id": "group:Egypt",
+"type": "group",
+"confidence": 0.3692,
+"match_method": "canonical",
+"preferred_label": "Egyptians"
 },
 {
 "id": "keyterm:BringHonorAndGloryOnOneself",
@@ -111,11 +111,11 @@
 "preferred_label": "Fear"
 },
 {
-"id": "realia:PurpleCloth",
-"type": "realia",
+"id": "flora:BalsamTree",
+"type": "flora",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "Purple Cloth"
+"preferred_label": "Balsam Tree"
 },
 {
 "id": "fauna:Dugong",
@@ -125,18 +125,18 @@
 "preferred_label": "Dugong"
 },
 {
-"id": "realia:Leather",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Leather"
-},
-{
 "id": "realia:Linen",
 "type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "Linen"
+},
+{
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Purple Cloth"
 },
 {
 "id": "realia:DyedCloth",
@@ -146,25 +146,11 @@
 "preferred_label": "Dyed Cloth"
 },
 {
-"id": "flora:BalsamTree",
-"type": "flora",
+"id": "realia:Leather",
+"type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "Balsam Tree"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "Olive Oil"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "Anointing Oil"
+"preferred_label": "Leather"
 },
 {
 "id": "fauna:Horse",
@@ -174,11 +160,11 @@
 "preferred_label": "Horse"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
+"id": "realia:AnointingOil",
+"type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
-"preferred_label": "Sheep"
+"preferred_label": "Anointing Oil"
 },
 {
 "id": "flora:Acacia",
@@ -188,11 +174,11 @@
 "preferred_label": "Acacia"
 },
 {
-"id": "realia:Breast-piece",
-"type": "realia",
+"id": "fauna:Lamb",
+"type": "fauna",
 "confidence": 0.1073,
 "match_method": "canonical",
-"preferred_label": "Breast-Piece"
+"preferred_label": "Sheep"
 },
 {
 "id": "realia:Rod",
@@ -209,11 +195,11 @@
 "preferred_label": "Money"
 },
 {
-"id": "realia:Wagon",
+"id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
-"preferred_label": "Wagon"
+"preferred_label": "Olive Oil"
 },
 {
 "id": "realia:Ephod",
@@ -221,6 +207,20 @@
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "Ephod"
+},
+{
+"id": "realia:Breast-piece",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Breast-Piece"
+},
+{
+"id": "realia:Wagon",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Wagon"
 }
 ]
 }

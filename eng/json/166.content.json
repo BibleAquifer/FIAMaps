@@ -28,18 +28,18 @@
 "preferred_label": "Artemis"
 },
 {
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.3857,
-"match_method": "canonical",
-"preferred_label": "Paul"
-},
-{
 "id": "place:Ephesus",
 "type": "place",
 "confidence": 0.3857,
 "match_method": "canonical",
 "preferred_label": "Ephesus"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.3857,
+"match_method": "canonical",
+"preferred_label": "Paul"
 },
 {
 "id": "place:Asia",
@@ -84,25 +84,11 @@
 "preferred_label": "Theater"
 },
 {
-"id": "person:Erastus",
-"type": "person",
-"confidence": 0.181,
-"match_method": "canonical",
-"preferred_label": "Erastus"
-},
-{
 "id": "place:Achaia",
 "type": "place",
 "confidence": 0.181,
 "match_method": "canonical",
 "preferred_label": "Achaia"
-},
-{
-"id": "person:Gaius",
-"type": "person",
-"confidence": 0.181,
-"match_method": "canonical",
-"preferred_label": "Gaius"
 },
 {
 "id": "person:Aristarchus",
@@ -112,6 +98,13 @@
 "preferred_label": "Aristarchus"
 },
 {
+"id": "person:Gaius",
+"type": "person",
+"confidence": 0.181,
+"match_method": "canonical",
+"preferred_label": "Gaius"
+},
+{
 "id": "person:Alexander.3",
 "type": "person",
 "confidence": 0.181,
@@ -119,46 +112,11 @@
 "preferred_label": "Alexander"
 },
 {
-"id": "keyterm:Blaspheme",
-"type": "keyterm",
-"confidence": 0.1714,
+"id": "person:Erastus",
+"type": "person",
+"confidence": 0.181,
 "match_method": "canonical",
-"preferred_label": "Blaspheme"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Be a Disciple"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Spirit"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Rome"
-},
-{
-"id": "keyterm:TheWay",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "The Way"
+"preferred_label": "Erastus"
 },
 {
 "id": "keyterm:Lawful",
@@ -168,11 +126,11 @@
 "preferred_label": "Be Lawful"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Blaspheme",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "Name"
+"preferred_label": "Blaspheme"
 },
 {
 "id": "keyterm:Serve",
@@ -182,25 +140,32 @@
 "preferred_label": "Serve"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Ability"
-},
-{
-"id": "keyterm:Persuade",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Persuade"
-},
-{
 "id": "person:GenericOfficial",
 "type": "person",
 "confidence": 0.1714,
 "match_method": "canonical",
 "preferred_label": "Public Official"
+},
+{
+"id": "person:Timothy",
+"type": "person",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Timothy"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Spirit"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Name"
 },
 {
 "id": "keyterm:Worship",
@@ -217,11 +182,46 @@
 "preferred_label": "Ask for"
 },
 {
-"id": "person:Timothy",
-"type": "person",
+"id": "keyterm:Persuade",
+"type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "Timothy"
+"preferred_label": "Persuade"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Ability"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Be a Disciple"
+},
+{
+"id": "place:Rome",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Rome"
+},
+{
+"id": "keyterm:TheWay",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "The Way"
 },
 {
 "id": "realia:ReplicaTemple",

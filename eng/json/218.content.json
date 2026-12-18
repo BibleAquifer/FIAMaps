@@ -28,11 +28,18 @@
 "preferred_label": "Sidon"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
+"id": "place:Judea",
+"type": "place",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "Be a Disciple"
+"preferred_label": "Judea"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "place:Tyre",
@@ -42,11 +49,11 @@
 "preferred_label": "Tyre"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:Disciple",
+"type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "Be a Disciple"
 },
 {
 "id": "keyterm:Serve",
@@ -61,13 +68,6 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "Ability"
-},
-{
-"id": "place:Judea",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Judea"
 }
 ]
 }

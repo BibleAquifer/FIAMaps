@@ -66,18 +66,18 @@
 "preferred_label": "Resurrection"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3991,
-"match_method": "canonical",
-"preferred_label": "Be a Disciple"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.3991,
 "match_method": "canonical",
 "preferred_label": "Fear"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3991,
+"match_method": "canonical",
+"preferred_label": "Be a Disciple"
 },
 {
 "id": "place:Galilee",
@@ -101,6 +101,13 @@
 "preferred_label": "Peter"
 },
 {
+"id": "keyterm:Sabbath",
+"type": "keyterm",
+"confidence": 0.2745,
+"match_method": "canonical",
+"preferred_label": "Sabbath"
+},
+{
 "id": "deity:Angel",
 "type": "deity",
 "confidence": 0.2745,
@@ -115,13 +122,6 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.2745,
-"match_method": "canonical",
-"preferred_label": "Salvation"
-},
-{
 "id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.2745,
@@ -129,11 +129,11 @@
 "preferred_label": "Surely!"
 },
 {
-"id": "keyterm:Sabbath",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.2745,
 "match_method": "canonical",
-"preferred_label": "Sabbath"
+"preferred_label": "Salvation"
 },
 {
 "id": "group:Angels",
@@ -143,13 +143,6 @@
 "preferred_label": "Angels"
 },
 {
-"id": "person:Mary.2",
-"type": "person",
-"confidence": 0.22,
-"match_method": "canonical",
-"preferred_label": "Mary"
-},
-{
 "id": "keyterm:Week",
 "type": "keyterm",
 "confidence": 0.22,
@@ -157,46 +150,11 @@
 "preferred_label": "Week"
 },
 {
-"id": "person:David",
+"id": "person:Mary.2",
 "type": "person",
-"confidence": 0.2164,
+"confidence": 0.22,
 "match_method": "canonical",
-"preferred_label": "David"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2164,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2164,
-"match_method": "canonical",
-"preferred_label": "Believe"
-},
-{
-"id": "person:Marymagdalene",
-"type": "person",
-"confidence": 0.2164,
-"match_method": "canonical",
-"preferred_label": "Mary Magdalene"
-},
-{
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.2164,
-"match_method": "canonical",
-"preferred_label": "To Command"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.2164,
-"match_method": "canonical",
-"preferred_label": "John"
+"preferred_label": "Mary"
 },
 {
 "id": "keyterm:Holy",
@@ -206,6 +164,34 @@
 "preferred_label": "Holy"
 },
 {
+"id": "person:John",
+"type": "person",
+"confidence": 0.2164,
+"match_method": "canonical",
+"preferred_label": "John"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.2164,
+"match_method": "canonical",
+"preferred_label": "To Command"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2164,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Marymagdalene",
+"type": "person",
+"confidence": 0.2164,
+"match_method": "canonical",
+"preferred_label": "Mary Magdalene"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2164,
@@ -213,11 +199,25 @@
 "preferred_label": "Life"
 },
 {
+"id": "person:David",
+"type": "person",
+"confidence": 0.2164,
+"match_method": "canonical",
+"preferred_label": "David"
+},
+{
 "id": "keyterm:Promise",
 "type": "keyterm",
 "confidence": 0.2164,
 "match_method": "canonical",
 "preferred_label": "Promise"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2164,
+"match_method": "canonical",
+"preferred_label": "Believe"
 },
 {
 "id": "realia:Cross",
@@ -234,13 +234,6 @@
 "preferred_label": "Salome"
 },
 {
-"id": "person:James.3",
-"type": "person",
-"confidence": 0.1582,
-"match_method": "canonical",
-"preferred_label": "James"
-},
-{
 "id": "keyterm:Witness",
 "type": "keyterm",
 "confidence": 0.1582,
@@ -248,11 +241,18 @@
 "preferred_label": "Witness"
 },
 {
-"id": "keyterm:Baptism",
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.1582,
+"match_method": "canonical",
+"preferred_label": "Abraham"
+},
+{
+"id": "keyterm:CauseOfJoy",
 "type": "keyterm",
 "confidence": 0.1582,
 "match_method": "canonical",
-"preferred_label": "Baptism"
+"preferred_label": "Cause of Joy"
 }
 ]
 }

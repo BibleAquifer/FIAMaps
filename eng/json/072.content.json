@@ -69,11 +69,11 @@
 "preferred_label": "Fish"
 },
 {
-"id": "place:Magadan",
-"type": "place",
+"id": "person:SyrophonecianWoman",
+"type": "person",
 "confidence": 0.1842,
 "match_method": "canonical",
-"preferred_label": "Magadan"
+"preferred_label": "Syrophonecian Woman"
 },
 {
 "id": "place:Sidon",
@@ -83,13 +83,6 @@
 "preferred_label": "Sidon"
 },
 {
-"id": "person:SyrophonecianWoman",
-"type": "person",
-"confidence": 0.1842,
-"match_method": "canonical",
-"preferred_label": "Syrophonecian Woman"
-},
-{
 "id": "place:Tyre",
 "type": "place",
 "confidence": 0.1842,
@@ -97,39 +90,25 @@
 "preferred_label": "Tyre"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.1737,
+"id": "place:Magadan",
+"type": "place",
+"confidence": 0.1842,
 "match_method": "canonical",
-"preferred_label": "David"
+"preferred_label": "Magadan"
 },
 {
-"id": "keyterm:Affection",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "LORD"
+},
+{
+"id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "Affection"
-},
-{
-"id": "keyterm:Mercy",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Mercy"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Glory"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Believe"
+"preferred_label": "Serve"
 },
 {
 "id": "group:Canaan",
@@ -146,6 +125,13 @@
 "preferred_label": "Be Demon Possessed"
 },
 {
+"id": "place:GalileeSea",
+"type": "place",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Sea of Galilee"
+},
+{
 "id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.1737,
@@ -153,11 +139,18 @@
 "preferred_label": "Bow Down"
 },
 {
-"id": "keyterm:Serve",
+"id": "place:Canaan",
+"type": "place",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Canaan"
+},
+{
+"id": "keyterm:Affection",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "Serve"
+"preferred_label": "Affection"
 },
 {
 "id": "keyterm:Honest",
@@ -174,32 +167,32 @@
 "preferred_label": "Ask for"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
+"id": "keyterm:Glory",
+"type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "Sea of Galilee"
+"preferred_label": "Glory"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "person:David",
+"type": "person",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "David"
 },
 {
-"id": "place:Canaan",
-"type": "place",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "Canaan"
+"preferred_label": "Believe"
 },
 {
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.1137,
+"id": "keyterm:Mercy",
+"type": "keyterm",
+"confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "Ship"
+"preferred_label": "Mercy"
 },
 {
 "id": "realia:Basket",
@@ -214,6 +207,13 @@
 "confidence": 0.1137,
 "match_method": "canonical",
 "preferred_label": "Sheep"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.1137,
+"match_method": "canonical",
+"preferred_label": "Ship"
 }
 ]
 }

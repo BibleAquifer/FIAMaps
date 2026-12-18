@@ -70,13 +70,6 @@
 "preferred_label": "Greeks"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.2583,
-"match_method": "canonical",
-"preferred_label": "Written"
-},
-{
 "id": "keyterm:Discern",
 "type": "keyterm",
 "confidence": 0.2583,
@@ -84,11 +77,11 @@
 "preferred_label": "Discern"
 },
 {
-"id": "keyterm:Believe",
+"id": "keyterm:Scripture",
 "type": "keyterm",
-"confidence": 0.225,
+"confidence": 0.2583,
 "match_method": "canonical",
-"preferred_label": "Believe"
+"preferred_label": "Written"
 },
 {
 "id": "place:Athens",
@@ -98,11 +91,18 @@
 "preferred_label": "Athens"
 },
 {
-"id": "person:Javan",
-"type": "person",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Javan"
+"preferred_label": "Believe"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Commandment",
@@ -112,11 +112,11 @@
 "preferred_label": "Commandment"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "person:Javan",
+"type": "person",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "Javan"
 },
 {
 "id": "realia:Synagogue",

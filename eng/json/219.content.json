@@ -90,13 +90,6 @@
 "preferred_label": "Sarah"
 },
 {
-"id": "place:Haran",
-"type": "place",
-"confidence": 0.2407,
-"match_method": "canonical",
-"preferred_label": "Haran"
-},
-{
 "id": "person:Lot",
 "type": "person",
 "confidence": 0.2407,
@@ -111,11 +104,11 @@
 "preferred_label": "Canaan"
 },
 {
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
-"confidence": 0.2333,
+"id": "place:Haran",
+"type": "place",
+"confidence": 0.2407,
 "match_method": "canonical",
-"preferred_label": "Word of the Lord"
+"preferred_label": "Haran"
 },
 {
 "id": "keyterm:EnticedToServe",
@@ -123,6 +116,13 @@
 "confidence": 0.2333,
 "match_method": "canonical",
 "preferred_label": "Force to Serve"
+},
+{
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
+"confidence": 0.2333,
+"match_method": "canonical",
+"preferred_label": "Word of the Lord"
 },
 {
 "id": "group:Amorites",
@@ -139,39 +139,11 @@
 "preferred_label": "Nahor"
 },
 {
-"id": "group:Kadmonites",
-"type": "group",
-"confidence": 0.1741,
-"match_method": "canonical",
-"preferred_label": "Kadmonites"
-},
-{
 "id": "person:Eliezer.2",
 "type": "person",
 "confidence": 0.1741,
 "match_method": "canonical",
 "preferred_label": "Eliezer"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1741,
-"match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
-"id": "person:Milcah",
-"type": "person",
-"confidence": 0.1741,
-"match_method": "canonical",
-"preferred_label": "Milcah"
-},
-{
-"id": "group:Kenizzites",
-"type": "group",
-"confidence": 0.1741,
-"match_method": "canonical",
-"preferred_label": "Kenizzites"
 },
 {
 "id": "person:Iscah",
@@ -181,18 +153,32 @@
 "preferred_label": "Iscah"
 },
 {
-"id": "keyterm:Shield",
-"type": "keyterm",
-"confidence": 0.1741,
-"match_method": "canonical",
-"preferred_label": "Shield"
-},
-{
 "id": "keyterm:BelieveIn",
 "type": "keyterm",
 "confidence": 0.1741,
 "match_method": "canonical",
 "preferred_label": "Believe In"
+},
+{
+"id": "group:Kadmonites",
+"type": "group",
+"confidence": 0.1741,
+"match_method": "canonical",
+"preferred_label": "Kadmonites"
+},
+{
+"id": "person:Milcah",
+"type": "person",
+"confidence": 0.1741,
+"match_method": "canonical",
+"preferred_label": "Milcah"
+},
+{
+"id": "keyterm:Shield",
+"type": "keyterm",
+"confidence": 0.1741,
+"match_method": "canonical",
+"preferred_label": "Shield"
 },
 {
 "id": "place:Euphrates",
@@ -202,11 +188,53 @@
 "preferred_label": "Euphrates River"
 },
 {
-"id": "group:Jebusites",
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1741,
+"match_method": "canonical",
+"preferred_label": "Fear"
+},
+{
+"id": "group:Kenizzites",
+"type": "group",
+"confidence": 0.1741,
+"match_method": "canonical",
+"preferred_label": "Kenizzites"
+},
+{
+"id": "group:Canaan",
 "type": "group",
 "confidence": 0.1667,
 "match_method": "canonical",
-"preferred_label": "Jebusites"
+"preferred_label": "Canaanites"
+},
+{
+"id": "keyterm:Terror",
+"type": "keyterm",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "Terror"
+},
+{
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "Passion"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "Peace"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "Hittites"
 },
 {
 "id": "group:Perizzites",
@@ -230,67 +258,11 @@
 "preferred_label": "Covenant"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "Egypt"
-},
-{
-"id": "group:Canaan",
-"type": "group",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "Canaanites"
-},
-{
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "Passion"
-},
-{
-"id": "keyterm:Terror",
-"type": "keyterm",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "Terror"
-},
-{
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "Hittites"
-},
-{
-"id": "place:Damascus",
-"type": "place",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "Damascus"
-},
-{
 "id": "person:Heth",
 "type": "person",
 "confidence": 0.1667,
 "match_method": "canonical",
 "preferred_label": "Heth"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "Peace"
-},
-{
-"id": "group:Rephaim",
-"type": "group",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "Rephaim"
 },
 {
 "id": "group:Kenite",
@@ -300,53 +272,39 @@
 "preferred_label": "Kenites"
 },
 {
+"id": "place:Damascus",
+"type": "place",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "Damascus"
+},
+{
+"id": "group:Rephaim",
+"type": "group",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "Rephaim"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "Egypt"
+},
+{
+"id": "group:Jebusites",
+"type": "group",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "Jebusites"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1141,
 "match_method": "canonical",
 "preferred_label": "Goat"
-},
-{
-"id": "fauna:Vulture",
-"type": "fauna",
-"confidence": 0.1067,
-"match_method": "canonical",
-"preferred_label": "Vulture"
-},
-{
-"id": "fauna:Bird",
-"type": "fauna",
-"confidence": 0.1067,
-"match_method": "canonical",
-"preferred_label": "Bird"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1067,
-"match_method": "canonical",
-"preferred_label": "Sheep"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1067,
-"match_method": "canonical",
-"preferred_label": "Flock"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1067,
-"match_method": "canonical",
-"preferred_label": "Cattle"
-},
-{
-"id": "fauna:Dove",
-"type": "fauna",
-"confidence": 0.1067,
-"match_method": "canonical",
-"preferred_label": "Dove"
 },
 {
 "id": "realia:SmallShield",
@@ -356,11 +314,53 @@
 "preferred_label": "Small Shield"
 },
 {
+"id": "fauna:Vulture",
+"type": "fauna",
+"confidence": 0.1067,
+"match_method": "canonical",
+"preferred_label": "Vulture"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1067,
+"match_method": "canonical",
+"preferred_label": "Sheep"
+},
+{
+"id": "fauna:Dove",
+"type": "fauna",
+"confidence": 0.1067,
+"match_method": "canonical",
+"preferred_label": "Dove"
+},
+{
+"id": "fauna:Bird",
+"type": "fauna",
+"confidence": 0.1067,
+"match_method": "canonical",
+"preferred_label": "Bird"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1067,
+"match_method": "canonical",
+"preferred_label": "Cattle"
+},
+{
 "id": "realia:MoltenImage",
 "type": "realia",
 "confidence": 0.1067,
 "match_method": "canonical",
 "preferred_label": "Molten Image"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1067,
+"match_method": "canonical",
+"preferred_label": "Flock"
 }
 ]
 }

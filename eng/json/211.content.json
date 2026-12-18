@@ -54,13 +54,6 @@
 "preferred_label": "Herodias"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3486,
-"match_method": "canonical",
-"preferred_label": "Be a Disciple"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3486,
@@ -68,11 +61,11 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "realia:Prison",
-"type": "realia",
-"confidence": 0.2941,
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3486,
 "match_method": "canonical",
-"preferred_label": "Prison"
+"preferred_label": "Be a Disciple"
 },
 {
 "id": "realia:Plate.2",
@@ -82,11 +75,11 @@
 "preferred_label": "Plate"
 },
 {
-"id": "keyterm:Baptist",
-"type": "keyterm",
-"confidence": 0.2865,
+"id": "realia:Prison",
+"type": "realia",
+"confidence": 0.2941,
 "match_method": "canonical",
-"preferred_label": "Baptist"
+"preferred_label": "Prison"
 },
 {
 "id": "keyterm:Oath",
@@ -103,6 +96,13 @@
 "preferred_label": "Resurrection"
 },
 {
+"id": "keyterm:Baptist",
+"type": "keyterm",
+"confidence": 0.2865,
+"match_method": "canonical",
+"preferred_label": "Baptist"
+},
+{
 "id": "person:Philip.2",
 "type": "person",
 "confidence": 0.2351,
@@ -117,25 +117,18 @@
 "preferred_label": "Daughter of Herodias"
 },
 {
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Baptism"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
 "id": "keyterm:Lawful",
 "type": "keyterm",
 "confidence": 0.2243,
 "match_method": "canonical",
 "preferred_label": "Be Lawful"
+},
+{
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Baptism"
 },
 {
 "id": "keyterm:Ability",
@@ -145,11 +138,39 @@
 "preferred_label": "Ability"
 },
 {
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Fear"
+},
+{
 "id": "fauna:Fish",
 "type": "fauna",
 "confidence": 0.1697,
 "match_method": "canonical",
 "preferred_label": "Fish"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Holy"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Bless"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Serve"
 },
 {
 "id": "keyterm:Just",
@@ -166,34 +187,6 @@
 "preferred_label": "Affection"
 },
 {
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Elijah"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Bless"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Sky"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Holy"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1622,
@@ -208,25 +201,18 @@
 "preferred_label": "A Group of People"
 },
 {
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Galilee"
-},
-{
-"id": "keyterm:Serve",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.1622,
 "match_method": "canonical",
-"preferred_label": "Serve"
+"preferred_label": "Sky"
 },
 {
-"id": "keyterm:Haste",
-"type": "keyterm",
+"id": "person:Elijah",
+"type": "person",
 "confidence": 0.1622,
 "match_method": "canonical",
-"preferred_label": "Haste"
+"preferred_label": "Elijah"
 },
 {
 "id": "keyterm:Kingdom",
@@ -234,6 +220,20 @@
 "confidence": 0.1622,
 "match_method": "canonical",
 "preferred_label": "Kingdom"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Galilee"
+},
+{
+"id": "keyterm:Haste",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Haste"
 },
 {
 "id": "realia:Basket",
@@ -250,18 +250,18 @@
 "preferred_label": "Grave"
 },
 {
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "Ship"
-},
-{
 "id": "flora:Grass",
 "type": "flora",
 "confidence": 0.1022,
 "match_method": "canonical",
 "preferred_label": "Grass"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "Ship"
 }
 ]
 }

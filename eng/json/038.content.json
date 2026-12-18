@@ -68,13 +68,6 @@
 "preferred_label": "Egyptians"
 },
 {
-"id": "keyterm:ActWickedly",
-"type": "keyterm",
-"confidence": 0.2943,
-"match_method": "canonical",
-"preferred_label": "To Act Wickedly"
-},
-{
 "id": "place:Midian",
 "type": "place",
 "confidence": 0.2943,
@@ -82,11 +75,11 @@
 "preferred_label": "Midian"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.2914,
+"id": "keyterm:ActWickedly",
+"type": "keyterm",
+"confidence": 0.2943,
 "match_method": "canonical",
-"preferred_label": "Goat"
+"preferred_label": "To Act Wickedly"
 },
 {
 "id": "fauna:Flock",
@@ -94,6 +87,13 @@
 "confidence": 0.2914,
 "match_method": "canonical",
 "preferred_label": "Flock"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.2914,
+"match_method": "canonical",
+"preferred_label": "Goat"
 },
 {
 "id": "person:Abraham",
@@ -117,18 +117,18 @@
 "preferred_label": "Bush"
 },
 {
-"id": "person:Jethro",
-"type": "person",
-"confidence": 0.2314,
-"match_method": "canonical",
-"preferred_label": "Jethro"
-},
-{
 "id": "place:SinaiMount",
 "type": "place",
 "confidence": 0.2314,
 "match_method": "canonical",
 "preferred_label": "Mount Sinai"
+},
+{
+"id": "person:Jethro",
+"type": "person",
+"confidence": 0.2314,
+"match_method": "canonical",
+"preferred_label": "Jethro"
 },
 {
 "id": "fauna:Lamb",
@@ -138,18 +138,18 @@
 "preferred_label": "Sheep"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2257,
-"match_method": "canonical",
-"preferred_label": "An Angel"
-},
-{
 "id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.2257,
 "match_method": "canonical",
 "preferred_label": "Holy"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2257,
+"match_method": "canonical",
+"preferred_label": "An Angel"
 },
 {
 "id": "person:Gershom",
@@ -164,6 +164,13 @@
 "confidence": 0.1686,
 "match_method": "canonical",
 "preferred_label": "Perizzites"
+},
+{
+"id": "person:Heth",
+"type": "person",
+"confidence": 0.1686,
+"match_method": "canonical",
+"preferred_label": "Heth"
 },
 {
 "id": "keyterm:LandFlowingOfMilkAndHoney",
@@ -187,102 +194,11 @@
 "preferred_label": "Zipporah"
 },
 {
-"id": "person:Heth",
-"type": "person",
-"confidence": 0.1686,
-"match_method": "canonical",
-"preferred_label": "Heth"
-},
-{
-"id": "group:Jebusites",
-"type": "group",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Jebusites"
-},
-{
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Work"
-},
-{
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Covenant"
-},
-{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1629,
 "match_method": "canonical",
 "preferred_label": "Heart"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Fear"
-},
-{
-"id": "group:Canaan",
-"type": "group",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Canaanites"
-},
-{
-"id": "person:Pharaoh.6",
-"type": "person",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Pharaoh"
-},
-{
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Make Peace"
-},
-{
-"id": "place:Canaan",
-"type": "place",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Canaan"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Salvation"
-},
-{
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Amorites"
-},
-{
-"id": "keyterm:Reconcile",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Reconcile"
-},
-{
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Hittites"
 },
 {
 "id": "keyterm:Judge",
@@ -292,11 +208,88 @@
 "preferred_label": "Judge"
 },
 {
+"id": "person:Pharaoh.5",
+"type": "person",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Pharaoh"
+},
+{
+"id": "group:Canaan",
+"type": "group",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Canaanites"
+},
+{
 "id": "keyterm:GrantJustice",
 "type": "keyterm",
 "confidence": 0.1629,
 "match_method": "canonical",
 "preferred_label": "Avenge"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Hittites"
+},
+{
+"id": "place:Canaan",
+"type": "place",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Canaan"
+},
+{
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Covenant"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Work"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Amorites"
+},
+{
+"id": "person:Pharaoh.6",
+"type": "person",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Pharaoh"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Fear"
+},
+{
+"id": "keyterm:Reconcile",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Reconcile"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Salvation"
 },
 {
 "id": "group:Hivites",
@@ -306,11 +299,18 @@
 "preferred_label": "Hivites"
 },
 {
-"id": "person:Pharaoh.5",
-"type": "person",
+"id": "keyterm:Peace",
+"type": "keyterm",
 "confidence": 0.1629,
 "match_method": "canonical",
-"preferred_label": "Pharaoh"
+"preferred_label": "Make Peace"
+},
+{
+"id": "group:Jebusites",
+"type": "group",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Jebusites"
 },
 {
 "id": "realia:Sandal",

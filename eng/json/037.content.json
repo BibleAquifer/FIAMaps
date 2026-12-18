@@ -68,18 +68,18 @@
 "preferred_label": "Moses"
 },
 {
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.3852,
-"match_method": "canonical",
-"preferred_label": "Nile River"
-},
-{
 "id": "person:Joseph.10",
 "type": "person",
 "confidence": 0.3852,
 "match_method": "canonical",
 "preferred_label": "Joseph"
+},
+{
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.3852,
+"match_method": "canonical",
+"preferred_label": "Nile River"
 },
 {
 "id": "fauna:Bull",
@@ -124,11 +124,11 @@
 "preferred_label": "To Sin"
 },
 {
-"id": "group:Hebrews",
-"type": "group",
+"id": "keyterm:Pure",
+"type": "keyterm",
 "confidence": 0.2141,
 "match_method": "canonical",
-"preferred_label": "Hebrews"
+"preferred_label": "Pure"
 },
 {
 "id": "keyterm:MiraculousSign",
@@ -138,11 +138,11 @@
 "preferred_label": "Miraculous Sign"
 },
 {
-"id": "keyterm:Pure",
-"type": "keyterm",
+"id": "group:Hebrews",
+"type": "group",
 "confidence": 0.2141,
 "match_method": "canonical",
-"preferred_label": "Pure"
+"preferred_label": "Hebrews"
 },
 {
 "id": "keyterm:BreadOfDisplay",
@@ -152,11 +152,11 @@
 "preferred_label": "Bread of Display"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "keyterm:Appoint",
+"type": "keyterm",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "Israel"
+"preferred_label": "Appoint"
 },
 {
 "id": "keyterm:Forgive",
@@ -166,25 +166,18 @@
 "preferred_label": "Forgive"
 },
 {
-"id": "group:Egypt",
+"id": "group:GenericOfficials",
 "type": "group",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "Egyptians"
+"preferred_label": "Public Officials"
 },
 {
-"id": "keyterm:Perceive",
-"type": "keyterm",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "Perceive"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "Peace"
+"preferred_label": "Israel"
 },
 {
 "id": "place:RedSea",
@@ -194,18 +187,25 @@
 "preferred_label": "Red Sea"
 },
 {
-"id": "group:GenericOfficials",
-"type": "group",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "Public Officials"
-},
-{
-"id": "keyterm:Appoint",
+"id": "keyterm:Perceive",
 "type": "keyterm",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "Appoint"
+"preferred_label": "Perceive"
+},
+{
+"id": "group:Egypt",
+"type": "group",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "Egyptians"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "Peace"
 },
 {
 "id": "flora:Acacia",
@@ -222,13 +222,6 @@
 "preferred_label": "House"
 },
 {
-"id": "realia:Handbreadth",
-"type": "realia",
-"confidence": 0.1002,
-"match_method": "canonical",
-"preferred_label": "Handbreadth"
-},
-{
 "id": "realia:BreadOfDisplay",
 "type": "realia",
 "confidence": 0.1002,
@@ -236,11 +229,18 @@
 "preferred_label": "Bread of Display"
 },
 {
-"id": "realia:Jug",
+"id": "realia:Handbreadth",
 "type": "realia",
 "confidence": 0.1002,
 "match_method": "canonical",
-"preferred_label": "Jug"
+"preferred_label": "Handbreadth"
+},
+{
+"id": "realia:Dish",
+"type": "realia",
+"confidence": 0.1002,
+"match_method": "canonical",
+"preferred_label": "Dish"
 }
 ]
 }

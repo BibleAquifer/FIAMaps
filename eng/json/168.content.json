@@ -49,11 +49,32 @@
 "preferred_label": "Malta"
 },
 {
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Be (Or Show Oneself) Just"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Kindness"
+},
+{
 "id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "Pray"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Serve"
 },
 {
 "id": "keyterm:Name",
@@ -70,13 +91,6 @@
 "preferred_label": "Life"
 },
 {
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Be (Or Show Oneself) Just"
-},
-{
 "id": "keyterm:Hospitably",
 "type": "keyterm",
 "confidence": 0.195,
@@ -84,18 +98,11 @@
 "preferred_label": "Hospitably"
 },
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.195,
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.135,
 "match_method": "canonical",
-"preferred_label": "Serve"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Kindness"
+"preferred_label": "Snake"
 },
 {
 "id": "fauna:Cobra",
@@ -103,13 +110,6 @@
 "confidence": 0.135,
 "match_method": "canonical",
 "preferred_label": "Cobra"
-},
-{
-"id": "fauna:Snake",
-"type": "fauna",
-"confidence": 0.135,
-"match_method": "canonical",
-"preferred_label": "Snake"
 }
 ]
 }

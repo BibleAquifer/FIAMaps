@@ -42,18 +42,18 @@
 "preferred_label": "Bethel"
 },
 {
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.28,
+"match_method": "canonical",
+"preferred_label": "Altar"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.28,
 "match_method": "canonical",
 "preferred_label": "Temple Altar"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.28,
-"match_method": "canonical",
-"preferred_label": "Tabernacle Altar"
 },
 {
 "id": "realia:StoneAltar",
@@ -63,11 +63,11 @@
 "preferred_label": "Stone Altar"
 },
 {
-"id": "realia:Altar",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.28,
 "match_method": "canonical",
-"preferred_label": "Altar"
+"preferred_label": "Tabernacle Altar"
 },
 {
 "id": "place:Allon-bacuth",
@@ -84,20 +84,6 @@
 "preferred_label": "Deborah"
 },
 {
-"id": "person:Rebekah",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Rebekah"
-},
-{
-"id": "place:Shechem",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Shechem"
-},
-{
 "id": "person:Abraham",
 "type": "person",
 "confidence": 0.18,
@@ -112,32 +98,11 @@
 "preferred_label": "Bless"
 },
 {
-"id": "person:Esau",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Esau"
-},
-{
-"id": "place:Paddan-aram",
+"id": "place:Canaan",
 "type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Paddan-aram"
-},
-{
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Isaac"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Offering"
+"preferred_label": "Canaan"
 },
 {
 "id": "keyterm:Pure",
@@ -147,11 +112,53 @@
 "preferred_label": "Pure"
 },
 {
-"id": "place:Canaan",
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Isaac"
+},
+{
+"id": "place:Paddan-aram",
 "type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Canaan"
+"preferred_label": "Paddan-aram"
+},
+{
+"id": "place:Shechem",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Shechem"
+},
+{
+"id": "person:Rebekah",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Rebekah"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Offering"
+},
+{
+"id": "person:Esau",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Esau"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.1333,
+"match_method": "canonical",
+"preferred_label": "Terebinth"
 },
 {
 "id": "realia:AnointingOil",
@@ -168,11 +175,11 @@
 "preferred_label": "Oak"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
-"confidence": 0.1333,
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "Terebinth"
+"preferred_label": "Wine"
 },
 {
 "id": "realia:OliveOil",
@@ -187,13 +194,6 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "Earring"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Wine"
 }
 ]
 }

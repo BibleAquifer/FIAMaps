@@ -91,13 +91,6 @@
 "preferred_label": "Judas"
 },
 {
-"id": "keyterm:TheWay",
-"type": "keyterm",
-"confidence": 0.1842,
-"match_method": "canonical",
-"preferred_label": "The Way"
-},
-{
 "id": "place:Straight",
 "type": "place",
 "confidence": 0.1842,
@@ -105,18 +98,18 @@
 "preferred_label": "Straight Street"
 },
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:TheWay",
 "type": "keyterm",
-"confidence": 0.1737,
+"confidence": 0.1842,
 "match_method": "canonical",
-"preferred_label": "Baptism"
+"preferred_label": "The Way"
 },
 {
-"id": "keyterm:Straightness",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "Straightness"
+"preferred_label": "Holy"
 },
 {
 "id": "person:Israel",
@@ -126,11 +119,18 @@
 "preferred_label": "Israel"
 },
 {
-"id": "place:Tarsus",
-"type": "place",
+"id": "keyterm:Pray",
+"type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "Tarsus"
+"preferred_label": "Pray"
+},
+{
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Baptism"
 },
 {
 "id": "keyterm:CallUpon",
@@ -138,6 +138,13 @@
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "Call Upon"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Authority"
 },
 {
 "id": "keyterm:Heaven",
@@ -154,18 +161,18 @@
 "preferred_label": "Chosen"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Holy"
-},
-{
 "id": "group:Gentile",
 "type": "group",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "Gentiles"
+},
+{
+"id": "place:Tarsus",
+"type": "place",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Tarsus"
 },
 {
 "id": "deity:HolySpirit",
@@ -175,25 +182,18 @@
 "preferred_label": "Holy Spirit"
 },
 {
+"id": "keyterm:Straightness",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Straightness"
+},
+{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "Ability"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Authority"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Pray"
 }
 ]
 }

@@ -42,11 +42,32 @@
 "preferred_label": "Joseph"
 },
 {
+"id": "person:Gad",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Gad"
+},
+{
+"id": "person:Asher",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Asher"
+},
+{
 "id": "person:Dan",
 "type": "person",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Dan"
+},
+{
+"id": "person:Zebulun",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Zebulun"
 },
 {
 "id": "person:Issachar",
@@ -56,25 +77,11 @@
 "preferred_label": "Issachar"
 },
 {
-"id": "person:Naphtali",
+"id": "person:Benjamin",
 "type": "person",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Naphtali"
-},
-{
-"id": "person:Simeon.5",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Simeon"
-},
-{
-"id": "person:Gad",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Gad"
+"preferred_label": "Benjamin"
 },
 {
 "id": "person:Levi.3",
@@ -82,13 +89,6 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Levi"
-},
-{
-"id": "person:Zebulun",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Zebulun"
 },
 {
 "id": "person:Reuben",
@@ -105,18 +105,18 @@
 "preferred_label": "Judah"
 },
 {
-"id": "person:Benjamin",
+"id": "person:Simeon.5",
 "type": "person",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Benjamin"
+"preferred_label": "Simeon"
 },
 {
-"id": "person:Asher",
+"id": "person:Naphtali",
 "type": "person",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Asher"
+"preferred_label": "Naphtali"
 }
 ]
 }

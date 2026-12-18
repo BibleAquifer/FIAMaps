@@ -61,25 +61,11 @@
 "preferred_label": "Bow Down"
 },
 {
-"id": "keyterm:True",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.3429,
 "match_method": "canonical",
-"preferred_label": "True"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.3429,
-"match_method": "canonical",
-"preferred_label": "Believe"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.3429,
-"match_method": "canonical",
-"preferred_label": "Life"
+"preferred_label": "LORD"
 },
 {
 "id": "person:GenericFemale",
@@ -89,11 +75,25 @@
 "preferred_label": "A Woman"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Life",
+"type": "keyterm",
 "confidence": 0.3429,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "Life"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.3429,
+"match_method": "canonical",
+"preferred_label": "Believe"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.3429,
+"match_method": "canonical",
+"preferred_label": "True"
 },
 {
 "id": "group:Samaritan",
@@ -117,11 +117,11 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.2214,
 "match_method": "canonical",
-"preferred_label": "Baptism"
+"preferred_label": "Truth"
 },
 {
 "id": "group:Jews",
@@ -131,13 +131,6 @@
 "preferred_label": "Jews"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.2214,
-"match_method": "canonical",
-"preferred_label": "Truth"
-},
-{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.2214,
@@ -145,11 +138,11 @@
 "preferred_label": "Spirit"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.2214,
 "match_method": "canonical",
-"preferred_label": "Always"
+"preferred_label": "Baptism"
 },
 {
 "id": "keyterm:AskFor",
@@ -159,46 +152,18 @@
 "preferred_label": "Ask for"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.2214,
+"match_method": "canonical",
+"preferred_label": "Always"
+},
+{
 "id": "place:Sychar",
 "type": "place",
 "confidence": 0.1655,
 "match_method": "canonical",
 "preferred_label": "Sychar"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "A Group of Disciples"
-},
-{
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Joseph"
-},
-{
-"id": "person:GenericPerson",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "A Person"
-},
-{
-"id": "keyterm:Worshiper",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Worshiper"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Bear Witness"
 },
 {
 "id": "person:John",
@@ -208,11 +173,32 @@
 "preferred_label": "John"
 },
 {
-"id": "keyterm:Salvation",
+"id": "keyterm:Worshiper",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Salvation"
+"preferred_label": "Worshiper"
+},
+{
+"id": "person:Joseph.10",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Joseph"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "A Group of Disciples"
+},
+{
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Judea"
 },
 {
 "id": "group:Pharisee",
@@ -222,18 +208,11 @@
 "preferred_label": "Pharisees"
 },
 {
-"id": "place:Galilee",
-"type": "place",
+"id": "person:GenericPerson",
+"type": "person",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Galilee"
-},
-{
-"id": "keyterm:Savior",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Savior"
+"preferred_label": "A Person"
 },
 {
 "id": "keyterm:Ability",
@@ -243,11 +222,32 @@
 "preferred_label": "Ability"
 },
 {
-"id": "place:Judea",
+"id": "keyterm:Savior",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Savior"
+},
+{
+"id": "place:Galilee",
 "type": "place",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Judea"
+"preferred_label": "Galilee"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Bear Witness"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Salvation"
 },
 {
 "id": "realia:StoneJar",

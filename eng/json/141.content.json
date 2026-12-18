@@ -35,20 +35,6 @@
 "preferred_label": "Paul"
 },
 {
-"id": "place:ThreeTaverns",
-"type": "place",
-"confidence": 0.2583,
-"match_method": "canonical",
-"preferred_label": "Three Taverns"
-},
-{
-"id": "place:Puteoli",
-"type": "place",
-"confidence": 0.2583,
-"match_method": "canonical",
-"preferred_label": "Puteoli"
-},
-{
 "id": "place:ForumOfAppius",
 "type": "place",
 "confidence": 0.2583,
@@ -56,11 +42,11 @@
 "preferred_label": "Forum of Appius"
 },
 {
-"id": "place:Rhegium",
+"id": "place:Syracuse",
 "type": "place",
 "confidence": 0.2583,
 "match_method": "canonical",
-"preferred_label": "Rhegium"
+"preferred_label": "Syracuse"
 },
 {
 "id": "place:Alexandria",
@@ -70,11 +56,25 @@
 "preferred_label": "Alexandria"
 },
 {
-"id": "place:Syracuse",
+"id": "place:ThreeTaverns",
 "type": "place",
 "confidence": 0.2583,
 "match_method": "canonical",
-"preferred_label": "Syracuse"
+"preferred_label": "Three Taverns"
+},
+{
+"id": "place:Rhegium",
+"type": "place",
+"confidence": 0.2583,
+"match_method": "canonical",
+"preferred_label": "Rhegium"
+},
+{
+"id": "place:Puteoli",
+"type": "place",
+"confidence": 0.2583,
+"match_method": "canonical",
+"preferred_label": "Puteoli"
 },
 {
 "id": "keyterm:AskFor",
@@ -98,18 +98,18 @@
 "preferred_label": "Emblem"
 },
 {
-"id": "realia:Inn",
-"type": "realia",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Inn"
-},
-{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "Ship"
+},
+{
+"id": "realia:Inn",
+"type": "realia",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Inn"
 }
 ]
 }
